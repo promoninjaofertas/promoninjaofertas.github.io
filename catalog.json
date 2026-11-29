@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-11-29T20:41:20.409511+00:00",
+  "atualizado": "2026-11-29T20:53:26.603523+00:00",
   "ofertas": [
     {
       "source_id": "pechinchou-160954",
@@ -19,8 +19,8 @@
       "avaliacoes": null,
       "vendas": null,
       "nota_qualidade": 6,
-      "last_seen": "2026-11-29T20:41:20.409511+00:00",
-      "expires_at": "2026-11-30T17:41:20.409511-03:00",
+      "last_seen": "2026-11-29T20:53:26.603523+00:00",
+      "expires_at": "2026-11-30T17:53:26.603523-03:00",
       "marca": null,
       "price_evidence": {},
       "grupo": "Moda",
@@ -45,11 +45,37 @@
       "avaliacoes": null,
       "vendas": null,
       "nota_qualidade": 5,
-      "last_seen": "2026-11-29T20:41:20.409511+00:00",
-      "expires_at": "2026-11-30T17:41:20.409511-03:00",
+      "last_seen": "2026-11-29T20:53:26.603523+00:00",
+      "expires_at": "2026-11-30T17:53:26.603523-03:00",
       "marca": null,
       "price_evidence": {},
       "grupo": "Casa",
+      "cupom_no_telegram": false,
+      "cupom_telegram_url": null
+    },
+    {
+      "source_id": "pechinchou-160952",
+      "titulo": "Relógio Poedagar Masculino Cronógrafo De Couro Sintético Analógico Preto Com Caixa Poedagar",
+      "de": 129.9,
+      "por": 101.0,
+      "desconto": 22,
+      "imagem": "https://assets.pechinchou.com.br/media/img/products/D_NQ_NP_737704-MLA122572289797_112026-F_U94c8fx.jpg",
+      "link": "https://meli.la/1kdzA2r",
+      "cupom": null,
+      "loja": "mercadolivre",
+      "categoria": "Beleza",
+      "data": "2026-11-29T17:16:13.773560-03:00",
+      "slug": "relogio-poedagar-masculino-cronografo-de-couro-sintetico-analogico-preto-com-caixa-poe",
+      "page_url": "https://promoninjaofertas.github.io/produto/relogio-poedagar-masculino-cronografo-de-couro-sintetico-analogico-preto-com-caixa-poe.html",
+      "avaliacao": null,
+      "avaliacoes": null,
+      "vendas": null,
+      "nota_qualidade": 5,
+      "last_seen": "2026-11-29T20:53:26.603523+00:00",
+      "expires_at": "2026-11-30T17:53:26.603523-03:00",
+      "marca": null,
+      "price_evidence": {},
+      "grupo": "Moda",
       "cupom_no_telegram": false,
       "cupom_telegram_url": null
     },
@@ -80,32 +106,6 @@
       "cupom_telegram_url": "https://t.me/promoninjaofertas"
     },
     {
-      "source_id": "pechinchou-160952",
-      "titulo": "Relógio Poedagar Masculino Cronógrafo De Couro Sintético Analógico Preto Com Caixa Poedagar",
-      "de": 129.9,
-      "por": 101.0,
-      "desconto": 22,
-      "imagem": "https://assets.pechinchou.com.br/media/img/products/D_NQ_NP_737704-MLA122572289797_112026-F_U94c8fx.jpg",
-      "link": "https://meli.la/1kdzA2r",
-      "cupom": null,
-      "loja": "mercadolivre",
-      "categoria": "Beleza",
-      "data": "2026-11-29T17:16:13.773560-03:00",
-      "slug": "relogio-poedagar-masculino-cronografo-de-couro-sintetico-analogico-preto-com-caixa-poe",
-      "page_url": "https://promoninjaofertas.github.io/produto/relogio-poedagar-masculino-cronografo-de-couro-sintetico-analogico-preto-com-caixa-poe.html",
-      "avaliacao": null,
-      "avaliacoes": null,
-      "vendas": null,
-      "nota_qualidade": 5,
-      "last_seen": "2026-11-29T20:41:20.409511+00:00",
-      "expires_at": "2026-11-30T17:41:20.409511-03:00",
-      "marca": null,
-      "price_evidence": {},
-      "grupo": "Moda",
-      "cupom_no_telegram": false,
-      "cupom_telegram_url": null
-    },
-    {
       "source_id": "pechinchou-134605",
       "titulo": "Perfume Nautica Blue Eau De Toilette Masculino 100ml",
       "de": 89.9,
@@ -123,8 +123,8 @@
       "avaliacoes": 1,
       "vendas": null,
       "nota_qualidade": 5,
-      "last_seen": "2026-11-29T20:41:20.409511+00:00",
-      "expires_at": "2026-11-30T17:41:20.409511-03:00",
+      "last_seen": "2026-11-29T20:53:26.603523+00:00",
+      "expires_at": "2026-11-30T17:53:26.603523-03:00",
       "marca": null,
       "price_evidence": {},
       "grupo": "Moda",
@@ -149,8 +149,8 @@
       "avaliacoes": 1,
       "vendas": null,
       "nota_qualidade": 7,
-      "last_seen": "2026-11-29T20:41:20.409511+00:00",
-      "expires_at": "2026-11-30T17:41:20.409511-03:00",
+      "last_seen": "2026-11-29T20:53:26.603523+00:00",
+      "expires_at": "2026-11-30T17:53:26.603523-03:00",
       "marca": null,
       "price_evidence": {},
       "grupo": "Moda",
@@ -175,8 +175,8 @@
       "avaliacoes": null,
       "vendas": null,
       "nota_qualidade": 5,
-      "last_seen": "2026-11-29T20:41:20.409511+00:00",
-      "expires_at": "2026-11-30T17:41:20.409511-03:00",
+      "last_seen": "2026-11-29T20:53:26.603523+00:00",
+      "expires_at": "2026-11-30T17:53:26.603523-03:00",
       "marca": null,
       "price_evidence": {},
       "grupo": "Outros",
@@ -201,8 +201,8 @@
       "avaliacoes": null,
       "vendas": null,
       "nota_qualidade": 5,
-      "last_seen": "2026-11-29T20:41:20.409511+00:00",
-      "expires_at": "2026-11-30T17:41:20.409511-03:00",
+      "last_seen": "2026-11-29T20:53:26.603523+00:00",
+      "expires_at": "2026-11-30T17:53:26.603523-03:00",
       "marca": null,
       "price_evidence": {},
       "grupo": "Moda",
@@ -227,8 +227,8 @@
       "avaliacoes": 3,
       "vendas": null,
       "nota_qualidade": 5,
-      "last_seen": "2026-11-29T20:41:20.409511+00:00",
-      "expires_at": "2026-11-30T17:41:20.409511-03:00",
+      "last_seen": "2026-11-29T20:53:26.603523+00:00",
+      "expires_at": "2026-11-30T17:53:26.603523-03:00",
       "marca": null,
       "price_evidence": {},
       "grupo": "Moda",
@@ -253,8 +253,8 @@
       "avaliacoes": null,
       "vendas": null,
       "nota_qualidade": 5,
-      "last_seen": "2026-11-29T20:41:20.409511+00:00",
-      "expires_at": "2026-11-30T17:41:20.409511-03:00",
+      "last_seen": "2026-11-29T20:53:26.603523+00:00",
+      "expires_at": "2026-11-30T17:53:26.603523-03:00",
       "marca": null,
       "price_evidence": {},
       "grupo": "Outros",
@@ -279,8 +279,8 @@
       "avaliacoes": null,
       "vendas": null,
       "nota_qualidade": 5,
-      "last_seen": "2026-11-29T20:41:20.409511+00:00",
-      "expires_at": "2026-11-30T17:41:20.409511-03:00",
+      "last_seen": "2026-11-29T20:53:26.603523+00:00",
+      "expires_at": "2026-11-30T17:53:26.603523-03:00",
       "marca": null,
       "price_evidence": {},
       "grupo": "Outros",
@@ -305,8 +305,8 @@
       "avaliacoes": null,
       "vendas": null,
       "nota_qualidade": 6,
-      "last_seen": "2026-11-29T20:41:20.409511+00:00",
-      "expires_at": "2026-11-30T17:41:20.409511-03:00",
+      "last_seen": "2026-11-29T20:53:26.603523+00:00",
+      "expires_at": "2026-11-30T17:53:26.603523-03:00",
       "marca": null,
       "price_evidence": {},
       "grupo": "Moda",
@@ -331,8 +331,8 @@
       "avaliacoes": null,
       "vendas": null,
       "nota_qualidade": 7,
-      "last_seen": "2026-11-29T20:41:20.409511+00:00",
-      "expires_at": "2026-11-30T17:41:20.409511-03:00",
+      "last_seen": "2026-11-29T20:53:26.603523+00:00",
+      "expires_at": "2026-11-30T17:53:26.603523-03:00",
       "marca": null,
       "price_evidence": {},
       "grupo": "Outros",
@@ -357,8 +357,8 @@
       "avaliacoes": null,
       "vendas": null,
       "nota_qualidade": 5,
-      "last_seen": "2026-11-29T20:41:20.409511+00:00",
-      "expires_at": "2026-11-30T17:41:20.409511-03:00",
+      "last_seen": "2026-11-29T20:53:26.603523+00:00",
+      "expires_at": "2026-11-30T17:53:26.603523-03:00",
       "marca": null,
       "price_evidence": {},
       "grupo": "Moda",
@@ -383,8 +383,8 @@
       "avaliacoes": null,
       "vendas": null,
       "nota_qualidade": 6,
-      "last_seen": "2026-11-29T20:41:20.409511+00:00",
-      "expires_at": "2026-11-30T17:41:20.409511-03:00",
+      "last_seen": "2026-11-29T20:53:26.603523+00:00",
+      "expires_at": "2026-11-30T17:53:26.603523-03:00",
       "marca": null,
       "price_evidence": {},
       "grupo": "Outros",
@@ -409,8 +409,8 @@
       "avaliacoes": null,
       "vendas": null,
       "nota_qualidade": 5,
-      "last_seen": "2026-11-29T20:41:20.409511+00:00",
-      "expires_at": "2026-11-30T17:41:20.409511-03:00",
+      "last_seen": "2026-11-29T20:53:26.603523+00:00",
+      "expires_at": "2026-11-30T17:53:26.603523-03:00",
       "marca": null,
       "price_evidence": {},
       "grupo": "Outros",
@@ -435,8 +435,8 @@
       "avaliacoes": 2,
       "vendas": null,
       "nota_qualidade": 8,
-      "last_seen": "2026-11-29T20:41:20.409511+00:00",
-      "expires_at": "2026-11-30T17:41:20.409511-03:00",
+      "last_seen": "2026-11-29T20:53:26.603523+00:00",
+      "expires_at": "2026-11-30T17:53:26.603523-03:00",
       "marca": null,
       "price_evidence": {},
       "grupo": "Tech",
@@ -461,8 +461,8 @@
       "avaliacoes": null,
       "vendas": null,
       "nota_qualidade": 6,
-      "last_seen": "2026-11-29T20:41:20.409511+00:00",
-      "expires_at": "2026-11-30T17:41:20.409511-03:00",
+      "last_seen": "2026-11-29T20:53:26.603523+00:00",
+      "expires_at": "2026-11-30T17:53:26.603523-03:00",
       "marca": null,
       "price_evidence": {},
       "grupo": "Outros",
@@ -470,28 +470,28 @@
       "cupom_telegram_url": null
     },
     {
-      "source_id": "pechinchou-133836",
-      "titulo": "Nutrata Yopro 55g Display C/ 12 Barras - Chocolate",
-      "de": 109.9,
-      "por": 85.0,
-      "desconto": 23,
-      "imagem": "https://m.media-amazon.com/images/I/61h7-PAPQRL._SL1500_.jpg",
-      "link": "https://www.amazon.com.br/dp/B0CP2QD7S9?tag=promoninja0b2-20",
+      "source_id": "pechinchou-160956",
+      "titulo": "Teclado Sem Fio Logitech K250 Bluetooth Com Conectividade Rápida E Fácil, Design Compacto, Teclado Numérico, Layout Abnt2, Teclas Resistentes A Derramamentos, Compatível Com Pc E Mac - Grafite",
+      "de": 89.9,
+      "por": 71.91,
+      "desconto": 20,
+      "imagem": "https://assets.pechinchou.com.br/media/img/products/61vowVVLzqL._AC_SL1500__dpXDW91.jpg",
+      "link": "https://www.amazon.com.br/dp/B0FJ32RXFV?tag=promoninja0b2-20",
       "cupom": null,
       "loja": "amazon",
-      "categoria": "Supermercado",
-      "data": "2026-11-29T17:16:13.773560-03:00",
-      "slug": "nutrata-yopro-55g-display-c-12-barras-chocolate",
-      "page_url": "https://promoninjaofertas.github.io/produto/nutrata-yopro-55g-display-c-12-barras-chocolate.html",
+      "categoria": "Hardware",
+      "data": "2026-11-29T17:53:26.603523-03:00",
+      "slug": "teclado-sem-fio-logitech-k250-bluetooth-com-conectividade-rapida-e-facil-design-compac",
+      "page_url": "https://promoninjaofertas.github.io/produto/teclado-sem-fio-logitech-k250-bluetooth-com-conectividade-rapida-e-facil-design-compac.html",
       "avaliacao": null,
       "avaliacoes": null,
       "vendas": null,
-      "nota_qualidade": 5,
-      "last_seen": "2026-11-29T20:41:20.409511+00:00",
-      "expires_at": "2026-11-30T17:41:20.409511-03:00",
+      "nota_qualidade": 7,
+      "last_seen": "2026-11-29T20:53:26.603523+00:00",
+      "expires_at": "2026-11-30T17:53:26.603523-03:00",
       "marca": null,
       "price_evidence": {},
-      "grupo": "Outros",
+      "grupo": "Tech",
       "cupom_no_telegram": false,
       "cupom_telegram_url": null
     },
@@ -513,8 +513,8 @@
       "avaliacoes": null,
       "vendas": null,
       "nota_qualidade": 5,
-      "last_seen": "2026-11-29T20:41:20.409511+00:00",
-      "expires_at": "2026-11-30T17:41:20.409511-03:00",
+      "last_seen": "2026-11-29T20:53:26.603523+00:00",
+      "expires_at": "2026-11-30T17:53:26.603523-03:00",
       "marca": null,
       "price_evidence": {},
       "grupo": "Outros",
@@ -539,8 +539,8 @@
       "avaliacoes": null,
       "vendas": null,
       "nota_qualidade": 6,
-      "last_seen": "2026-11-29T20:41:20.409511+00:00",
-      "expires_at": "2026-11-30T17:41:20.409511-03:00",
+      "last_seen": "2026-11-29T20:53:26.603523+00:00",
+      "expires_at": "2026-11-30T17:53:26.603523-03:00",
       "marca": null,
       "price_evidence": {},
       "grupo": "Gamer",
@@ -553,7 +553,7 @@
       "de": 519.9,
       "por": 374.1,
       "desconto": 28,
-      "imagem": "https://assets.pechinchou.com.br/media/img/products/61WqzwY7Z6L_D8vdRCX._AC_SX342_SY445_QL70_ML2_.jpg",
+      "imagem": "https://m.media-amazon.com/images/I/61WqzwY7Z6L._SL1500_.jpg",
       "link": "https://www.amazon.com.br/dp/B0FGZDPSXG?tag=promoninja0b2-20",
       "cupom": "DOMINGO30",
       "loja": "amazon",
@@ -565,37 +565,11 @@
       "avaliacoes": 20,
       "vendas": null,
       "nota_qualidade": 6,
-      "last_seen": "2026-11-29T20:41:20.409511+00:00",
-      "expires_at": "2026-11-30T17:41:20.409511-03:00",
+      "last_seen": "2026-11-29T20:53:26.603523+00:00",
+      "expires_at": "2026-11-30T17:53:26.603523-03:00",
       "marca": null,
       "price_evidence": {},
       "grupo": "Casa",
-      "cupom_no_telegram": false,
-      "cupom_telegram_url": null
-    },
-    {
-      "source_id": "pechinchou-49351",
-      "titulo": "Aparelho de Depilação Descartável Gillette Venus, 3 Unidades",
-      "de": 39.9,
-      "por": 28.61,
-      "desconto": 28,
-      "imagem": "https://assets.pechinchou.com.br/media/img/products/external-image_Etpb7W7_PzIq9Bl.jpg",
-      "link": "https://www.amazon.com.br/dp/B01LNQXBGE?tag=promoninja0b2-20",
-      "cupom": null,
-      "loja": "amazon",
-      "categoria": "Saúde",
-      "data": "2026-11-05T00:06:57.711598-03:00",
-      "slug": "aparelho-de-depilacao-descartavel-gillette-venus-3-unidades",
-      "page_url": "https://promoninjaofertas.github.io/produto/aparelho-de-depilacao-descartavel-gillette-venus-3-unidades.html",
-      "avaliacao": null,
-      "avaliacoes": null,
-      "vendas": null,
-      "nota_qualidade": 5,
-      "last_seen": "2026-11-29T20:41:20.409511+00:00",
-      "expires_at": "2026-11-30T17:41:20.409511-03:00",
-      "marca": null,
-      "price_evidence": {},
-      "grupo": "Outros",
       "cupom_no_telegram": false,
       "cupom_telegram_url": null
     },
@@ -617,8 +591,8 @@
       "avaliacoes": 1,
       "vendas": null,
       "nota_qualidade": 7,
-      "last_seen": "2026-11-29T20:41:20.409511+00:00",
-      "expires_at": "2026-11-30T17:41:20.409511-03:00",
+      "last_seen": "2026-11-29T20:53:26.603523+00:00",
+      "expires_at": "2026-11-30T17:53:26.603523-03:00",
       "marca": null,
       "price_evidence": {},
       "grupo": "Casa",
@@ -643,8 +617,34 @@
       "avaliacoes": 1,
       "vendas": null,
       "nota_qualidade": 5,
-      "last_seen": "2026-11-29T20:41:20.409511+00:00",
-      "expires_at": "2026-11-30T17:41:20.409511-03:00",
+      "last_seen": "2026-11-29T20:53:26.603523+00:00",
+      "expires_at": "2026-11-30T17:53:26.603523-03:00",
+      "marca": null,
+      "price_evidence": {},
+      "grupo": "Casa",
+      "cupom_no_telegram": false,
+      "cupom_telegram_url": null
+    },
+    {
+      "source_id": "pechinchou-105444",
+      "titulo": "Pack Ração Úmida Whiskas Sachê Carne Ao Molho Para Gatos Adultos - Leve 20 Pague 16",
+      "de": 49.9,
+      "por": 39.9,
+      "desconto": 20,
+      "imagem": "https://assets.pechinchou.com.br/media/img/products/external-image_ezCYJj3_ZX7Ou89.jpg",
+      "link": "https://www.amazon.com.br/dp/B0DPXVL7LK?tag=promoninja0b2-20",
+      "cupom": null,
+      "loja": "amazon",
+      "categoria": "Pet",
+      "data": "2026-10-11T18:08:31.676193-03:00",
+      "slug": "pack-racao-umida-whiskas-sache-carne-ao-molho-para-gatos-adultos-leve-20-pague",
+      "page_url": "https://promoninjaofertas.github.io/produto/pack-racao-umida-whiskas-sache-carne-ao-molho-para-gatos-adultos-leve-20-pague.html",
+      "avaliacao": null,
+      "avaliacoes": 4,
+      "vendas": null,
+      "nota_qualidade": 5,
+      "last_seen": "2026-11-29T20:53:26.603523+00:00",
+      "expires_at": "2026-11-30T17:53:26.603523-03:00",
       "marca": null,
       "price_evidence": {},
       "grupo": "Casa",
@@ -669,8 +669,8 @@
       "avaliacoes": null,
       "vendas": null,
       "nota_qualidade": 5,
-      "last_seen": "2026-11-29T20:41:20.409511+00:00",
-      "expires_at": "2026-11-30T17:41:20.409511-03:00",
+      "last_seen": "2026-11-29T20:53:26.603523+00:00",
+      "expires_at": "2026-11-30T17:53:26.603523-03:00",
       "marca": null,
       "price_evidence": {},
       "grupo": "Outros",
@@ -683,7 +683,7 @@
       "de": 339.9,
       "por": 279.0,
       "desconto": 18,
-      "imagem": "https://m.media-amazon.com/images/I/71Vmy52AhJL._SL1500_.jpg",
+      "imagem": "https://assets.pechinchou.com.br/media/img/products/71Vmy52AhJL_mbV9GmR._AC_SY300_SX300_QL70_ML2_.jpg",
       "link": "https://www.amazon.com.br/dp/B0DYQD8CN1?tag=promoninja0b2-20",
       "cupom": null,
       "loja": "amazon",
@@ -695,8 +695,8 @@
       "avaliacoes": null,
       "vendas": null,
       "nota_qualidade": 5,
-      "last_seen": "2026-11-29T20:41:20.409511+00:00",
-      "expires_at": "2026-11-30T17:41:20.409511-03:00",
+      "last_seen": "2026-11-29T20:53:26.603523+00:00",
+      "expires_at": "2026-11-30T17:53:26.603523-03:00",
       "marca": null,
       "price_evidence": {},
       "grupo": "Outros",
@@ -1667,11 +1667,11 @@
       "avaliacoes": null,
       "vendas": 10390,
       "nota_qualidade": 10,
-      "last_seen": "2026-11-29T20:41:20.409511+00:00",
-      "expires_at": "2026-11-30T17:41:20.409511-03:00",
+      "last_seen": "2026-11-29T20:53:26.603523+00:00",
+      "expires_at": "2026-11-30T17:53:26.603523-03:00",
       "marca": "Philco",
       "price_evidence": {
-        "checked_at": "2026-11-29T20:42:59.543653+00:00",
+        "checked_at": "2026-11-29T20:55:04.801017+00:00",
         "identity": {
           "brand": "Philco",
           "model": "11l",
@@ -2268,6 +2268,215 @@
       "cupom_telegram_url": null
     },
     {
+      "source_id": "58265483926",
+      "titulo": "Impressora Epson L3250 Multifuncional Tank De Tinta Bivolt",
+      "de": null,
+      "por": 1118.0,
+      "desconto": 0,
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820lh-mrfymct9ombre7",
+      "link": "https://s.shopee.com.br/7pvBbUhU5u",
+      "cupom": null,
+      "loja": "shopee",
+      "categoria": "Informatica",
+      "data": "2026-10-27T10:31:03.080675-03:00",
+      "slug": "shopee-epson-l3250-bivolt-kit-1",
+      "page_url": "https://promoninjaofertas.github.io/produto/shopee-epson-l3250-bivolt-kit-1.html",
+      "avaliacao": 4.9,
+      "avaliacoes": null,
+      "vendas": 174,
+      "nota_qualidade": 9,
+      "last_seen": "2026-11-29T20:53:26.603523+00:00",
+      "expires_at": "2026-11-30T17:53:26.603523-03:00",
+      "marca": "Epson",
+      "price_evidence": {
+        "checked_at": "2026-11-29T20:55:04.801017+00:00",
+        "identity": {
+          "brand": "Epson",
+          "model": "l3250",
+          "family": "impressoras",
+          "kind": "produto",
+          "variant": "bivolt|kit:1",
+          "ambiguous": false,
+          "comparison_key": "epson|l3250|bivolt|kit:1"
+        },
+        "previous_min": 1118.0,
+        "observed_min": 1118.0,
+        "since": "2026-10-30T22:41:12.058269+00:00",
+        "observations": 110,
+        "days": 31,
+        "history": [
+          {
+            "at": "2026-11-19T07:58:40.270100+00:00",
+            "price": 1118.0
+          },
+          {
+            "at": "2026-11-19T14:11:59.879212+00:00",
+            "price": 1118.0
+          },
+          {
+            "at": "2026-11-19T20:38:05.510296+00:00",
+            "price": 1118.0
+          },
+          {
+            "at": "2026-11-20T02:43:43.062093+00:00",
+            "price": 1118.0
+          },
+          {
+            "at": "2026-11-20T08:43:45.143068+00:00",
+            "price": 1118.0
+          },
+          {
+            "at": "2026-11-20T14:56:16.818303+00:00",
+            "price": 1118.0
+          },
+          {
+            "at": "2026-11-20T21:06:11.691373+00:00",
+            "price": 1118.0
+          },
+          {
+            "at": "2026-11-21T03:07:04.713975+00:00",
+            "price": 1118.0
+          },
+          {
+            "at": "2026-11-21T09:21:34.084916+00:00",
+            "price": 1118.0
+          },
+          {
+            "at": "2026-11-21T15:49:39.275696+00:00",
+            "price": 1118.0
+          },
+          {
+            "at": "2026-11-21T22:28:23.527489+00:00",
+            "price": 1118.0
+          },
+          {
+            "at": "2026-11-22T04:34:44.503320+00:00",
+            "price": 1118.0
+          },
+          {
+            "at": "2026-11-22T10:39:02.605288+00:00",
+            "price": 1118.0
+          },
+          {
+            "at": "2026-11-22T17:08:10.573565+00:00",
+            "price": 1118.0
+          },
+          {
+            "at": "2026-11-22T23:09:14.370182+00:00",
+            "price": 1118.0
+          },
+          {
+            "at": "2026-11-23T05:18:56.069741+00:00",
+            "price": 1118.0
+          },
+          {
+            "at": "2026-11-23T11:26:43.212984+00:00",
+            "price": 1118.0
+          },
+          {
+            "at": "2026-11-23T17:29:10.872856+00:00",
+            "price": 1118.0
+          },
+          {
+            "at": "2026-11-23T23:40:06.583936+00:00",
+            "price": 1118.0
+          },
+          {
+            "at": "2026-11-24T05:41:31.228706+00:00",
+            "price": 1118.0
+          },
+          {
+            "at": "2026-11-24T11:45:18.782268+00:00",
+            "price": 1118.0
+          },
+          {
+            "at": "2026-11-24T18:28:16.488185+00:00",
+            "price": 1118.0
+          },
+          {
+            "at": "2026-11-25T00:30:06.571301+00:00",
+            "price": 1118.0
+          },
+          {
+            "at": "2026-11-25T06:30:56.788253+00:00",
+            "price": 1118.0
+          },
+          {
+            "at": "2026-11-25T12:55:53.218259+00:00",
+            "price": 1118.0
+          },
+          {
+            "at": "2026-11-25T19:06:59.427776+00:00",
+            "price": 1118.0
+          },
+          {
+            "at": "2026-11-26T03:25:55.294715+00:00",
+            "price": 1118.0
+          },
+          {
+            "at": "2026-11-26T11:03:41.276755+00:00",
+            "price": 1118.0
+          },
+          {
+            "at": "2026-11-26T20:42:50.528853+00:00",
+            "price": 1118.0
+          },
+          {
+            "at": "2026-11-27T03:19:37.984465+00:00",
+            "price": 1118.0
+          },
+          {
+            "at": "2026-11-27T09:22:57.044442+00:00",
+            "price": 1118.0
+          },
+          {
+            "at": "2026-11-27T16:11:19.741260+00:00",
+            "price": 1118.0
+          },
+          {
+            "at": "2026-11-27T23:30:07.427551+00:00",
+            "price": 1118.0
+          },
+          {
+            "at": "2026-11-28T05:32:18.461232+00:00",
+            "price": 1118.0
+          },
+          {
+            "at": "2026-11-28T11:36:54.832392+00:00",
+            "price": 1118.0
+          },
+          {
+            "at": "2026-11-28T17:38:43.815401+00:00",
+            "price": 1118.0
+          },
+          {
+            "at": "2026-11-28T23:44:07.337071+00:00",
+            "price": 1118.0
+          },
+          {
+            "at": "2026-11-29T05:53:45.678550+00:00",
+            "price": 1118.0
+          },
+          {
+            "at": "2026-11-29T12:55:07.348140+00:00",
+            "price": 1118.0
+          },
+          {
+            "at": "2026-11-29T19:36:08.927770+00:00",
+            "price": 1118.0
+          }
+        ],
+        "advantage": true,
+        "reason": "Preço anunciado 10.5% abaixo do outro vendedor mais barato encontrado para o mesmo modelo/variante nesta coleta. Frete não incluído; confirme as condições na loja.",
+        "compared_sellers": 2,
+        "other_seller_min": 1249.0,
+        "comparison_percent": 10.5
+      },
+      "grupo": "Tech",
+      "cupom_no_telegram": false,
+      "cupom_telegram_url": null
+    },
+    {
       "source_id": "41221122355",
       "titulo": "Impressora Epson EcoTank L1250 Jato de Tinta Colorida com Sistema de Tanque de Tinta Wi-Fi Bivolt",
       "de": null,
@@ -2468,215 +2677,6 @@
         ],
         "advantage": false,
         "reason": "Preço em acompanhamento; ainda sem vantagem histórica confirmada."
-      },
-      "grupo": "Tech",
-      "cupom_no_telegram": false,
-      "cupom_telegram_url": null
-    },
-    {
-      "source_id": "58265483926",
-      "titulo": "Impressora Epson L3250 Multifuncional Tank De Tinta Bivolt",
-      "de": null,
-      "por": 1118.0,
-      "desconto": 0,
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-820lh-mrfymct9ombre7",
-      "link": "https://s.shopee.com.br/7pvBbUhU5u",
-      "cupom": null,
-      "loja": "shopee",
-      "categoria": "Informatica",
-      "data": "2026-10-27T10:31:03.080675-03:00",
-      "slug": "shopee-epson-l3250-bivolt-kit-1",
-      "page_url": "https://promoninjaofertas.github.io/produto/shopee-epson-l3250-bivolt-kit-1.html",
-      "avaliacao": 4.9,
-      "avaliacoes": null,
-      "vendas": 176,
-      "nota_qualidade": 9,
-      "last_seen": "2026-11-29T10:22:15.705155+00:00",
-      "expires_at": "2026-11-30T07:22:15.705155-03:00",
-      "marca": "Epson",
-      "price_evidence": {
-        "checked_at": "2026-11-29T10:24:23.315823+00:00",
-        "identity": {
-          "brand": "Epson",
-          "model": "l3250",
-          "family": "impressoras",
-          "kind": "produto",
-          "variant": "bivolt|kit:1",
-          "ambiguous": false,
-          "comparison_key": "epson|l3250|bivolt|kit:1"
-        },
-        "previous_min": 1118.0,
-        "observed_min": 1118.0,
-        "since": "2026-10-30T16:11:27.817627+00:00",
-        "observations": 110,
-        "days": 31,
-        "history": [
-          {
-            "at": "2026-11-18T19:43:22.300388+00:00",
-            "price": 1118.0
-          },
-          {
-            "at": "2026-11-19T01:56:47.807516+00:00",
-            "price": 1118.0
-          },
-          {
-            "at": "2026-11-19T07:58:40.270100+00:00",
-            "price": 1118.0
-          },
-          {
-            "at": "2026-11-19T14:11:59.879212+00:00",
-            "price": 1118.0
-          },
-          {
-            "at": "2026-11-19T20:38:05.510296+00:00",
-            "price": 1118.0
-          },
-          {
-            "at": "2026-11-20T02:43:43.062093+00:00",
-            "price": 1118.0
-          },
-          {
-            "at": "2026-11-20T08:43:45.143068+00:00",
-            "price": 1118.0
-          },
-          {
-            "at": "2026-11-20T14:56:16.818303+00:00",
-            "price": 1118.0
-          },
-          {
-            "at": "2026-11-20T21:06:11.691373+00:00",
-            "price": 1118.0
-          },
-          {
-            "at": "2026-11-21T03:07:04.713975+00:00",
-            "price": 1118.0
-          },
-          {
-            "at": "2026-11-21T09:21:34.084916+00:00",
-            "price": 1118.0
-          },
-          {
-            "at": "2026-11-21T15:49:39.275696+00:00",
-            "price": 1118.0
-          },
-          {
-            "at": "2026-11-21T22:28:23.527489+00:00",
-            "price": 1118.0
-          },
-          {
-            "at": "2026-11-22T04:34:44.503320+00:00",
-            "price": 1118.0
-          },
-          {
-            "at": "2026-11-22T10:39:02.605288+00:00",
-            "price": 1118.0
-          },
-          {
-            "at": "2026-11-22T17:08:10.573565+00:00",
-            "price": 1118.0
-          },
-          {
-            "at": "2026-11-22T23:09:14.370182+00:00",
-            "price": 1118.0
-          },
-          {
-            "at": "2026-11-23T05:18:56.069741+00:00",
-            "price": 1118.0
-          },
-          {
-            "at": "2026-11-23T11:26:43.212984+00:00",
-            "price": 1118.0
-          },
-          {
-            "at": "2026-11-23T17:29:10.872856+00:00",
-            "price": 1118.0
-          },
-          {
-            "at": "2026-11-23T23:40:06.583936+00:00",
-            "price": 1118.0
-          },
-          {
-            "at": "2026-11-24T05:41:31.228706+00:00",
-            "price": 1118.0
-          },
-          {
-            "at": "2026-11-24T11:45:18.782268+00:00",
-            "price": 1118.0
-          },
-          {
-            "at": "2026-11-24T18:28:16.488185+00:00",
-            "price": 1118.0
-          },
-          {
-            "at": "2026-11-25T00:30:06.571301+00:00",
-            "price": 1118.0
-          },
-          {
-            "at": "2026-11-25T06:30:56.788253+00:00",
-            "price": 1118.0
-          },
-          {
-            "at": "2026-11-25T12:55:53.218259+00:00",
-            "price": 1118.0
-          },
-          {
-            "at": "2026-11-25T19:06:59.427776+00:00",
-            "price": 1118.0
-          },
-          {
-            "at": "2026-11-26T03:25:55.294715+00:00",
-            "price": 1118.0
-          },
-          {
-            "at": "2026-11-26T11:03:41.276755+00:00",
-            "price": 1118.0
-          },
-          {
-            "at": "2026-11-26T20:42:50.528853+00:00",
-            "price": 1118.0
-          },
-          {
-            "at": "2026-11-27T03:19:37.984465+00:00",
-            "price": 1118.0
-          },
-          {
-            "at": "2026-11-27T09:22:57.044442+00:00",
-            "price": 1118.0
-          },
-          {
-            "at": "2026-11-27T16:11:19.741260+00:00",
-            "price": 1118.0
-          },
-          {
-            "at": "2026-11-27T23:30:07.427551+00:00",
-            "price": 1118.0
-          },
-          {
-            "at": "2026-11-28T05:32:18.461232+00:00",
-            "price": 1118.0
-          },
-          {
-            "at": "2026-11-28T11:36:54.832392+00:00",
-            "price": 1118.0
-          },
-          {
-            "at": "2026-11-28T17:38:43.815401+00:00",
-            "price": 1118.0
-          },
-          {
-            "at": "2026-11-28T23:44:07.337071+00:00",
-            "price": 1118.0
-          },
-          {
-            "at": "2026-11-29T05:53:45.678550+00:00",
-            "price": 1118.0
-          }
-        ],
-        "advantage": true,
-        "reason": "Preço anunciado 10.5% abaixo do outro vendedor mais barato encontrado para o mesmo modelo/variante nesta coleta. Frete não incluído; confirme as condições na loja.",
-        "compared_sellers": 2,
-        "other_seller_min": 1249.0,
-        "comparison_percent": 10.5
       },
       "grupo": "Tech",
       "cupom_no_telegram": false,
@@ -2904,13 +2904,13 @@
       "page_url": "https://promoninjaofertas.github.io/produto/shopee-mondial-af36bi-127v-3-6l-cor-preto-kit-1.html",
       "avaliacao": 4.9,
       "avaliacoes": null,
-      "vendas": 1180,
+      "vendas": 1147,
       "nota_qualidade": 9,
-      "last_seen": "2026-11-29T10:47:23.322013+00:00",
-      "expires_at": "2026-11-30T07:47:23.322013-03:00",
+      "last_seen": "2026-11-29T20:53:26.603523+00:00",
+      "expires_at": "2026-11-30T17:53:26.603523-03:00",
       "marca": "Mondial",
       "price_evidence": {
-        "checked_at": "2026-11-29T10:49:25.376468+00:00",
+        "checked_at": "2026-11-29T20:55:04.801017+00:00",
         "identity": {
           "brand": "Mondial",
           "model": "af36bi",
@@ -2923,13 +2923,9 @@
         "previous_min": 191.31,
         "observed_min": 191.31,
         "since": "2026-11-04T12:32:34.164619+00:00",
-        "observations": 98,
+        "observations": 99,
         "days": 26,
         "history": [
-          {
-            "at": "2026-11-19T03:09:33.775346+00:00",
-            "price": 219.9
-          },
           {
             "at": "2026-11-19T09:18:50.769228+00:00",
             "price": 219.9
@@ -3085,6 +3081,10 @@
           {
             "at": "2026-11-29T08:57:08.153255+00:00",
             "price": 219.9
+          },
+          {
+            "at": "2026-11-29T16:12:29.087250+00:00",
+            "price": 219.9
           }
         ],
         "advantage": false,
@@ -3110,13 +3110,13 @@
       "page_url": "https://promoninjaofertas.github.io/produto/shopee-wap-fw005705-10l-127v-1400w-cor-preto-kit-1.html",
       "avaliacao": 4.9,
       "avaliacoes": null,
-      "vendas": 1170,
+      "vendas": 1200,
       "nota_qualidade": 9,
-      "last_seen": "2026-11-29T17:57:16.201830+00:00",
-      "expires_at": "2026-11-30T14:57:16.201830-03:00",
+      "last_seen": "2026-11-29T20:53:26.603523+00:00",
+      "expires_at": "2026-11-30T17:53:26.603523-03:00",
       "marca": "WAP",
       "price_evidence": {
-        "checked_at": "2026-11-29T17:59:07.002422+00:00",
+        "checked_at": "2026-11-29T20:55:04.801017+00:00",
         "identity": {
           "brand": "WAP",
           "model": "fw005705",
@@ -3728,13 +3728,13 @@
       "page_url": "https://promoninjaofertas.github.io/produto/aspirador-portatil-wap-car-potente-180w-com-reservatorio-420ml-bicos-extras-cabo-3-7me.html",
       "avaliacao": 4.9,
       "avaliacoes": null,
-      "vendas": 275,
+      "vendas": 279,
       "nota_qualidade": 10,
-      "last_seen": "2026-11-29T17:57:16.201830+00:00",
-      "expires_at": "2026-11-30T14:57:16.201830-03:00",
+      "last_seen": "2026-11-29T20:53:26.603523+00:00",
+      "expires_at": "2026-11-30T17:53:26.603523-03:00",
       "marca": "WAP",
       "price_evidence": {
-        "checked_at": "2026-11-29T17:59:07.002422+00:00",
+        "checked_at": "2026-11-29T20:55:04.801017+00:00",
         "identity": {
           "brand": "WAP",
           "model": "7metros",
@@ -4157,7 +4157,7 @@
       "por": 221.55,
       "desconto": 21,
       "imagem": "https://ae-pic-a1.aliexpress-media.com/kf/S4a4c6ebd7d454bc8ab938533ef6cb802Q.jpg",
-      "link": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLeKHsRf9R2jgKD32Axm5na4bRJdkhGVyv3GcDgMjmYrrZWinWctR9gnPwA4o2uQXlpdGIWqkhx1iSoRREc5rhRzcwWLUXO1IRggFKsfrhJdnLMq69OGOrKF8SdnoVio7msGHqC1kwryxbgakrw1y29eU5fibRT1eqQpOU7hgiHcrG4mYx1vVbD5cvOddPQ7yQO8KOVM4ZFlbDouTsrfYAuoyx1n43x0545KXR2qxw6uI3cTjvNxdoFGQQgOEQJqDs3QICNuFJQA4AS6kJU06wcTWGbyN5pA7O3HzRr3OOsA7YnUpOTP7z9VWtNVAKNxBpvF3kpx0FTKZRrCrsTc55Cs5T3laKisg2nhqYvmUB8QpKgURFrW2zMHr0JK5h6sx5qzMSSghKPJBblcpbfmI7jqCKt2ZuJOPLcmBtstlYA6kgfOJiiguamKzcq6IryJpysTIasb1HXh5DoFQ88d4AZsunlySMRPD6cLMK7SpgqGRN3bXh5hgpGHxDm9xf4HfqNq9SzLY3L2V99L4sKthp8jqJGt8z7Ot7zlfDCwGOCK796E66Ovmr0NhcR0jvRSya0xzgOaAXuIqzSvxPR37tnePLnrYeOkqhWgRUdvuYVKR2NeHweFDQTH6fFunIhYqWnMv3i86PJXV70Pnssu8wwz2tLePWN7XVxYoYyxSDLJzHUIZ8gQf70N3Fh1Qm6NV3jEqBXE1HT97zPrQYK1ovjlrpq5b6AxTYKmcxbbSoBHaLqOSc9EHcP8XGAVyf1mCqKWlUqOm",
+      "link": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLeKHsRf9R2jgKD32Axm5na4bRJdkhGVyv3GcDgMjmYrrZWinWctR9gnPwA4o2uQXlpdGIWqkhx1iSoRREc5rhRzcwWLUXO1IRggFKsfrhJdnLMq69OGOrKF8SdnoVio7msGHqC1kwryxbgakrw1y29eU5fibRT1eqQpOU7hgiHcrG4mYx1vVbD5cvOddPQ7yQO8KOVM4ZFlbDouTsrfYAuoyx1n43x0545KXR2qxw6uI3cTjvNxdoFGQQgOEQJqDs3QICNuFJQA4AS6kJU06wcTWGbyN5pA7OGtCCy6mfV0kLyfhmBDoh4Nx0pwIpVnYVcHwG22q9Ic8AxEL4Y7eaza6VjbxlvVRnzWok6osuqCNuAaIk9qwkjJUTtJQyBSa8sENxtt7Kyw9QQHNi3QCy4lKft6HP80XLjV90iWB4OnzRKBQdCLBmLuKq3uOCbsjorXDeKdqPkyIotfhqi3F0BxA5Y1lBZTNVVEmdi65nUQDPbzWNXRPEXoWUUleil8r9cREo9UcqNZx8qDye7IhLUZx9jQOa9GolxSyySaLcqux4aUcknZjWrCL8HoaKzfIfJVLXKMV1TAmbP1fh1v9a85l2k0VqjXhFjg1KOnzrNOWRYbenHO643uZCjlslNCuMiLHL4cP3hslbAalXBXjmu9oaCShfwHI6d4ptBaZG24jgAwVfvu73dMuRUs1kxYeZVAc6VpZ5KBfRmOL8sd6j0HbmCsuRQp4ajHfIvQO8QnAYnp0lBFVVf9c5EGK65m7vb9BzKEO",
       "cupom": null,
       "loja": "aliexpress",
       "categoria": "Smartphones",
@@ -4168,8 +4168,8 @@
       "avaliacoes": null,
       "vendas": 524,
       "nota_qualidade": 9,
-      "last_seen": "2026-11-29T20:41:20.409511+00:00",
-      "expires_at": "2026-11-30T17:41:20.409511-03:00",
+      "last_seen": "2026-11-29T20:53:26.603523+00:00",
+      "expires_at": "2026-11-30T17:53:26.603523-03:00",
       "marca": null,
       "price_evidence": {},
       "grupo": "Tech",
@@ -4235,7 +4235,7 @@
       "por": 174.63,
       "desconto": 55,
       "imagem": "https://ae-pic-a1.aliexpress-media.com/kf/A4a556ad33300499cb808b282ee0eb1cbY.jpg",
-      "link": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLeKHsRf9R2jgKD32Axm5na4bRJdkhGVyv3GcDgMjmYrrZWinWctR9gnPwA4mSII936BvEDr6uqRPwyg49AJn9EQJI2mjFjfprrtOhdve7n9lRXxWEL0U6lquDkRn0HPMabKIlIrasyVw5b0YIFCyXg07sOcjKnOOjG6ViySDbvWSKfl82xybphs11KnBLXXqnaj7rCUkaH61IqRrGM6PjFXiLZTIfs02Rnf2pdaIbztEmdZmBlpQFBmx0FiLnaPGtth9DyXjK9oEq01hsWds3MJSXogHikLVLatIzZSlZvSONQtQWV5cMh14jg1kWY7UX589OrrMNVUPUKs8t1ohmAhMgTA91lquBjuhrswb5XzG5eXAQItuorFjF6fk2VuKGhYSnMYBLzXGXTnOGusKuFHko5smGJM2lOcS9FU34JxQZrSECSEPwTCo6Szyv9bMofjLiKlTm26WLNDaPSgn3JtKNJCAP8FizqTji6xPrW0093VKBpOka4sAmLIR72Ng0VnnxXuH4mDhPf3j97FD67HMl7OYOjSi0B0Ou66eckcgg2S9eHcJnmdqIhiFubnJoZWs32W6OeaDB0q53jksE66eoOtfhvYuY6CkjoxpxR0eqScq1596Zp9IWW7sIoa48cavWRZXup07fF5IGNG9swTtb4WnbkKU42nomAFijHp4XbKJgI2BeLbkIXxoDAy2bXTSK69jlMLbwz5uC95rDvw82RcgPYS9EcLvntGz3i4FEeVvRPV6QQnr64Xs73OUuQQiVtoO",
+      "link": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLeKHsRf9R2jgKD32Axm5na4bRJdkhGVyv3GcDgMjmYrrZWinWctR9gnPwA4mSII936BvEDr6uqRPwyg49AJn9EQJI2mjFjfprrtOhdve7n9lRXxWEL0U6lquDkRn0HPMabKIlIrasyVw5b0YIFCyXg07sOcjKnOOjG6ViySDbvWSKfl82xybphs11KnBLXXqnaj7rCUkaH61IqRrGM6PjFXiLZTIfs02Rnf2pdaIbztEmdZmBlpQFBmx0FiLnaPGtth9DyXjK9oEq01hsWds3MJSXogHikLVLO9gByHZgYnKDQ5GoXiWkwD6JOBK6jNnAm88pZbB8CCaoLnqHk6k1aji06mIn04FdcDxEh9qjxH7WWRZ655oPRrzdGm583aRxZehD4ubEvko5xt9fBMktYhugpEEx1jWIVkvi42u6lb0AfvYfWEVaPzNqH9bl9sBgn3dFDdy8IRXZY1q3QdDC4A3nJvrDeag1Ib3d6VQZu6ewMtFWH7Uk5LlTaxAzcoMPDq8WwTjskpHNFWMCp19Omxft1IcNyciE3fJjtvRjwqyWQwQM4oJKBz2LKVvQsOZeym8aVrCLdJptabMFgXTSYunMPjSB7BRVjT7DCRbdJbtDhTFWduD8rf3ASPkURwwk16oUxnCljD7VoJef0iGW4Ssy4K85zXemt3TjHrX3vGktqnYVYgeyJokmbqk28xE1I8QXJyOF8uruiDeV0RHAQCfZVDSjYXsHPVm8r0QZagVREYv52KWp6ATiCq5UHqiHU0esv1s",
       "cupom": null,
       "loja": "aliexpress",
       "categoria": "Hardware",
@@ -4246,8 +4246,8 @@
       "avaliacoes": null,
       "vendas": 1161,
       "nota_qualidade": 8,
-      "last_seen": "2026-11-29T05:41:41.812922+00:00",
-      "expires_at": "2026-11-30T02:41:41.812922-03:00",
+      "last_seen": "2026-11-29T20:53:26.603523+00:00",
+      "expires_at": "2026-11-30T17:53:26.603523-03:00",
       "marca": null,
       "price_evidence": {},
       "grupo": "Tech",
@@ -4287,7 +4287,7 @@
       "por": 41.79,
       "desconto": 23,
       "imagem": "https://ae-pic-a1.aliexpress-media.com/kf/S353393572c3d4af8a224eb3d23f11d41n.jpg",
-      "link": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLeKHsRf9R2jgKD32Axm5na4bRJdkhGVyv3GcDgMjmYrrZWinWctR9gnPwA4oLYhJFYjKK9WWeNl8GS4dZ6IL0PFdPyXZVbH0kI9s7hesQZEp7lOEOKhUhfMbscYKnoLlhEcnsHvWhbudVBtRI2RyUmYni36m4Yk0M1eP7q37BlJVtJOt9S59xrm4uUlFaCkc2WRF18xX0oKVAS7gdKFFTi49djldOlL4OcR3urjJvp33xT5BCQ1cElCNdaluJr2PbPQnRrQ6j06XAQVbfM02FFAJH5MNj46BStFdMXFIoeEtby3Vq0FgD6vJIBVfMjM8tpxSeKNXMByJRHv8Q5vlXddbtOTS9GUOBXUcgJwJmOo6IMyChlgs45GZ2TiPFFbjvHGqIhQcUEDwFsPs9ROrO5KpmekyTzTrgi3pfBDFYZdA8rKmBVj6USxFIgvxnefXY6lElTgX0eqJzYWFcw6ASjLs67mmENl4S9wm6ue9VOXhhcfckXGD8iKFXp8Dln8HLfNHzqCEITvHwjZiWSQN2EA3Kzzsq2YtElni9EJqngJT3CdUeBRS42OzUiuAA5aBmoCO5jlv64nQFIjdgQ3ZjWvFbjnS8CEdlJGntUafhAnTSlpXXWSDJFzCfOTPVvPqEMCDlrdXtG6sK9oFScm5xC1HPkf1UEy9HVt8s2DnBUjyFsI2DQMaNQU6m2Ig3uBw7HFx4iQfxFeupDApEAkDS0wCu0FlWoyjnVafDwSCnVjmwjDq6fBhI4tCp1LVVVyGMvz4jjBR",
+      "link": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLeKHsRf9R2jgKD32Axm5na4bRJdkhGVyv3GcDgMjmYrrZWinWctR9gnPwA4oLYhJFYjKK9WWeNl8GS4dZ6IL0PFdPyXZVbH0kI9s7hesQZEp7lOEOKhUhfMbscYKnoLlhEcnsHvWhbudVBtRI2RyUmYni36m4Yk0M1eP7q37BlJVtJOt9S59xrm4uUlFaCkc2WRF18xX0oKVAS7gdKFFTi49djldOlL4OcR3urjJvp33xT5BCQ1cElCNdaluJr2PbPQnRrQ6j06XAQVbfM02FFAJH5MNj46BSHvARzb7MSPcL2RqjJPXFCmDAeWMAyxK5luSg3pRTdSEytiRacScTbWFUtxZuvVp2nraDcAcgkjySKjUg8jVDOU7zs2CpKCBUGyx9syKL7xQc83YU8X6aaACeT3qzGF1mlopt7XPDK9FUJeBqdcar1WY0eZXqih7f9TzPXWrIb8RzuJTVPRU19zk3HPtFFiBfaD3sO38Yp8jpPFNTT8Pf9S36FQxaDzIPL5JwWdaneXQlF7kZKyK5CBgKdgy6IUbmuUdEYl8MIUkyt2lIvfzblLqoctOdO6zzwYd6C2kblmxN9SHt9AKWXGSU207n4lYx9mauVgPr1USdoNn3pbPUtWQfq3WZugncDDu6iTmteVNOF9slPwNsgXYaOSxf4dqtySXKKpuEUwiniGT7Vsvd6UprPR3UEcO8JAebkNMldSsKj6qm5hMJoBAmZiGDX8MSifTweEXIxfcHDVlolmP5KuQw4Brxejlv0pqAox7",
       "cupom": null,
       "loja": "aliexpress",
       "categoria": "Audio",
@@ -4298,8 +4298,8 @@
       "avaliacoes": null,
       "vendas": 391,
       "nota_qualidade": 9,
-      "last_seen": "2026-11-29T20:41:20.409511+00:00",
-      "expires_at": "2026-11-30T17:41:20.409511-03:00",
+      "last_seen": "2026-11-29T20:53:26.603523+00:00",
+      "expires_at": "2026-11-30T17:53:26.603523-03:00",
       "marca": null,
       "price_evidence": {},
       "grupo": "Tech",
@@ -4313,7 +4313,7 @@
       "por": 242.53,
       "desconto": 46,
       "imagem": "https://ae-pic-a1.aliexpress-media.com/kf/A920a153ccefb4dc387c2e2910c28c1472.jpg",
-      "link": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLeKHsRf9R2jgKD32Axm5na4bRJdkhGVyv3GcDgMjmYrrZWinWctR9gnPwA4o2cPsrwDxkHvYl7WKnSMo3VNWhVY3wp4okj2FV17b6bUuL4dbaDclBq2wrEEN215ENrL52Fohnb7GhDCAVjBi9JtFs155sV2yqaABgNCmm4EEG3sT8Qz84ZwFX0S72c0sfGpCojnRJra5tI4uh8SICGPrFgqGM61zMC6SoPBU7pvKV6ahPbOUNMUL7C3kCyQ5D5b3vvZUAEqOm3B7gVgWdlDmuskNXWCWyPD3UnNCnqyNTbUuHWOnDTIAdWjOYN9ZO9RiGaTYFhWPpydD74moItybavuY04jFmYvJR3zSrkN2HqcwtNkPogUBgDx2QiyDPMdPZXvFGmOwRzrfPxXhzxCLDMeThyFuoymlXGuOQqel8M5Sckn3wsbITqlhqIcEBOZTi3nNUqW5XsNx81r3NEwhtTI0523keZF9S8yt6d6Rd0g5a6g7h6yhL9VvSnSAeeWKhx1aquNKd1o5HoahqNPI1wtIPFICVQA02YOJZFzrbqYUQXCqzSnVtA23GWcqpkZISVKHlMiumwgrHej1w4dQaeOXrtU0X9zdQ2iku4GlEAoGPIqP202NkqaR0ZY4SLSAHydkMYneJ6K8xIYoEy20XxPrlbzpfkrzw0egFwRZEQ7u1xqfyCvWil9gEPSygoxGP32nL0mbo6XYSIhqITzvyIIXTmeScRC9saqcgzQXLCJGuq9EJNjqtsqk8llfA9ODkO8cUUOW",
+      "link": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLeKHsRf9R2jgKD32Axm5na4bRJdkhGVyv3GcDgMjmYrrZWinWctR9gnPwA4o2cPsrwDxkHvYl7WKnSMo3VNWhVY3wp4okj2FV17b6bUuL4dbaDclBq2wrEEN215ENrL52Fohnb7GhDCAVjBi9JtFs155sV2yqaABgNCmm4EEG3sT8Qz84ZwFX0S72c0sfGpCojnRJra5tI4uh8SICGPrFgqGM61zMC6SoPBU7pvKV6ahPbOUNMUL7C3kCyQ5D5b3vvZUAEqOm3B7gVgWdlDmuskNXWCWyPD3UfQoqy5lGoqtZ5ZAJB02Jl7jf2ch5h0WHeqVxgejlaNxDyk4k2DcNIvFwpixWiuk2TM1obSeR4YUvidBYLr0cZAxjTz4b0egvskggbewcNhYJMZYkUGmSIJiuToyJX8shGHRQebS0hbAQw3PgxFuhgOeIxEW9vFrguplL0SArmzKDwXkQ3GgC9lMwjBf8e2DSLrc98Dx3DeemWIqxlE6MmMyzZmjmQ1K8goHAf1mIDpIIDiXttcr5DCYUU70wul9QPUEKSEbuJkHUbbt8EIBPsEdO8MU3UiALN7zXvsrgOZQEnGB6BfUGvSkIxnVOUTxt4WmL9xOay91Cf43GBl8mTK3p0xENR25hCifxjeNe9zmNSWgmz75cCmHoIYbiagbrGtOu1eumbz4tGGUG5kWzpyJdCl32MRdastl8evHeyxsyrToTAZ1sRd4m3vPM0ifwJbZ86sWLCZvqECYsE6GGCR7d0BYK4w0n6GC4T6a",
       "cupom": null,
       "loja": "aliexpress",
       "categoria": "Eletrônicos",
@@ -4324,8 +4324,8 @@
       "avaliacoes": null,
       "vendas": 2587,
       "nota_qualidade": 8,
-      "last_seen": "2026-11-29T20:41:20.409511+00:00",
-      "expires_at": "2026-11-30T17:41:20.409511-03:00",
+      "last_seen": "2026-11-29T20:53:26.603523+00:00",
+      "expires_at": "2026-11-30T17:53:26.603523-03:00",
       "marca": null,
       "price_evidence": {},
       "grupo": "Tech",
@@ -4336,10 +4336,10 @@
       "source_id": "1005008774483451",
       "titulo": "HAYLOU Solar Ultra GPS Smartwatch 1.6” AMOLED Display 5ATM à prova d'água GPS integrado Bluetooth Chamadas telefônicas Relógio i",
       "de": 894.75,
-      "por": 365.99,
-      "desconto": 59,
+      "por": 402.63,
+      "desconto": 55,
       "imagem": "https://ae-pic-a1.aliexpress-media.com/kf/Ac19249cd5b2c41e5b11d2e0fde8f21dcg.jpg",
-      "link": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLeKHsRf9R2jgKD32Axm5na4bRJdkhGVyv3GcDgMjmYrrZWinWctR9gnPwA4kIFhsS99ghALkZBpv4QbJdwLUROsFnb6OHZoTTUbMrTaduUjOpFhdRKekDPcYIVUQ2y2UzzkWtRO0ibfKEXm2lJNcllQIdc7GRNCQDBvhz6dEMsfavdZG5wB4RaKASvXIrHhPSacGb42h34c7HIKJ2cvPjn3phUx5Pwz8yREXdBrsiQrQTS8SAZV1TaKBmzPtPdoCuExBKioqpMvuoh0p8PBDCcHMvoOYdJvLX0NiGfYdxe2GZRUYtzMb1N5NQsFHxE4whDdOoOkH4LH2WzRtprUj6KpJf6bZJbV5xHb8VW0uOzY6Txfj67G3G3TNQImC7EscZHPsFc8tEiaEWmE4ACqYZrG31GQhDOx3GXsmm8KRzdto7PeJblKLu2WOZnVQWaJJHKarnAt9r1hIUulytNfYVaYWfT8BE7Egxjy8swWJM8jqdmu3CS7ZMoaoWCtc9NCeEyUGR8LwXmLx6Cszry1r4jpNIRt0tqYKmFxoSMKizc1fSBvzfnvqUC3n6OraS4wMbRDDhz8ingYRS0dJyBi6YEqbY5FGt0RNLq68vRVYtCEoPN11v9qyKqa46HthLGuYHlYHfy6u8gjmaPhwxZ659iqIociP8vweB735JVkjN1NQxm6wE2unNAd8QBIPnicm97VU5vxyJw1tGT2be7PEgK7GyMJ5AoNUJ2Dq0Dp2tnCLrF40JCSn8jIemtnlYlYDeuhZBCut",
+      "link": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLeKHsRf9R2jgKD32Axm5na4bRJdkhGVyv3GcDgMjmYrrZWinWctR9gnPwA4kIFhsS99ghALkZBpv4QbJdwLUROsFnb6OHZoTTUbMrTaduUjOpFhdRKekDPcYIVUQ2y2UzzkWtRO0ibfKEXm2lJNcllQIdc7GRNCQDBvhz6dEMsfavdZG5wB4RaKASvXIrHhPSacGb42h34c7HIKJ2cvPjn3phUx5Pwz8yREXdBrsiQrQTS8SAZV1TaKBmzPtPdoCuExBKioqpMvuoh0p8PBDCcHMvoOYdJvLYaQwyqQGm3c5NAgED1dW5cljBk0zipXOe2gBuO17IAP5qUbNlNlUsowmiFuU6EiUvUIWDrS9pWgJbvl68bUxb6V7bs7hHV1EaI6tTv53FpdhTRx1O7BuvI7VIHsyA3zLHsfGqCXvYizbwD9z31cZe0dvxkjWqBtLDtdY3gL1Rezt8bhfbTzPqPlMHQofj5neJq7OcbAwvwHFoT3q1wGRVAa2vjLw5u20ud5FU6HgIvv5hpuQXbzuWjXC3UrdKw5QQtrdSbPlJ6XMTOp7TUJOWjTsFMMEFRMSVMJVvai9TlHM4T8p2qSzEpOtaJquNw1wtcWLEnNLnUkmoRAVgXnHVWxDAjgwuNi9ys8mcpFBZJ3Esn9zIV5Kz9WekFcdcS28kdo76hCroNvfIkQJvtU1BhSVxhVn7GXUow2S33ey8gFiCt9S4Rp7zM5QL3S8mc5xBeq54R1CboUfXP1NIYh9x64yEyHClK64dFjY8TED",
       "cupom": null,
       "loja": "aliexpress",
       "categoria": "Audio",
@@ -4350,8 +4350,8 @@
       "avaliacoes": null,
       "vendas": 1879,
       "nota_qualidade": 8,
-      "last_seen": "2026-11-29T20:41:20.409511+00:00",
-      "expires_at": "2026-11-30T17:41:20.409511-03:00",
+      "last_seen": "2026-11-29T20:53:26.603523+00:00",
+      "expires_at": "2026-11-30T17:53:26.603523-03:00",
       "marca": null,
       "price_evidence": {},
       "grupo": "Tech",
@@ -4573,7 +4573,7 @@
       "por": 82.74,
       "desconto": 54,
       "imagem": "https://ae-pic-a1.aliexpress-media.com/kf/S15c2d01242b84313a612744d1251f53aS.jpg",
-      "link": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLeKHsRf9R2jgKD32Axm5na4bRJdkhGVyv3GcDgMjmYrrZWinWctR9gnPwA4EHgM1WQTLyNb6JGpbPqfJ2eiLrTCAFG6rH3J4Zkt5nba7fDD1NmSY9z4xOcFgzIDUe6yeur8iGIEVuLjihfbixZnTmeqwl0wrlPnuG4pOT3y3zsf43cwL3ccy0DkUAetc2VjrPHbIFjrv4sANQjXER3BmIEn9QGzmY9sEcWIrgnitASSOBoVluqhzfTC4FOUzaO0Ewxr61yOb0Y4eAXukGyV5szfLXdVee5MjoBOOMW0kHOKA6IvPAiNEgkgxXUVz6PgGLmV81Q76fqGMiTHkqKLIMPg5S5QbT58HJAMlUdY5fdXRze7ATRUnkQUs7k6VpMTzjWhvCtq8wMzUSn7lGLEbEEEcD8TfZ3KmzWDbniLQ5w0kzzxhgR3INQHMW98pV4HAGc6iI8FsZnGqF9M050SYjdlU0h4oiOl1l2P6jGzhvY5qSYBWHyx7dJxWFr8YposnmjUcJSWm7qqy92QQoSN49t3O5LDdTCOBJTPaxoza2orN5q95s5SDw3jGhywkMsTBSAq3CnscUAC6Ge41xR8qmRQfWTfGnIGb2o5w2Jq1oP7XEcZkec2QTkLtCZkJp7b5I5Bluyp4fequt0d9y24KVG0kFeZnWt40Kjup9QLtRAHW9TYv59xSAAv7ztcXQgIHiPS6HsvD8RPUXUUWHc5pvgVQbKhVsXlUEJ4glXvrLGHQzFPbAIYlOpFpzBCVWjoEekRLAgh6",
+      "link": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLeKHsRf9R2jgKD32Axm5na4bRJdkhGVyv3GcDgMjmYrrZWinWctR9gnPwA4EHgM1WQTLyNb6JGpbPqfJ2eiLrTCAFG6rH3J4Zkt5nba7fDD1NmSY9z4xOcFgzIDUe6yeur8iGIEVuLjihfbixZnTmeqwl0wrlPnuG4pOT3y3zsf43cwL3ccy0DkUAetc2VjrPHbIFjrv4sANQjXER3BmIEn9QGzmY9sEcWIrgnitASSOBoVluqhzfTC4FOUzaO0Ewxr61yOb0Y4eAXukGyV5szfLXdVee5MjoXRWUlIxC7knOWeROqe9ThZ2AsxB18RUKJBXdMc4yGd9k0GFhQDLeSDBK9uXpq8zPJbj84t6D42UaIblGptuScJlnO3AwFK4UqYoSHk6gi9gN4pLwfIq95kq7Yx6FySDzZUduw5LNP63Bmc5XtGGQ1SzfPCY8cnPyQhihy1anauyZ2CZNxxfulXroHlrDhtBu9G6ST5kHJk0QtARdKYGFtKVMHxvt1F75MwpzNaffdFCPgBDhA5uDYKu0gd64BWFFsTn68XKTkv2X3L28J5CyB17fWPwDbfA6dmKGwMKYHQakn7q9K5BDZoBUuuW5m4ZLbXehaAGSoqMBAq9ueLBtzdn3frSBxwq6kpYZTctkXcv3YtejlSf95rdQdF5oJ0sUcWVMxwpsnahT5tHhyE8C2AdVMMvJ3GZyN90iF5aN9Jq7ECojKcRpyrkEt3Fjh3zG5VCT8FSoJeccKgkStV7nfS8d539YoLFFI55gzzQ",
       "cupom": null,
       "loja": "aliexpress",
       "categoria": "Eletrônicos",
@@ -4584,8 +4584,8 @@
       "avaliacoes": null,
       "vendas": 2489,
       "nota_qualidade": 8,
-      "last_seen": "2026-11-29T20:41:20.409511+00:00",
-      "expires_at": "2026-11-30T17:41:20.409511-03:00",
+      "last_seen": "2026-11-29T20:53:26.603523+00:00",
+      "expires_at": "2026-11-30T17:53:26.603523-03:00",
       "marca": null,
       "price_evidence": {},
       "grupo": "Tech",
@@ -4651,7 +4651,7 @@
       "por": 39.04,
       "desconto": 27,
       "imagem": "https://ae-pic-a1.aliexpress-media.com/kf/S7a1bd2dfd64f470396e3aa33150aba706.jpg",
-      "link": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLeKHsRf9R2jgKD32Axm5na4bRJdkhGVyv3GcDgMjmYrrZWinWctR9gnPwA4nzMUBPFScnpm1tGILXXdUsjO3kcTdiJPPnmd7pYbqzFerTuFgj7PaAStKnvzbJAe3lawCPcL62Czmh6eNuRShiVUgBoWuVmAypG93t1C7jsdVAweuC4LHuu4cVu8iLroZPQOXO6CFobuj7nA6dtt8ZGzPt9cYna8TFies410qF4RKS70Q5rLbyp3iHStz3F1f2BMLStM8pXPN9zEE5UNZHLDrlZXV0LNtSDksFpT9E8GD1qsTlEXmjyOri7x3ORQ0SomDp3a6WjksWjzCuLqCQlRFKVkGkqZ9n5Tdhmz30eLsQ6cpnl8K18lt5bdLH5xb08ZS0bo6QxXR1eyuuNDQp1aC2z3KGTO4qoJuMSEr96quJOTNmy8a6wdH6CGSZ6GFCAEwItc6bE1n9BvF1SxZ4UuSi0qsOc6pWRmsosDfSvo9A3lz1bMmHrFZ4pTF3WRVBhHVRAJHDmLvBtlCWXmd58vkE4TVMMQSbXsWvy0HMcvXgmjk84ZcJ7EzWr9vLa7U3tcpycp8F8sdN3ry64xux0mczDZ4JZRS85nTLBti2RtpgJQsMrXvc3RWFyp3tlpnWGptGeq5wGirJUiv8eMQsc1Mtx9OzjMMAPXavQvsogupcFjTZSiVcMjQqZOLWCpF5nJ3nM8D1ZQUvXCZdrzNCt4Kevhv5wIAj1rNGZ0SLCzcqPN1EzELRBFMc7K9oAB5xzIh2xuI83ZF",
+      "link": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLeKHsRf9R2jgKD32Axm5na4bRJdkhGVyv3GcDgMjmYrrZWinWctR9gnPwA4nzMUBPFScnpm1tGILXXdUsjO3kcTdiJPPnmd7pYbqzFerTuFgj7PaAStKnvzbJAe3lawCPcL62Czmh6eNuRShiVUgBoWuVmAypG93t1C7jsdVAweuC4LHuu4cVu8iLroZPQOXO6CFobuj7nA6dtt8ZGzPt9cYna8TFies410qF4RKS70Q5rLbyp3iHStz3F1f2BMLStM8pXPN9zEE5UNZHLDrlZXV0LNtSDksFA4sAc7y9i9mUP4Q35imGDnTqQRlGpyLgshY6Tapz7wl5GOJNXbiU86VsbEMJcFPYzxeIWeOdwJoDpNm9fqiUJvhKRXWxHkNcB8FUtjZPUdFkmKWjEkvPNhotfefo9PC35ad3JbBkN0x10oibekbptQiKwA8dNQtZTS8FjAWEu2dLC81j2rAo2SC0r8zHrBdoCg5CrwMF4wd6y6uf6TizsnvJC9fQl5tRQzXobHVN7c8UlPVMsLXfWBAayqWbzrpV5Z3DZh9zVujVnzR29PJTK8J09V9dlmOMhn88AkGGkAJSwgSIbgo1Hi9fxy4NQqCdOppMGDL1CMr5vc65J2djTzYy1LkbIB9tcMXm1gt2ZWTQdMR7XMaGTPNPpbGEOJSwLaPVSNKYwEO4UfjrtItkUwVmkNWl57uPFeZkxjVVDCwHsyMYwrbIQBevNzrdsnHyBqTTmAO0K8DNThUYNX5gPtF8UbmbOdOO3ITrS49",
       "cupom": null,
       "loja": "aliexpress",
       "categoria": "Audio",
@@ -4662,8 +4662,8 @@
       "avaliacoes": null,
       "vendas": 530,
       "nota_qualidade": 9,
-      "last_seen": "2026-11-29T20:41:20.409511+00:00",
-      "expires_at": "2026-11-30T17:41:20.409511-03:00",
+      "last_seen": "2026-11-29T20:53:26.603523+00:00",
+      "expires_at": "2026-11-30T17:53:26.603523-03:00",
       "marca": null,
       "price_evidence": {},
       "grupo": "Tech",
