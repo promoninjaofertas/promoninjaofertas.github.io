@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-11-29T08:45:05.687594+00:00",
+  "atualizado": "2026-11-29T10:07:24.496385+00:00",
   "ofertas": [
     {
       "source_id": "pechinchou-73620",
@@ -19,39 +19,13 @@
       "avaliacoes": null,
       "vendas": null,
       "nota_qualidade": 5,
-      "last_seen": "2026-11-29T08:45:05.687594+00:00",
-      "expires_at": "2026-11-30T05:45:05.687594-03:00",
+      "last_seen": "2026-11-29T10:07:24.496385+00:00",
+      "expires_at": "2026-11-30T07:07:24.496385-03:00",
       "marca": null,
       "price_evidence": {},
       "grupo": "Casa",
       "cupom_no_telegram": false,
       "cupom_telegram_url": null
-    },
-    {
-      "source_id": "pechinchou-160895",
-      "titulo": "Combo Egeo Banana Colônia + Melancia",
-      "de": 329.0,
-      "por": 148.0,
-      "desconto": 55,
-      "imagem": "https://assets.pechinchou.com.br/media/img/products/external-image_DHGYn7P.jpg",
-      "link": "https://meli.la/2L48pPK",
-      "cupom": "MELINAFINAL",
-      "loja": "mercadolivre",
-      "categoria": "Beleza",
-      "data": "2026-11-28T23:24:32.522632-03:00",
-      "slug": "combo-egeo-banana-colonia-melancia",
-      "page_url": "https://promoninjaofertas.github.io/produto/combo-egeo-banana-colonia-melancia.html",
-      "avaliacao": null,
-      "avaliacoes": 20,
-      "vendas": null,
-      "nota_qualidade": 6,
-      "last_seen": "2026-11-29T08:45:05.687594+00:00",
-      "expires_at": "2026-11-30T05:45:05.687594-03:00",
-      "marca": null,
-      "price_evidence": {},
-      "grupo": "Moda",
-      "cupom_no_telegram": true,
-      "cupom_telegram_url": "https://t.me/promoninjaofertas"
     },
     {
       "source_id": "pechinchou-160896",
@@ -71,8 +45,8 @@
       "avaliacoes": 10,
       "vendas": null,
       "nota_qualidade": 6,
-      "last_seen": "2026-11-29T08:45:05.687594+00:00",
-      "expires_at": "2026-11-30T05:45:05.687594-03:00",
+      "last_seen": "2026-11-29T10:07:24.496385+00:00",
+      "expires_at": "2026-11-30T07:07:24.496385-03:00",
       "marca": null,
       "price_evidence": {},
       "grupo": "Outros",
@@ -97,11 +71,63 @@
       "avaliacoes": 10,
       "vendas": null,
       "nota_qualidade": 6,
-      "last_seen": "2026-11-29T08:45:05.687594+00:00",
-      "expires_at": "2026-11-30T05:45:05.687594-03:00",
+      "last_seen": "2026-11-29T10:07:24.496385+00:00",
+      "expires_at": "2026-11-30T07:07:24.496385-03:00",
       "marca": null,
       "price_evidence": {},
       "grupo": "Moda",
+      "cupom_no_telegram": true,
+      "cupom_telegram_url": "https://t.me/promoninjaofertas"
+    },
+    {
+      "source_id": "pechinchou-160895",
+      "titulo": "Combo Egeo Banana Colônia + Melancia",
+      "de": 329.0,
+      "por": 148.0,
+      "desconto": 55,
+      "imagem": "https://assets.pechinchou.com.br/media/img/products/external-image_DHGYn7P.jpg",
+      "link": "https://meli.la/2L48pPK",
+      "cupom": "MELINAFINAL",
+      "loja": "mercadolivre",
+      "categoria": "Beleza",
+      "data": "2026-11-28T23:24:32.522632-03:00",
+      "slug": "combo-egeo-banana-colonia-melancia",
+      "page_url": "https://promoninjaofertas.github.io/produto/combo-egeo-banana-colonia-melancia.html",
+      "avaliacao": null,
+      "avaliacoes": 20,
+      "vendas": null,
+      "nota_qualidade": 6,
+      "last_seen": "2026-11-29T10:07:24.496385+00:00",
+      "expires_at": "2026-11-30T07:07:24.496385-03:00",
+      "marca": null,
+      "price_evidence": {},
+      "grupo": "Moda",
+      "cupom_no_telegram": true,
+      "cupom_telegram_url": "https://t.me/promoninjaofertas"
+    },
+    {
+      "source_id": "3273376",
+      "titulo": "Ar Condicionado Split Inverter Tcl Semp 12000 Btus Frio 220v",
+      "de": 3694.9,
+      "por": 1369.0,
+      "desconto": 62,
+      "imagem": "https://i.promobit.com.br/400/441245939417958793041878757374.png",
+      "link": "https://meli.la/238dGbp",
+      "cupom": "MELIT94",
+      "loja": "mercadolivre",
+      "categoria": "Eletrodomésticos",
+      "data": "2026-11-28T12:43:39.817073-03:00",
+      "slug": "ar-condicionado-split-inverter-tcl-semp-12000-btus-frio-220v",
+      "page_url": "https://promoninjaofertas.github.io/produto/ar-condicionado-split-inverter-tcl-semp-12000-btus-frio-220v.html",
+      "avaliacao": null,
+      "avaliacoes": null,
+      "vendas": null,
+      "nota_qualidade": 6,
+      "last_seen": "2026-11-28T15:43:39.817073+00:00",
+      "expires_at": "2026-11-29T12:43:39.817073-03:00",
+      "marca": null,
+      "price_evidence": {},
+      "grupo": "Casa",
       "cupom_no_telegram": true,
       "cupom_telegram_url": "https://t.me/promoninjaofertas"
     },
@@ -123,58 +149,6 @@
       "avaliacoes": null,
       "vendas": null,
       "nota_qualidade": 6,
-      "last_seen": "2026-11-28T15:43:39.817073+00:00",
-      "expires_at": "2026-11-29T12:43:39.817073-03:00",
-      "marca": null,
-      "price_evidence": {},
-      "grupo": "Casa",
-      "cupom_no_telegram": true,
-      "cupom_telegram_url": "https://t.me/promoninjaofertas"
-    },
-    {
-      "source_id": "3273439",
-      "titulo": "Geladeira Brastemp Duplex 415 L 110v220v Branca Brm51mb Branco 110v",
-      "de": 2799.0,
-      "por": 2269.0,
-      "desconto": 18,
-      "imagem": "https://i.promobit.com.br/400/676212161617958803729165564392.png",
-      "link": "https://meli.la/14H1KAM",
-      "cupom": "MELIT94",
-      "loja": "mercadolivre",
-      "categoria": "Eletrodomesticos",
-      "data": "2026-11-28T12:43:39.817073-03:00",
-      "slug": "geladeira-brastemp-duplex-415-l-110v220v-branca-brm51mb-branco-110v",
-      "page_url": "https://promoninjaofertas.github.io/produto/geladeira-brastemp-duplex-415-l-110v220v-branca-brm51mb-branco-110v.html",
-      "avaliacao": null,
-      "avaliacoes": null,
-      "vendas": null,
-      "nota_qualidade": 6,
-      "last_seen": "2026-11-28T15:43:39.817073+00:00",
-      "expires_at": "2026-11-29T12:43:39.817073-03:00",
-      "marca": null,
-      "price_evidence": {},
-      "grupo": "Casa",
-      "cupom_no_telegram": true,
-      "cupom_telegram_url": "https://t.me/promoninjaofertas"
-    },
-    {
-      "source_id": "3273286",
-      "titulo": "Split LG Dual Inverter Ai Compact 9000 Btuh Frio 220 V 220v",
-      "de": 2098.0,
-      "por": 1584.0,
-      "desconto": 24,
-      "imagem": "https://i.promobit.com.br/400/798381186317958786189091557044.png",
-      "link": "https://meli.la/22c73GW",
-      "cupom": "MELIT94",
-      "loja": "mercadolivre",
-      "categoria": "Eletrodomésticos",
-      "data": "2026-11-28T12:43:39.817073-03:00",
-      "slug": "split-lg-dual-inverter-ai-compact-9000-btuh-frio-220-v-220v",
-      "page_url": "https://promoninjaofertas.github.io/produto/split-lg-dual-inverter-ai-compact-9000-btuh-frio-220-v-220v.html",
-      "avaliacao": null,
-      "avaliacoes": null,
-      "vendas": null,
-      "nota_qualidade": 7,
       "last_seen": "2026-11-28T15:43:39.817073+00:00",
       "expires_at": "2026-11-29T12:43:39.817073-03:00",
       "marca": null,
@@ -236,6 +210,32 @@
       "cupom_telegram_url": "https://t.me/promoninjaofertas"
     },
     {
+      "source_id": "3273286",
+      "titulo": "Split LG Dual Inverter Ai Compact 9000 Btuh Frio 220 V 220v",
+      "de": 2098.0,
+      "por": 1584.0,
+      "desconto": 24,
+      "imagem": "https://i.promobit.com.br/400/798381186317958786189091557044.png",
+      "link": "https://meli.la/22c73GW",
+      "cupom": "MELIT94",
+      "loja": "mercadolivre",
+      "categoria": "Eletrodomésticos",
+      "data": "2026-11-28T12:43:39.817073-03:00",
+      "slug": "split-lg-dual-inverter-ai-compact-9000-btuh-frio-220-v-220v",
+      "page_url": "https://promoninjaofertas.github.io/produto/split-lg-dual-inverter-ai-compact-9000-btuh-frio-220-v-220v.html",
+      "avaliacao": null,
+      "avaliacoes": null,
+      "vendas": null,
+      "nota_qualidade": 7,
+      "last_seen": "2026-11-28T15:43:39.817073+00:00",
+      "expires_at": "2026-11-29T12:43:39.817073-03:00",
+      "marca": null,
+      "price_evidence": {},
+      "grupo": "Casa",
+      "cupom_no_telegram": true,
+      "cupom_telegram_url": "https://t.me/promoninjaofertas"
+    },
+    {
       "source_id": "3273391",
       "titulo": "Perfume Árabe Salvo Intense EDP 100ml",
       "de": 277.9,
@@ -262,19 +262,19 @@
       "cupom_telegram_url": "https://t.me/promoninjaofertas"
     },
     {
-      "source_id": "3273376",
-      "titulo": "Ar Condicionado Split Inverter Tcl Semp 12000 Btus Frio 220v",
-      "de": 3694.9,
-      "por": 1369.0,
-      "desconto": 62,
-      "imagem": "https://i.promobit.com.br/400/441245939417958793041878757374.png",
-      "link": "https://meli.la/238dGbp",
+      "source_id": "3273439",
+      "titulo": "Geladeira Brastemp Duplex 415 L 110v220v Branca Brm51mb Branco 110v",
+      "de": 2799.0,
+      "por": 2269.0,
+      "desconto": 18,
+      "imagem": "https://i.promobit.com.br/400/676212161617958803729165564392.png",
+      "link": "https://meli.la/14H1KAM",
       "cupom": "MELIT94",
       "loja": "mercadolivre",
-      "categoria": "Eletrodomésticos",
+      "categoria": "Eletrodomesticos",
       "data": "2026-11-28T12:43:39.817073-03:00",
-      "slug": "ar-condicionado-split-inverter-tcl-semp-12000-btus-frio-220v",
-      "page_url": "https://promoninjaofertas.github.io/produto/ar-condicionado-split-inverter-tcl-semp-12000-btus-frio-220v.html",
+      "slug": "geladeira-brastemp-duplex-415-l-110v220v-branca-brm51mb-branco-110v",
+      "page_url": "https://promoninjaofertas.github.io/produto/geladeira-brastemp-duplex-415-l-110v220v-branca-brm51mb-branco-110v.html",
       "avaliacao": null,
       "avaliacoes": null,
       "vendas": null,
@@ -331,8 +331,8 @@
       "avaliacoes": null,
       "vendas": null,
       "nota_qualidade": 5,
-      "last_seen": "2026-11-29T08:45:05.687594+00:00",
-      "expires_at": "2026-11-30T05:45:05.687594-03:00",
+      "last_seen": "2026-11-29T10:07:24.496385+00:00",
+      "expires_at": "2026-11-30T07:07:24.496385-03:00",
       "marca": null,
       "price_evidence": {},
       "grupo": "Outros",
@@ -357,8 +357,8 @@
       "avaliacoes": null,
       "vendas": null,
       "nota_qualidade": 6,
-      "last_seen": "2026-11-29T08:45:05.687594+00:00",
-      "expires_at": "2026-11-30T05:45:05.687594-03:00",
+      "last_seen": "2026-11-29T10:07:24.496385+00:00",
+      "expires_at": "2026-11-30T07:07:24.496385-03:00",
       "marca": null,
       "price_evidence": {},
       "grupo": "Moda",
@@ -383,8 +383,8 @@
       "avaliacoes": 2,
       "vendas": null,
       "nota_qualidade": 5,
-      "last_seen": "2026-11-29T08:45:05.687594+00:00",
-      "expires_at": "2026-11-30T05:45:05.687594-03:00",
+      "last_seen": "2026-11-29T10:07:24.496385+00:00",
+      "expires_at": "2026-11-30T07:07:24.496385-03:00",
       "marca": null,
       "price_evidence": {},
       "grupo": "Outros",
@@ -409,8 +409,8 @@
       "avaliacoes": 2,
       "vendas": null,
       "nota_qualidade": 5,
-      "last_seen": "2026-11-29T08:45:05.687594+00:00",
-      "expires_at": "2026-11-30T05:45:05.687594-03:00",
+      "last_seen": "2026-11-29T10:07:24.496385+00:00",
+      "expires_at": "2026-11-30T07:07:24.496385-03:00",
       "marca": null,
       "price_evidence": {},
       "grupo": "Outros",
@@ -435,8 +435,8 @@
       "avaliacoes": null,
       "vendas": null,
       "nota_qualidade": 6,
-      "last_seen": "2026-11-29T08:45:05.687594+00:00",
-      "expires_at": "2026-11-30T05:45:05.687594-03:00",
+      "last_seen": "2026-11-29T10:07:24.496385+00:00",
+      "expires_at": "2026-11-30T07:07:24.496385-03:00",
       "marca": null,
       "price_evidence": {},
       "grupo": "Moda",
@@ -461,8 +461,8 @@
       "avaliacoes": 30,
       "vendas": null,
       "nota_qualidade": 6,
-      "last_seen": "2026-11-29T08:45:05.687594+00:00",
-      "expires_at": "2026-11-30T05:45:05.687594-03:00",
+      "last_seen": "2026-11-29T10:07:24.496385+00:00",
+      "expires_at": "2026-11-30T07:07:24.496385-03:00",
       "marca": null,
       "price_evidence": {},
       "grupo": "Casa",
@@ -487,8 +487,8 @@
       "avaliacoes": null,
       "vendas": null,
       "nota_qualidade": 7,
-      "last_seen": "2026-11-29T08:45:05.687594+00:00",
-      "expires_at": "2026-11-30T05:45:05.687594-03:00",
+      "last_seen": "2026-11-29T10:07:24.496385+00:00",
+      "expires_at": "2026-11-30T07:07:24.496385-03:00",
       "marca": null,
       "price_evidence": {},
       "grupo": "Outros",
@@ -510,11 +510,11 @@
       "slug": "speaker-philco-connection-bluetooth-v-5-3-50w-pbs56",
       "page_url": "https://promoninjaofertas.github.io/produto/speaker-philco-connection-bluetooth-v-5-3-50w-pbs56.html",
       "avaliacao": null,
-      "avaliacoes": null,
+      "avaliacoes": 10,
       "vendas": null,
-      "nota_qualidade": 9,
-      "last_seen": "2026-11-29T08:45:05.687594+00:00",
-      "expires_at": "2026-11-30T05:45:05.687594-03:00",
+      "nota_qualidade": 8,
+      "last_seen": "2026-11-29T10:07:24.496385+00:00",
+      "expires_at": "2026-11-30T07:07:24.496385-03:00",
       "marca": null,
       "price_evidence": {},
       "grupo": "Tech",
@@ -539,8 +539,8 @@
       "avaliacoes": null,
       "vendas": null,
       "nota_qualidade": 6,
-      "last_seen": "2026-11-29T08:45:05.687594+00:00",
-      "expires_at": "2026-11-30T05:45:05.687594-03:00",
+      "last_seen": "2026-11-29T10:07:24.496385+00:00",
+      "expires_at": "2026-11-30T07:07:24.496385-03:00",
       "marca": null,
       "price_evidence": {},
       "grupo": "Moda",
@@ -562,11 +562,11 @@
       "slug": "projetor-portatil-4k-hd-android-11-0-smart-wifi-5g-bluetooth",
       "page_url": "https://promoninjaofertas.github.io/produto/projetor-portatil-4k-hd-android-11-0-smart-wifi-5g-bluetooth.html",
       "avaliacao": null,
-      "avaliacoes": 40,
+      "avaliacoes": 60,
       "vendas": null,
-      "nota_qualidade": 7,
-      "last_seen": "2026-11-29T08:45:05.687594+00:00",
-      "expires_at": "2026-11-30T05:45:05.687594-03:00",
+      "nota_qualidade": 8,
+      "last_seen": "2026-11-29T10:07:24.496385+00:00",
+      "expires_at": "2026-11-30T07:07:24.496385-03:00",
       "marca": null,
       "price_evidence": {},
       "grupo": "Tech",
@@ -591,8 +591,8 @@
       "avaliacoes": 1,
       "vendas": null,
       "nota_qualidade": 6,
-      "last_seen": "2026-11-29T08:45:05.687594+00:00",
-      "expires_at": "2026-11-30T05:45:05.687594-03:00",
+      "last_seen": "2026-11-29T10:07:24.496385+00:00",
+      "expires_at": "2026-11-30T07:07:24.496385-03:00",
       "marca": null,
       "price_evidence": {},
       "grupo": "Tech",
@@ -617,8 +617,8 @@
       "avaliacoes": 7,
       "vendas": null,
       "nota_qualidade": 7,
-      "last_seen": "2026-11-29T08:45:05.687594+00:00",
-      "expires_at": "2026-11-30T05:45:05.687594-03:00",
+      "last_seen": "2026-11-29T10:07:24.496385+00:00",
+      "expires_at": "2026-11-30T07:07:24.496385-03:00",
       "marca": null,
       "price_evidence": {},
       "grupo": "Moda",
@@ -631,7 +631,7 @@
       "de": 839.9,
       "por": 699.99,
       "desconto": 17,
-      "imagem": "https://assets.pechinchou.com.br/media/img/products/71MSi9v2RGL._AC_SL1500__8mW54wE.jpg",
+      "imagem": "https://m.media-amazon.com/images/I/71MSi9v2RGL._SL1500_.jpg",
       "link": "https://www.amazon.com.br/dp/B0G1CGBP4G?tag=promoninja0b2-20",
       "cupom": null,
       "loja": "amazon",
@@ -643,8 +643,8 @@
       "avaliacoes": 10,
       "vendas": null,
       "nota_qualidade": 6,
-      "last_seen": "2026-11-29T08:45:05.687594+00:00",
-      "expires_at": "2026-11-30T05:45:05.687594-03:00",
+      "last_seen": "2026-11-29T10:07:24.496385+00:00",
+      "expires_at": "2026-11-30T07:07:24.496385-03:00",
       "marca": null,
       "price_evidence": {},
       "grupo": "Moda",
@@ -657,7 +657,7 @@
       "de": 499.9,
       "por": 413.0,
       "desconto": 17,
-      "imagem": "https://m.media-amazon.com/images/I/81f-7zvjeaL._SL1500_.jpg",
+      "imagem": "https://assets.pechinchou.com.br/media/img/products/81f-7zvjeaL._AC_SL1500__41X1kZN.jpg",
       "link": "https://www.amazon.com.br/dp/B0D68VYPJV?tag=promoninja0b2-20",
       "cupom": null,
       "loja": "amazon",
@@ -669,8 +669,8 @@
       "avaliacoes": null,
       "vendas": null,
       "nota_qualidade": 5,
-      "last_seen": "2026-11-29T08:45:05.687594+00:00",
-      "expires_at": "2026-11-30T05:45:05.687594-03:00",
+      "last_seen": "2026-11-29T10:07:24.496385+00:00",
+      "expires_at": "2026-11-30T07:07:24.496385-03:00",
       "marca": null,
       "price_evidence": {},
       "grupo": "Moda",
@@ -695,8 +695,8 @@
       "avaliacoes": null,
       "vendas": null,
       "nota_qualidade": 5,
-      "last_seen": "2026-11-29T08:45:05.687594+00:00",
-      "expires_at": "2026-11-30T05:45:05.687594-03:00",
+      "last_seen": "2026-11-29T10:07:24.496385+00:00",
+      "expires_at": "2026-11-30T07:07:24.496385-03:00",
       "marca": null,
       "price_evidence": {},
       "grupo": "Outros",
@@ -709,7 +709,7 @@
       "de": 109.9,
       "por": 89.01,
       "desconto": 19,
-      "imagem": "https://assets.pechinchou.com.br/media/img/products/61hDMk-h9wL._AC_SL1500__Q0ndYhO.jpg",
+      "imagem": "https://m.media-amazon.com/images/I/61hDMk-h9wL._SL1500_.jpg",
       "link": "https://www.amazon.com.br/dp/B087N1P8LL?tag=promoninja0b2-20",
       "cupom": null,
       "loja": "amazon",
@@ -721,8 +721,8 @@
       "avaliacoes": null,
       "vendas": null,
       "nota_qualidade": 5,
-      "last_seen": "2026-11-29T08:45:05.687594+00:00",
-      "expires_at": "2026-11-30T05:45:05.687594-03:00",
+      "last_seen": "2026-11-29T10:07:24.496385+00:00",
+      "expires_at": "2026-11-30T07:07:24.496385-03:00",
       "marca": null,
       "price_evidence": {},
       "grupo": "Outros",
@@ -735,7 +735,7 @@
       "de": 69.9,
       "por": 56.9,
       "desconto": 19,
-      "imagem": "https://m.media-amazon.com/images/I/413PU3VfiRL._SL1500_.jpg",
+      "imagem": "https://assets.pechinchou.com.br/media/img/products/413PU3VfiRL.__AC_SX300_SY300_QL70_ML2_.jpg",
       "link": "https://www.amazon.com.br/dp/B07CHRZX7X?tag=promoninja0b2-20",
       "cupom": null,
       "loja": "amazon",
@@ -747,8 +747,8 @@
       "avaliacoes": null,
       "vendas": null,
       "nota_qualidade": 5,
-      "last_seen": "2026-11-29T08:45:05.687594+00:00",
-      "expires_at": "2026-11-30T05:45:05.687594-03:00",
+      "last_seen": "2026-11-29T10:07:24.496385+00:00",
+      "expires_at": "2026-11-30T07:07:24.496385-03:00",
       "marca": null,
       "price_evidence": {},
       "grupo": "Outros",
@@ -773,8 +773,8 @@
       "avaliacoes": null,
       "vendas": null,
       "nota_qualidade": 6,
-      "last_seen": "2026-11-29T08:45:05.687594+00:00",
-      "expires_at": "2026-11-30T05:45:05.687594-03:00",
+      "last_seen": "2026-11-29T10:07:24.496385+00:00",
+      "expires_at": "2026-11-30T07:07:24.496385-03:00",
       "marca": null,
       "price_evidence": {},
       "grupo": "Outros",
@@ -787,7 +787,7 @@
       "de": 199.9,
       "por": 159.9,
       "desconto": 20,
-      "imagem": "https://assets.pechinchou.com.br/media/img/products/teste_wTSMhAd_XPin6FT.jpg",
+      "imagem": "https://m.media-amazon.com/images/I/61m5wUE9XzL._SL1500_.jpg",
       "link": "https://www.amazon.com.br/dp/B0BT26M491?tag=promoninja0b2-20",
       "cupom": null,
       "loja": "amazon",
@@ -799,8 +799,8 @@
       "avaliacoes": null,
       "vendas": null,
       "nota_qualidade": 7,
-      "last_seen": "2026-11-29T08:45:05.687594+00:00",
-      "expires_at": "2026-11-30T05:45:05.687594-03:00",
+      "last_seen": "2026-11-29T10:07:24.496385+00:00",
+      "expires_at": "2026-11-30T07:07:24.496385-03:00",
       "marca": null,
       "price_evidence": {},
       "grupo": "Casa",
@@ -825,8 +825,8 @@
       "avaliacoes": null,
       "vendas": null,
       "nota_qualidade": 5,
-      "last_seen": "2026-11-29T08:45:05.687594+00:00",
-      "expires_at": "2026-11-30T05:45:05.687594-03:00",
+      "last_seen": "2026-11-29T10:07:24.496385+00:00",
+      "expires_at": "2026-11-30T07:07:24.496385-03:00",
       "marca": null,
       "price_evidence": {},
       "grupo": "Outros",
@@ -839,7 +839,7 @@
       "de": 89.9,
       "por": 67.0,
       "desconto": 25,
-      "imagem": "https://assets.pechinchou.com.br/media/img/products/external-image_KwhHnYv_IrQrgx3.jpg",
+      "imagem": "https://m.media-amazon.com/images/I/41QgGU-LO2L._SL1500_.jpg",
       "link": "https://www.amazon.com.br/dp/B0FRBBQF36?tag=promoninja0b2-20",
       "cupom": null,
       "loja": "amazon",
@@ -851,8 +851,8 @@
       "avaliacoes": null,
       "vendas": null,
       "nota_qualidade": 6,
-      "last_seen": "2026-11-29T08:45:05.687594+00:00",
-      "expires_at": "2026-11-30T05:45:05.687594-03:00",
+      "last_seen": "2026-11-29T10:07:24.496385+00:00",
+      "expires_at": "2026-11-30T07:07:24.496385-03:00",
       "marca": null,
       "price_evidence": {},
       "grupo": "Outros",
@@ -865,7 +865,7 @@
       "de": 139.9,
       "por": 109.9,
       "desconto": 21,
-      "imagem": "https://assets.pechinchou.com.br/media/img/products/21hRWo8ONL_7R2oBAG.jpg_01WLbOg_CR35nFU_UdR5RGX_xjOzHOB_VSTSoWm_QBTNUhx_8FhqLBP.jpg",
+      "imagem": "https://m.media-amazon.com/images/I/41DJWLonAjL._SL1500_.jpg",
       "link": "https://www.amazon.com.br/dp/B0CBSZ6YXZ?tag=promoninja0b2-20",
       "cupom": null,
       "loja": "amazon",
@@ -877,8 +877,8 @@
       "avaliacoes": 2,
       "vendas": null,
       "nota_qualidade": 5,
-      "last_seen": "2026-11-29T08:45:05.687594+00:00",
-      "expires_at": "2026-11-30T05:45:05.687594-03:00",
+      "last_seen": "2026-11-29T10:07:24.496385+00:00",
+      "expires_at": "2026-11-30T07:07:24.496385-03:00",
       "marca": null,
       "price_evidence": {},
       "grupo": "Casa",
@@ -891,7 +891,7 @@
       "de": 129.9,
       "por": 103.9,
       "desconto": 20,
-      "imagem": "https://assets.pechinchou.com.br/media/img/products/41ZCZDW4i-L._AC_SL1200_.jpg",
+      "imagem": "https://m.media-amazon.com/images/I/41usyCNxyVL._SL1500_.jpg",
       "link": "https://www.amazon.com.br/dp/B0F4GXJRMX?tag=promoninja0b2-20",
       "cupom": null,
       "loja": "amazon",
@@ -903,8 +903,8 @@
       "avaliacoes": null,
       "vendas": null,
       "nota_qualidade": 5,
-      "last_seen": "2026-11-29T08:45:05.687594+00:00",
-      "expires_at": "2026-11-30T05:45:05.687594-03:00",
+      "last_seen": "2026-11-29T10:07:24.496385+00:00",
+      "expires_at": "2026-11-30T07:07:24.496385-03:00",
       "marca": null,
       "price_evidence": {},
       "grupo": "Casa",
@@ -1732,212 +1732,6 @@
         "reason": "Preço em acompanhamento; ainda sem vantagem histórica confirmada."
       },
       "grupo": "Gamer",
-      "cupom_no_telegram": false,
-      "cupom_telegram_url": null
-    },
-    {
-      "source_id": "58204705757",
-      "titulo": "Air Fryer Oven Philco 11L 8 Funções Visor 1800W PAF11B",
-      "de": null,
-      "por": 349.9,
-      "desconto": 27,
-      "imagem": "https://cf.shopee.com.br/file/sg-11134201-825bb-muw81q77356v3f",
-      "link": "https://s.shopee.com.br/30pqyXAxxp",
-      "cupom": null,
-      "loja": "shopee",
-      "categoria": "Eletrodomesticos",
-      "data": "2026-11-10T14:34:28.941158-03:00",
-      "slug": "air-fryer-oven-philco-11l-8-funcoes-visor-1800w-paf11b",
-      "page_url": "https://promoninjaofertas.github.io/produto/air-fryer-oven-philco-11l-8-funcoes-visor-1800w-paf11b.html",
-      "avaliacao": 5.0,
-      "avaliacoes": null,
-      "vendas": 9503,
-      "nota_qualidade": 9,
-      "last_seen": "2026-11-28T09:51:14.583232+00:00",
-      "expires_at": "2026-11-29T06:51:14.583232-03:00",
-      "marca": "Philco",
-      "price_evidence": {
-        "checked_at": "2026-11-28T09:54:34.215335+00:00",
-        "identity": {
-          "brand": "Philco",
-          "model": "11l",
-          "family": "eletrodomesticos",
-          "kind": "produto",
-          "variant": "11l|1800w|codigo:paf11b|kit:1",
-          "ambiguous": false,
-          "comparison_key": null
-        },
-        "previous_min": 309.0,
-        "observed_min": 309.0,
-        "since": "2026-11-10T17:36:56.097224+00:00",
-        "observations": 66,
-        "days": 19,
-        "history": [
-          {
-            "at": "2026-11-17T08:53:31.990697+00:00",
-            "price": 349.9
-          },
-          {
-            "at": "2026-11-17T15:03:14.006398+00:00",
-            "price": 349.9
-          },
-          {
-            "at": "2026-11-17T21:14:14.177941+00:00",
-            "price": 349.9
-          },
-          {
-            "at": "2026-11-18T03:14:21.489451+00:00",
-            "price": 349.9
-          },
-          {
-            "at": "2026-11-18T09:20:36.379435+00:00",
-            "price": 349.9
-          },
-          {
-            "at": "2026-11-18T15:59:49.214409+00:00",
-            "price": 349.9
-          },
-          {
-            "at": "2026-11-18T23:04:46.781869+00:00",
-            "price": 349.9
-          },
-          {
-            "at": "2026-11-19T05:20:05.495204+00:00",
-            "price": 349.9
-          },
-          {
-            "at": "2026-11-19T11:36:02.997808+00:00",
-            "price": 349.9
-          },
-          {
-            "at": "2026-11-19T17:50:23.672865+00:00",
-            "price": 349.9
-          },
-          {
-            "at": "2026-11-19T23:54:34.879704+00:00",
-            "price": 349.9
-          },
-          {
-            "at": "2026-11-20T06:05:43.218021+00:00",
-            "price": 349.9
-          },
-          {
-            "at": "2026-11-20T12:20:40.301434+00:00",
-            "price": 349.9
-          },
-          {
-            "at": "2026-11-20T18:39:19.069286+00:00",
-            "price": 349.9
-          },
-          {
-            "at": "2026-11-21T00:45:50.175474+00:00",
-            "price": 349.9
-          },
-          {
-            "at": "2026-11-21T06:53:53.653443+00:00",
-            "price": 349.9
-          },
-          {
-            "at": "2026-11-21T13:19:34.371588+00:00",
-            "price": 349.9
-          },
-          {
-            "at": "2026-11-21T19:27:19.702133+00:00",
-            "price": 349.9
-          },
-          {
-            "at": "2026-11-22T01:52:54.656914+00:00",
-            "price": 349.9
-          },
-          {
-            "at": "2026-11-22T08:12:28.217518+00:00",
-            "price": 349.9
-          },
-          {
-            "at": "2026-11-22T14:20:44.391739+00:00",
-            "price": 349.9
-          },
-          {
-            "at": "2026-11-22T20:37:02.527731+00:00",
-            "price": 349.9
-          },
-          {
-            "at": "2026-11-23T02:42:14.199840+00:00",
-            "price": 349.9
-          },
-          {
-            "at": "2026-11-23T08:58:15.873516+00:00",
-            "price": 349.9
-          },
-          {
-            "at": "2026-11-23T15:11:48.010289+00:00",
-            "price": 349.9
-          },
-          {
-            "at": "2026-11-23T21:16:52.294652+00:00",
-            "price": 349.9
-          },
-          {
-            "at": "2026-11-24T03:35:13.648322+00:00",
-            "price": 349.9
-          },
-          {
-            "at": "2026-11-24T09:39:53.428046+00:00",
-            "price": 349.9
-          },
-          {
-            "at": "2026-11-24T15:59:07.409683+00:00",
-            "price": 349.9
-          },
-          {
-            "at": "2026-11-24T22:14:56.419512+00:00",
-            "price": 349.9
-          },
-          {
-            "at": "2026-11-25T04:23:39.900008+00:00",
-            "price": 349.9
-          },
-          {
-            "at": "2026-11-25T10:23:48.182922+00:00",
-            "price": 349.9
-          },
-          {
-            "at": "2026-11-25T22:45:02.478928+00:00",
-            "price": 349.9
-          },
-          {
-            "at": "2026-11-26T05:44:15.777863+00:00",
-            "price": 349.9
-          },
-          {
-            "at": "2026-11-26T20:48:26.792163+00:00",
-            "price": 315.9
-          },
-          {
-            "at": "2026-11-27T03:19:37.984465+00:00",
-            "price": 315.9
-          },
-          {
-            "at": "2026-11-27T11:33:09.707348+00:00",
-            "price": 315.9
-          },
-          {
-            "at": "2026-11-27T19:10:18.492318+00:00",
-            "price": 349.9
-          },
-          {
-            "at": "2026-11-28T01:52:52.018450+00:00",
-            "price": 349.9
-          },
-          {
-            "at": "2026-11-28T07:53:19.147719+00:00",
-            "price": 349.9
-          }
-        ],
-        "advantage": false,
-        "reason": "Preço em acompanhamento; ainda sem vantagem histórica confirmada."
-      },
-      "grupo": "Casa",
       "cupom_no_telegram": false,
       "cupom_telegram_url": null
     },
@@ -3198,11 +2992,11 @@
       "avaliacoes": null,
       "vendas": 1170,
       "nota_qualidade": 9,
-      "last_seen": "2026-11-29T08:32:46.581622+00:00",
-      "expires_at": "2026-11-30T05:32:46.581622-03:00",
+      "last_seen": "2026-11-29T10:07:24.496385+00:00",
+      "expires_at": "2026-11-30T07:07:24.496385-03:00",
       "marca": "WAP",
       "price_evidence": {
-        "checked_at": "2026-11-29T08:34:45.915798+00:00",
+        "checked_at": "2026-11-29T10:09:53.304580+00:00",
         "identity": {
           "brand": "WAP",
           "model": "fw005705",
@@ -3214,14 +3008,10 @@
         },
         "previous_min": 236.0,
         "observed_min": 236.0,
-        "since": "2026-10-30T09:53:46.065133+00:00",
+        "since": "2026-10-30T15:08:33.501448+00:00",
         "observations": 124,
         "days": 31,
         "history": [
-          {
-            "at": "2026-11-19T03:23:15.284982+00:00",
-            "price": 262.0
-          },
           {
             "at": "2026-11-19T09:23:44.187028+00:00",
             "price": 262.0
@@ -3376,6 +3166,10 @@
           },
           {
             "at": "2026-11-29T02:39:49.788309+00:00",
+            "price": 262.0
+          },
+          {
+            "at": "2026-11-29T08:42:09.761859+00:00",
             "price": 262.0
           }
         ],
@@ -3583,6 +3377,212 @@
           {
             "at": "2026-11-29T05:18:39.035478+00:00",
             "price": 399.29
+          }
+        ],
+        "advantage": false,
+        "reason": "Preço em acompanhamento; ainda sem vantagem histórica confirmada."
+      },
+      "grupo": "Casa",
+      "cupom_no_telegram": false,
+      "cupom_telegram_url": null
+    },
+    {
+      "source_id": "20799892548",
+      "titulo": "Fritadeira Elétrica Sem Óleo Air Fryer Mondial 5L Grand Family AFN-50 Timer 1900W",
+      "de": null,
+      "por": 339.9,
+      "desconto": 58,
+      "imagem": "https://cf.shopee.com.br/file/sg-11134201-8258f-meuhtq1ymm879d",
+      "link": "https://s.shopee.com.br/8fUIW70BXs",
+      "cupom": null,
+      "loja": "shopee",
+      "categoria": "Eletrodomesticos",
+      "data": "2026-09-11T08:11:32.682790-03:00",
+      "slug": "fritadeira-eletrica-sem-oleo-air-fryer-mondial-5l-grand-family-afn-50-timer-1900w",
+      "page_url": "https://promoninjaofertas.github.io/produto/fritadeira-eletrica-sem-oleo-air-fryer-mondial-5l-grand-family-afn-50-timer-1900w.html",
+      "avaliacao": 4.9,
+      "avaliacoes": null,
+      "vendas": 705,
+      "nota_qualidade": 9,
+      "last_seen": "2026-11-29T10:07:24.496385+00:00",
+      "expires_at": "2026-11-30T07:07:24.496385-03:00",
+      "marca": "Mondial",
+      "price_evidence": {
+        "checked_at": "2026-11-29T10:09:53.304580+00:00",
+        "identity": {
+          "brand": "Mondial",
+          "model": "afn-50",
+          "family": "eletrodomesticos",
+          "kind": "produto",
+          "variant": "1900w|5l|kit:1",
+          "ambiguous": false,
+          "comparison_key": null
+        },
+        "previous_min": 297.46,
+        "observed_min": 297.46,
+        "since": "2026-10-30T12:48:06.049692+00:00",
+        "observations": 119,
+        "days": 31,
+        "history": [
+          {
+            "at": "2026-11-19T15:53:44.301957+00:00",
+            "price": 338.33
+          },
+          {
+            "at": "2026-11-19T22:08:30.987952+00:00",
+            "price": 338.33
+          },
+          {
+            "at": "2026-11-20T04:09:56.880089+00:00",
+            "price": 338.33
+          },
+          {
+            "at": "2026-11-20T10:10:21.378434+00:00",
+            "price": 338.33
+          },
+          {
+            "at": "2026-11-20T16:19:47.647486+00:00",
+            "price": 338.33
+          },
+          {
+            "at": "2026-11-20T22:54:09.392460+00:00",
+            "price": 338.33
+          },
+          {
+            "at": "2026-11-21T04:55:24.105776+00:00",
+            "price": 338.33
+          },
+          {
+            "at": "2026-11-21T10:57:43.556567+00:00",
+            "price": 338.33
+          },
+          {
+            "at": "2026-11-21T17:01:35.239559+00:00",
+            "price": 338.33
+          },
+          {
+            "at": "2026-11-21T23:11:07.682355+00:00",
+            "price": 338.33
+          },
+          {
+            "at": "2026-11-22T05:22:43.380385+00:00",
+            "price": 338.33
+          },
+          {
+            "at": "2026-11-22T11:28:42.174537+00:00",
+            "price": 338.33
+          },
+          {
+            "at": "2026-11-22T17:38:35.401750+00:00",
+            "price": 338.33
+          },
+          {
+            "at": "2026-11-22T23:39:33.365127+00:00",
+            "price": 338.33
+          },
+          {
+            "at": "2026-11-23T05:44:12.057929+00:00",
+            "price": 338.33
+          },
+          {
+            "at": "2026-11-23T11:57:01.881997+00:00",
+            "price": 338.33
+          },
+          {
+            "at": "2026-11-23T18:04:08.006099+00:00",
+            "price": 338.33
+          },
+          {
+            "at": "2026-11-24T00:10:16.879819+00:00",
+            "price": 338.33
+          },
+          {
+            "at": "2026-11-24T06:12:06.200263+00:00",
+            "price": 338.33
+          },
+          {
+            "at": "2026-11-24T12:22:58.686396+00:00",
+            "price": 338.33
+          },
+          {
+            "at": "2026-11-24T18:33:05.598692+00:00",
+            "price": 338.33
+          },
+          {
+            "at": "2026-11-25T00:40:12.358296+00:00",
+            "price": 338.33
+          },
+          {
+            "at": "2026-11-25T06:42:08.209565+00:00",
+            "price": 338.33
+          },
+          {
+            "at": "2026-11-25T12:45:35.694928+00:00",
+            "price": 338.33
+          },
+          {
+            "at": "2026-11-25T19:12:39.097021+00:00",
+            "price": 338.33
+          },
+          {
+            "at": "2026-11-26T01:23:23.775939+00:00",
+            "price": 338.33
+          },
+          {
+            "at": "2026-11-26T07:26:04.821718+00:00",
+            "price": 338.33
+          },
+          {
+            "at": "2026-11-26T14:14:00.133530+00:00",
+            "price": 338.33
+          },
+          {
+            "at": "2026-11-26T20:28:37.873783+00:00",
+            "price": 338.33
+          },
+          {
+            "at": "2026-11-26T20:55:49.521097+00:00",
+            "price": 339.9
+          },
+          {
+            "at": "2026-11-27T01:23:21.816654+00:00",
+            "price": 305.99
+          },
+          {
+            "at": "2026-11-27T07:28:38.129908+00:00",
+            "price": 305.99
+          },
+          {
+            "at": "2026-11-27T13:44:31.304671+00:00",
+            "price": 305.99
+          },
+          {
+            "at": "2026-11-27T20:51:16.377882+00:00",
+            "price": 305.99
+          },
+          {
+            "at": "2026-11-28T02:56:25.971121+00:00",
+            "price": 305.99
+          },
+          {
+            "at": "2026-11-28T03:14:08.907813+00:00",
+            "price": 339.9
+          },
+          {
+            "at": "2026-11-28T09:50:05.502249+00:00",
+            "price": 339.9
+          },
+          {
+            "at": "2026-11-28T18:39:27.247464+00:00",
+            "price": 339.9
+          },
+          {
+            "at": "2026-11-29T01:00:03.776474+00:00",
+            "price": 339.9
+          },
+          {
+            "at": "2026-11-29T07:05:37.785903+00:00",
+            "price": 339.9
           }
         ],
         "advantage": false,
