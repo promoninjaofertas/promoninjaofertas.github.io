@@ -1,6 +1,32 @@
 {
-  "atualizado": "2026-12-05T01:39:02.416157+00:00",
+  "atualizado": "2026-12-05T01:51:20.386320+00:00",
   "ofertas": [
+    {
+      "source_id": "pechinchou-161717",
+      "titulo": "Camiseta Alive Clássica Rubric Azul Azul",
+      "de": 59.9,
+      "por": 49.0,
+      "desconto": 18,
+      "imagem": "https://assets.pechinchou.com.br/media/img/products/image_cepGiBA.jpg",
+      "link": "https://meli.la/2qMHWpi",
+      "cupom": null,
+      "loja": "mercadolivre",
+      "categoria": "Beleza",
+      "data": "2026-12-04T22:51:20.386320-03:00",
+      "slug": "camiseta-alive-classica-rubric-azul-azul",
+      "page_url": "https://promoninjaofertas.github.io/produto/camiseta-alive-classica-rubric-azul-azul.html",
+      "avaliacao": null,
+      "avaliacoes": null,
+      "vendas": null,
+      "nota_qualidade": 5,
+      "last_seen": "2026-12-05T01:51:20.386320+00:00",
+      "expires_at": "2026-12-05T22:51:20.386320-03:00",
+      "marca": null,
+      "price_evidence": {},
+      "grupo": "Moda",
+      "cupom_no_telegram": false,
+      "cupom_telegram_url": null
+    },
     {
       "source_id": "3296026",
       "titulo": "Kit Tapetes Passadeira 3 Peças Linea Luxo Tear Para Cozinha",
@@ -28,32 +54,6 @@
       "cupom_telegram_url": "https://t.me/promoninjaofertas"
     },
     {
-      "source_id": "3296000",
-      "titulo": "Escova Cadence Secadora Alisadora Volumizadora ESC710 Bivolt Cinza",
-      "de": 189.9,
-      "por": 71.91,
-      "desconto": 62,
-      "imagem": "https://i.promobit.com.br/400/400998497117964319371257268399.png",
-      "link": "https://meli.la/1rR2xF7",
-      "cupom": null,
-      "loja": "mercadolivre",
-      "categoria": "Beleza",
-      "data": "2026-12-04T22:10:06.304783-03:00",
-      "slug": "escova-cadence-secadora-alisadora-volumizadora-esc710-bivolt-cinza",
-      "page_url": "https://promoninjaofertas.github.io/produto/escova-cadence-secadora-alisadora-volumizadora-esc710-bivolt-cinza.html",
-      "avaliacao": null,
-      "avaliacoes": null,
-      "vendas": null,
-      "nota_qualidade": 6,
-      "last_seen": "2026-12-05T01:10:06.304783+00:00",
-      "expires_at": "2026-12-05T22:10:06.304783-03:00",
-      "marca": null,
-      "price_evidence": {},
-      "grupo": "Moda",
-      "cupom_no_telegram": false,
-      "cupom_telegram_url": null
-    },
-    {
       "source_id": "3295980",
       "titulo": "Relógio Smartwatch Aurafit Am05 Tela Amoled Aço Inoxidável",
       "de": 319.0,
@@ -76,6 +76,32 @@
       "marca": null,
       "price_evidence": {},
       "grupo": "Tech",
+      "cupom_no_telegram": true,
+      "cupom_telegram_url": "https://t.me/promoninjaofertas"
+    },
+    {
+      "source_id": "3295905",
+      "titulo": "Garrafa Térmica Aço Inoxidável Preta 1 L",
+      "de": 78.9,
+      "por": 33.68,
+      "desconto": 57,
+      "imagem": "https://i.promobit.com.br/400/917146019517964283953209904266.png",
+      "link": "https://meli.la/1KTqYtr",
+      "cupom": "MELINOCARRINHO",
+      "loja": "mercadolivre",
+      "categoria": "Utilidades Domésticas",
+      "data": "2026-12-04T22:10:06.304783-03:00",
+      "slug": "garrafa-termica-aco-inoxidavel-preta-1-l",
+      "page_url": "https://promoninjaofertas.github.io/produto/garrafa-termica-aco-inoxidavel-preta-1-l.html",
+      "avaliacao": null,
+      "avaliacoes": null,
+      "vendas": null,
+      "nota_qualidade": 7,
+      "last_seen": "2026-12-05T01:10:06.304783+00:00",
+      "expires_at": "2026-12-05T22:10:06.304783-03:00",
+      "marca": null,
+      "price_evidence": {},
+      "grupo": "Casa",
       "cupom_no_telegram": true,
       "cupom_telegram_url": "https://t.me/promoninjaofertas"
     },
@@ -123,8 +149,8 @@
       "avaliacoes": null,
       "vendas": null,
       "nota_qualidade": 5,
-      "last_seen": "2026-12-05T01:39:02.416157+00:00",
-      "expires_at": "2026-12-05T22:39:02.416157-03:00",
+      "last_seen": "2026-12-05T01:51:20.386320+00:00",
+      "expires_at": "2026-12-05T22:51:20.386320-03:00",
       "marca": null,
       "price_evidence": {},
       "grupo": "Moda",
@@ -184,30 +210,30 @@
       "cupom_telegram_url": null
     },
     {
-      "source_id": "3295905",
-      "titulo": "Garrafa Térmica Aço Inoxidável Preta 1 L",
-      "de": 78.9,
-      "por": 33.68,
-      "desconto": 57,
-      "imagem": "https://i.promobit.com.br/400/917146019517964283953209904266.png",
-      "link": "https://meli.la/1KTqYtr",
-      "cupom": "MELINOCARRINHO",
+      "source_id": "3296000",
+      "titulo": "Escova Cadence Secadora Alisadora Volumizadora ESC710 Bivolt Cinza",
+      "de": 189.9,
+      "por": 71.91,
+      "desconto": 62,
+      "imagem": "https://i.promobit.com.br/400/400998497117964319371257268399.png",
+      "link": "https://meli.la/1rR2xF7",
+      "cupom": null,
       "loja": "mercadolivre",
-      "categoria": "Utilidades Domésticas",
+      "categoria": "Beleza",
       "data": "2026-12-04T22:10:06.304783-03:00",
-      "slug": "garrafa-termica-aco-inoxidavel-preta-1-l",
-      "page_url": "https://promoninjaofertas.github.io/produto/garrafa-termica-aco-inoxidavel-preta-1-l.html",
+      "slug": "escova-cadence-secadora-alisadora-volumizadora-esc710-bivolt-cinza",
+      "page_url": "https://promoninjaofertas.github.io/produto/escova-cadence-secadora-alisadora-volumizadora-esc710-bivolt-cinza.html",
       "avaliacao": null,
       "avaliacoes": null,
       "vendas": null,
-      "nota_qualidade": 7,
+      "nota_qualidade": 6,
       "last_seen": "2026-12-05T01:10:06.304783+00:00",
       "expires_at": "2026-12-05T22:10:06.304783-03:00",
       "marca": null,
       "price_evidence": {},
-      "grupo": "Casa",
-      "cupom_no_telegram": true,
-      "cupom_telegram_url": "https://t.me/promoninjaofertas"
+      "grupo": "Moda",
+      "cupom_no_telegram": false,
+      "cupom_telegram_url": null
     },
     {
       "source_id": "pechinchou-161711",
@@ -227,8 +253,8 @@
       "avaliacoes": null,
       "vendas": null,
       "nota_qualidade": 6,
-      "last_seen": "2026-12-05T01:39:02.416157+00:00",
-      "expires_at": "2026-12-05T22:39:02.416157-03:00",
+      "last_seen": "2026-12-05T01:51:20.386320+00:00",
+      "expires_at": "2026-12-05T22:51:20.386320-03:00",
       "marca": null,
       "price_evidence": {},
       "grupo": "Outros",
@@ -253,11 +279,37 @@
       "avaliacoes": null,
       "vendas": null,
       "nota_qualidade": 5,
-      "last_seen": "2026-12-05T01:39:02.416157+00:00",
-      "expires_at": "2026-12-05T22:39:02.416157-03:00",
+      "last_seen": "2026-12-05T01:51:20.386320+00:00",
+      "expires_at": "2026-12-05T22:51:20.386320-03:00",
       "marca": null,
       "price_evidence": {},
       "grupo": "Outros",
+      "cupom_no_telegram": false,
+      "cupom_telegram_url": null
+    },
+    {
+      "source_id": "3295391",
+      "titulo": "Jaqueta Masculina Courino Punho Elástico Casaco Impermeável",
+      "de": 235.74,
+      "por": 62.99,
+      "desconto": 73,
+      "imagem": "https://i.promobit.com.br/400/478331727317964175351556027055.png",
+      "link": "https://meli.la/1WCAEud",
+      "cupom": null,
+      "loja": "mercadolivre",
+      "categoria": "Moda",
+      "data": "2026-12-04T18:32:56.923884-03:00",
+      "slug": "jaqueta-masculina-courino-punho-elastico-casaco-impermeavel",
+      "page_url": "https://promoninjaofertas.github.io/produto/jaqueta-masculina-courino-punho-elastico-casaco-impermeavel.html",
+      "avaliacao": null,
+      "avaliacoes": null,
+      "vendas": null,
+      "nota_qualidade": 6,
+      "last_seen": "2026-12-04T21:32:56.923884+00:00",
+      "expires_at": "2026-12-05T18:32:56.923884-03:00",
+      "marca": null,
+      "price_evidence": {},
+      "grupo": "Moda",
       "cupom_no_telegram": false,
       "cupom_telegram_url": null
     },
@@ -312,32 +364,6 @@
       "grupo": "Moda",
       "cupom_no_telegram": true,
       "cupom_telegram_url": "https://t.me/promoninjaofertas"
-    },
-    {
-      "source_id": "3295391",
-      "titulo": "Jaqueta Masculina Courino Punho Elástico Casaco Impermeável",
-      "de": 235.74,
-      "por": 62.99,
-      "desconto": 73,
-      "imagem": "https://i.promobit.com.br/400/478331727317964175351556027055.png",
-      "link": "https://meli.la/1WCAEud",
-      "cupom": null,
-      "loja": "mercadolivre",
-      "categoria": "Moda",
-      "data": "2026-12-04T18:32:56.923884-03:00",
-      "slug": "jaqueta-masculina-courino-punho-elastico-casaco-impermeavel",
-      "page_url": "https://promoninjaofertas.github.io/produto/jaqueta-masculina-courino-punho-elastico-casaco-impermeavel.html",
-      "avaliacao": null,
-      "avaliacoes": null,
-      "vendas": null,
-      "nota_qualidade": 6,
-      "last_seen": "2026-12-04T21:32:56.923884+00:00",
-      "expires_at": "2026-12-05T18:32:56.923884-03:00",
-      "marca": null,
-      "price_evidence": {},
-      "grupo": "Moda",
-      "cupom_no_telegram": false,
-      "cupom_telegram_url": null
     },
     {
       "source_id": "3295101",
@@ -409,37 +435,11 @@
       "avaliacoes": null,
       "vendas": null,
       "nota_qualidade": 5,
-      "last_seen": "2026-12-05T01:39:02.416157+00:00",
-      "expires_at": "2026-12-05T22:39:02.416157-03:00",
+      "last_seen": "2026-12-05T01:51:20.386320+00:00",
+      "expires_at": "2026-12-05T22:51:20.386320-03:00",
       "marca": null,
       "price_evidence": {},
       "grupo": "Casa",
-      "cupom_no_telegram": false,
-      "cupom_telegram_url": null
-    },
-    {
-      "source_id": "pechinchou-111785",
-      "titulo": "Egeo Choc High Desodorante Colônia 90ml",
-      "de": 164.0,
-      "por": 81.9,
-      "desconto": 50,
-      "imagem": "https://assets.pechinchou.com.br/media/img/products/D_NQ_NP_773581-MLA81306519614_122024-O.jpg",
-      "link": "https://meli.la/16eB1sH",
-      "cupom": null,
-      "loja": "mercadolivre",
-      "categoria": "Beleza",
-      "data": "2026-11-04T10:34:12.112093-03:00",
-      "slug": "egeo-choc-high-desodorante-colonia-90ml",
-      "page_url": "https://promoninjaofertas.github.io/produto/egeo-choc-high-desodorante-colonia-90ml.html",
-      "avaliacao": null,
-      "avaliacoes": 1,
-      "vendas": null,
-      "nota_qualidade": 5,
-      "last_seen": "2026-12-05T01:39:02.416157+00:00",
-      "expires_at": "2026-12-05T22:39:02.416157-03:00",
-      "marca": null,
-      "price_evidence": {},
-      "grupo": "Moda",
       "cupom_no_telegram": false,
       "cupom_telegram_url": null
     },
@@ -458,11 +458,11 @@
       "slug": "tenis-olympikus-corre-vento-3",
       "page_url": "https://promoninjaofertas.github.io/produto/tenis-olympikus-corre-vento-3.html",
       "avaliacao": null,
-      "avaliacoes": 10,
+      "avaliacoes": 20,
       "vendas": null,
       "nota_qualidade": 6,
-      "last_seen": "2026-12-05T01:39:02.416157+00:00",
-      "expires_at": "2026-12-05T22:39:02.416157-03:00",
+      "last_seen": "2026-12-05T01:51:20.386320+00:00",
+      "expires_at": "2026-12-05T22:51:20.386320-03:00",
       "marca": null,
       "price_evidence": {},
       "grupo": "Moda",
@@ -487,8 +487,8 @@
       "avaliacoes": null,
       "vendas": null,
       "nota_qualidade": 8,
-      "last_seen": "2026-12-05T01:39:02.416157+00:00",
-      "expires_at": "2026-12-05T22:39:02.416157-03:00",
+      "last_seen": "2026-12-05T01:51:20.386320+00:00",
+      "expires_at": "2026-12-05T22:51:20.386320-03:00",
       "marca": null,
       "price_evidence": {},
       "grupo": "Casa",
@@ -513,8 +513,8 @@
       "avaliacoes": 4,
       "vendas": null,
       "nota_qualidade": 5,
-      "last_seen": "2026-12-05T01:39:02.416157+00:00",
-      "expires_at": "2026-12-05T22:39:02.416157-03:00",
+      "last_seen": "2026-12-05T01:51:20.386320+00:00",
+      "expires_at": "2026-12-05T22:51:20.386320-03:00",
       "marca": null,
       "price_evidence": {},
       "grupo": "Casa",
@@ -539,8 +539,8 @@
       "avaliacoes": 3,
       "vendas": null,
       "nota_qualidade": 5,
-      "last_seen": "2026-12-05T01:39:02.416157+00:00",
-      "expires_at": "2026-12-05T22:39:02.416157-03:00",
+      "last_seen": "2026-12-05T01:51:20.386320+00:00",
+      "expires_at": "2026-12-05T22:51:20.386320-03:00",
       "marca": null,
       "price_evidence": {},
       "grupo": "Casa",
@@ -565,8 +565,8 @@
       "avaliacoes": null,
       "vendas": null,
       "nota_qualidade": 6,
-      "last_seen": "2026-12-05T01:39:02.416157+00:00",
-      "expires_at": "2026-12-05T22:39:02.416157-03:00",
+      "last_seen": "2026-12-05T01:51:20.386320+00:00",
+      "expires_at": "2026-12-05T22:51:20.386320-03:00",
       "marca": null,
       "price_evidence": {},
       "grupo": "Casa",
@@ -591,8 +591,8 @@
       "avaliacoes": 1,
       "vendas": null,
       "nota_qualidade": 5,
-      "last_seen": "2026-12-05T01:39:02.416157+00:00",
-      "expires_at": "2026-12-05T22:39:02.416157-03:00",
+      "last_seen": "2026-12-05T01:51:20.386320+00:00",
+      "expires_at": "2026-12-05T22:51:20.386320-03:00",
       "marca": null,
       "price_evidence": {},
       "grupo": "Moda",
@@ -617,8 +617,8 @@
       "avaliacoes": 1,
       "vendas": null,
       "nota_qualidade": 5,
-      "last_seen": "2026-12-05T01:39:02.416157+00:00",
-      "expires_at": "2026-12-05T22:39:02.416157-03:00",
+      "last_seen": "2026-12-05T01:51:20.386320+00:00",
+      "expires_at": "2026-12-05T22:51:20.386320-03:00",
       "marca": null,
       "price_evidence": {},
       "grupo": "Moda",
@@ -643,8 +643,8 @@
       "avaliacoes": null,
       "vendas": null,
       "nota_qualidade": 5,
-      "last_seen": "2026-12-05T01:39:02.416157+00:00",
-      "expires_at": "2026-12-05T22:39:02.416157-03:00",
+      "last_seen": "2026-12-05T01:51:20.386320+00:00",
+      "expires_at": "2026-12-05T22:51:20.386320-03:00",
       "marca": null,
       "price_evidence": {},
       "grupo": "Casa",
@@ -669,8 +669,8 @@
       "avaliacoes": null,
       "vendas": null,
       "nota_qualidade": 9,
-      "last_seen": "2026-12-05T01:39:02.416157+00:00",
-      "expires_at": "2026-12-05T22:39:02.416157-03:00",
+      "last_seen": "2026-12-05T01:51:20.386320+00:00",
+      "expires_at": "2026-12-05T22:51:20.386320-03:00",
       "marca": null,
       "price_evidence": {},
       "grupo": "Tech",
@@ -695,8 +695,8 @@
       "avaliacoes": 10,
       "vendas": null,
       "nota_qualidade": 5,
-      "last_seen": "2026-12-05T01:39:02.416157+00:00",
-      "expires_at": "2026-12-05T22:39:02.416157-03:00",
+      "last_seen": "2026-12-05T01:51:20.386320+00:00",
+      "expires_at": "2026-12-05T22:51:20.386320-03:00",
       "marca": null,
       "price_evidence": {},
       "grupo": "Casa",
@@ -709,7 +709,7 @@
       "de": 139.9,
       "por": 109.99,
       "desconto": 21,
-      "imagem": "https://assets.pechinchou.com.br/media/img/products/external-image_JA9Xu9O.jpg",
+      "imagem": "https://m.media-amazon.com/images/I/519+tQua0IL._SL1500_.jpg",
       "link": "https://www.amazon.com.br/dp/B0FM8W4YXP?tag=promoninja0b2-20",
       "cupom": null,
       "loja": "amazon",
@@ -721,8 +721,8 @@
       "avaliacoes": null,
       "vendas": null,
       "nota_qualidade": 6,
-      "last_seen": "2026-12-05T01:39:02.416157+00:00",
-      "expires_at": "2026-12-05T22:39:02.416157-03:00",
+      "last_seen": "2026-12-05T01:51:20.386320+00:00",
+      "expires_at": "2026-12-05T22:51:20.386320-03:00",
       "marca": null,
       "price_evidence": {},
       "grupo": "Gamer",
@@ -747,8 +747,8 @@
       "avaliacoes": 1,
       "vendas": null,
       "nota_qualidade": 5,
-      "last_seen": "2026-12-05T01:39:02.416157+00:00",
-      "expires_at": "2026-12-05T22:39:02.416157-03:00",
+      "last_seen": "2026-12-05T01:51:20.386320+00:00",
+      "expires_at": "2026-12-05T22:51:20.386320-03:00",
       "marca": null,
       "price_evidence": {},
       "grupo": "Outros",
@@ -773,8 +773,8 @@
       "avaliacoes": null,
       "vendas": null,
       "nota_qualidade": 5,
-      "last_seen": "2026-12-05T01:39:02.416157+00:00",
-      "expires_at": "2026-12-05T22:39:02.416157-03:00",
+      "last_seen": "2026-12-05T01:51:20.386320+00:00",
+      "expires_at": "2026-12-05T22:51:20.386320-03:00",
       "marca": null,
       "price_evidence": {},
       "grupo": "Outros",
@@ -787,7 +787,7 @@
       "de": 37.9,
       "por": 31.74,
       "desconto": 16,
-      "imagem": "https://m.media-amazon.com/images/I/81az0gd64dL._SL1500_.jpg",
+      "imagem": "https://assets.pechinchou.com.br/media/img/products/external-image_N8PRiGO_HLJO1TD.jpg",
       "link": "https://www.amazon.com.br/dp/B0FC1G4F15?tag=promoninja0b2-20",
       "cupom": null,
       "loja": "amazon",
@@ -799,8 +799,8 @@
       "avaliacoes": null,
       "vendas": null,
       "nota_qualidade": 5,
-      "last_seen": "2026-12-05T01:39:02.416157+00:00",
-      "expires_at": "2026-12-05T22:39:02.416157-03:00",
+      "last_seen": "2026-12-05T01:51:20.386320+00:00",
+      "expires_at": "2026-12-05T22:51:20.386320-03:00",
       "marca": null,
       "price_evidence": {},
       "grupo": "Outros",
@@ -825,8 +825,8 @@
       "avaliacoes": null,
       "vendas": null,
       "nota_qualidade": 6,
-      "last_seen": "2026-12-05T01:39:02.416157+00:00",
-      "expires_at": "2026-12-05T22:39:02.416157-03:00",
+      "last_seen": "2026-12-05T01:51:20.386320+00:00",
+      "expires_at": "2026-12-05T22:51:20.386320-03:00",
       "marca": null,
       "price_evidence": {},
       "grupo": "Moda",
@@ -839,7 +839,7 @@
       "de": 50.91,
       "por": 39.74,
       "desconto": 22,
-      "imagem": "https://assets.pechinchou.com.br/media/img/products/612fMAFNVbL_iCR1HBK.__AC_SX300_SY300_QL70_ML2__dJMGfdk_HMpRWAi_gldj8tJ.jpg",
+      "imagem": "https://m.media-amazon.com/images/I/612fMAFNVbL._SL1500_.jpg",
       "link": "https://www.amazon.com.br/dp/B09DR5LVJX?tag=promoninja0b2-20",
       "cupom": null,
       "loja": "amazon",
@@ -851,8 +851,8 @@
       "avaliacoes": null,
       "vendas": null,
       "nota_qualidade": 7,
-      "last_seen": "2026-12-05T01:39:02.416157+00:00",
-      "expires_at": "2026-12-05T22:39:02.416157-03:00",
+      "last_seen": "2026-12-05T01:51:20.386320+00:00",
+      "expires_at": "2026-12-05T22:51:20.386320-03:00",
       "marca": null,
       "price_evidence": {},
       "grupo": "Outros",
@@ -877,8 +877,8 @@
       "avaliacoes": 20,
       "vendas": null,
       "nota_qualidade": 6,
-      "last_seen": "2026-12-05T01:39:02.416157+00:00",
-      "expires_at": "2026-12-05T22:39:02.416157-03:00",
+      "last_seen": "2026-12-05T01:51:20.386320+00:00",
+      "expires_at": "2026-12-05T22:51:20.386320-03:00",
       "marca": null,
       "price_evidence": {},
       "grupo": "Casa",
@@ -903,8 +903,8 @@
       "avaliacoes": null,
       "vendas": null,
       "nota_qualidade": 6,
-      "last_seen": "2026-12-05T01:39:02.416157+00:00",
-      "expires_at": "2026-12-05T22:39:02.416157-03:00",
+      "last_seen": "2026-12-05T01:51:20.386320+00:00",
+      "expires_at": "2026-12-05T22:51:20.386320-03:00",
       "marca": null,
       "price_evidence": {},
       "grupo": "Gamer",
@@ -2165,11 +2165,11 @@
       "avaliacoes": null,
       "vendas": 101,
       "nota_qualidade": 10,
-      "last_seen": "2026-12-05T01:39:02.416157+00:00",
-      "expires_at": "2026-12-05T22:39:02.416157-03:00",
+      "last_seen": "2026-12-05T01:51:20.386320+00:00",
+      "expires_at": "2026-12-05T22:51:20.386320-03:00",
       "marca": "JBL",
       "price_evidence": {
-        "checked_at": "2026-12-05T01:40:54.006999+00:00",
+        "checked_at": "2026-12-05T01:53:02.414679+00:00",
         "identity": {
           "brand": "JBL",
           "model": "05h",
@@ -2371,11 +2371,11 @@
       "avaliacoes": null,
       "vendas": 190,
       "nota_qualidade": 10,
-      "last_seen": "2026-12-05T01:26:06.714344+00:00",
-      "expires_at": "2026-12-05T22:26:06.714344-03:00",
+      "last_seen": "2026-12-05T01:51:20.386320+00:00",
+      "expires_at": "2026-12-05T22:51:20.386320-03:00",
       "marca": "AMD",
       "price_evidence": {
-        "checked_at": "2026-12-05T01:28:35.809573+00:00",
+        "checked_at": "2026-12-05T01:53:02.414679+00:00",
         "identity": {
           "brand": "AMD",
           "model": "hqw24ip200",
@@ -2962,212 +2962,6 @@
           {
             "at": "2026-12-04T09:42:52.367971+00:00",
             "price": 375.9
-          }
-        ],
-        "advantage": false,
-        "reason": "Preço em acompanhamento; ainda sem vantagem histórica confirmada."
-      },
-      "grupo": "Casa",
-      "cupom_no_telegram": false,
-      "cupom_telegram_url": null
-    },
-    {
-      "source_id": "18597753531",
-      "titulo": "Aspirador de Pó e Água Wap GTW 10 1400W 10 Litros Amarelo/Preto 127V FW005705",
-      "de": null,
-      "por": 236.0,
-      "desconto": 41,
-      "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rdwc-m0z2bbz1q0sn91",
-      "link": "https://s.shopee.com.br/60TeQKBonB",
-      "cupom": null,
-      "loja": "shopee",
-      "categoria": "Eletrodomesticos",
-      "data": "2026-09-14T00:08:21.377756-03:00",
-      "slug": "shopee-wap-fw005705-10l-127v-1400w-cor-preto-kit-1",
-      "page_url": "https://promoninjaofertas.github.io/produto/shopee-wap-fw005705-10l-127v-1400w-cor-preto-kit-1.html",
-      "avaliacao": 4.9,
-      "avaliacoes": null,
-      "vendas": 1284,
-      "nota_qualidade": 10,
-      "last_seen": "2026-12-04T22:26:36.029910+00:00",
-      "expires_at": "2026-12-05T19:26:36.029910-03:00",
-      "marca": "WAP",
-      "price_evidence": {
-        "checked_at": "2026-12-04T22:28:25.497307+00:00",
-        "identity": {
-          "brand": "WAP",
-          "model": "fw005705",
-          "family": "eletrodomesticos",
-          "kind": "produto",
-          "variant": "10l|127v|1400w|cor:preto|kit:1",
-          "ambiguous": false,
-          "comparison_key": "wap|fw005705|10l|127v|1400w|cor:preto|kit:1"
-        },
-        "previous_min": 236.0,
-        "observed_min": 236.0,
-        "since": "2026-11-05T03:19:51.493778+00:00",
-        "observations": 119,
-        "days": 30,
-        "history": [
-          {
-            "at": "2026-11-24T18:18:04.873506+00:00",
-            "price": 262.0
-          },
-          {
-            "at": "2026-11-25T00:20:10.016316+00:00",
-            "price": 262.0
-          },
-          {
-            "at": "2026-11-25T06:21:03.109720+00:00",
-            "price": 262.0
-          },
-          {
-            "at": "2026-11-25T16:19:22.300091+00:00",
-            "price": 262.0
-          },
-          {
-            "at": "2026-11-25T23:15:38.773595+00:00",
-            "price": 262.0
-          },
-          {
-            "at": "2026-11-26T03:04:34.100076+00:00",
-            "price": 236.0
-          },
-          {
-            "at": "2026-11-26T09:08:12.010479+00:00",
-            "price": 236.0
-          },
-          {
-            "at": "2026-11-26T12:36:07.755321+00:00",
-            "price": 262.0
-          },
-          {
-            "at": "2026-11-26T20:28:37.873783+00:00",
-            "price": 262.0
-          },
-          {
-            "at": "2026-11-27T01:15:42.325932+00:00",
-            "price": 236.0
-          },
-          {
-            "at": "2026-11-27T07:28:38.129908+00:00",
-            "price": 236.0
-          },
-          {
-            "at": "2026-11-27T15:25:42.639992+00:00",
-            "price": 236.0
-          },
-          {
-            "at": "2026-11-27T16:21:44.684458+00:00",
-            "price": 262.0
-          },
-          {
-            "at": "2026-11-27T23:08:41.398811+00:00",
-            "price": 262.0
-          },
-          {
-            "at": "2026-11-28T05:21:12.409126+00:00",
-            "price": 262.0
-          },
-          {
-            "at": "2026-11-28T13:13:25.755556+00:00",
-            "price": 262.0
-          },
-          {
-            "at": "2026-11-28T19:44:55.786084+00:00",
-            "price": 262.0
-          },
-          {
-            "at": "2026-11-29T02:39:49.788309+00:00",
-            "price": 262.0
-          },
-          {
-            "at": "2026-11-29T08:42:09.761859+00:00",
-            "price": 262.0
-          },
-          {
-            "at": "2026-11-29T15:21:58.504240+00:00",
-            "price": 262.0
-          },
-          {
-            "at": "2026-11-29T22:34:12.879847+00:00",
-            "price": 262.0
-          },
-          {
-            "at": "2026-11-30T03:13:56.288729+00:00",
-            "price": 236.0
-          },
-          {
-            "at": "2026-11-30T09:26:04.141621+00:00",
-            "price": 236.0
-          },
-          {
-            "at": "2026-11-30T16:52:51.314486+00:00",
-            "price": 236.0
-          },
-          {
-            "at": "2026-11-30T22:28:53.915747+00:00",
-            "price": 262.0
-          },
-          {
-            "at": "2026-12-01T03:09:40.009104+00:00",
-            "price": 289.0
-          },
-          {
-            "at": "2026-12-01T09:24:51.582109+00:00",
-            "price": 289.0
-          },
-          {
-            "at": "2026-12-01T15:27:57.202130+00:00",
-            "price": 289.0
-          },
-          {
-            "at": "2026-12-01T21:28:39.557406+00:00",
-            "price": 289.0
-          },
-          {
-            "at": "2026-12-02T03:03:27.610440+00:00",
-            "price": 236.0
-          },
-          {
-            "at": "2026-12-02T09:20:03.670756+00:00",
-            "price": 236.0
-          },
-          {
-            "at": "2026-12-02T16:57:01.607930+00:00",
-            "price": 236.0
-          },
-          {
-            "at": "2026-12-03T00:27:18.579049+00:00",
-            "price": 236.0
-          },
-          {
-            "at": "2026-12-03T06:30:25.823815+00:00",
-            "price": 236.0
-          },
-          {
-            "at": "2026-12-03T13:16:32.194706+00:00",
-            "price": 236.0
-          },
-          {
-            "at": "2026-12-03T17:41:26.376431+00:00",
-            "price": 289.0
-          },
-          {
-            "at": "2026-12-03T22:30:04.601587+00:00",
-            "price": 236.0
-          },
-          {
-            "at": "2026-12-04T04:32:25.657050+00:00",
-            "price": 236.0
-          },
-          {
-            "at": "2026-12-04T10:34:41.759924+00:00",
-            "price": 236.0
-          },
-          {
-            "at": "2026-12-04T17:54:49.604010+00:00",
-            "price": 236.0
           }
         ],
         "advantage": false,
@@ -4004,6 +3798,212 @@
       "cupom_telegram_url": null
     },
     {
+      "source_id": "58204551307",
+      "titulo": "Aspirador Portátil Wap Car Potente 180W Com Reservatório 420ml Bicos Extras Cabo 3,7metros 12v - WAP",
+      "de": null,
+      "por": 83.44,
+      "desconto": 56,
+      "imagem": "https://cf.shopee.com.br/file/sg-11134201-8261q-mk9lfrj7jnd1bb",
+      "link": "https://s.shopee.com.br/80EkEZCrmE",
+      "cupom": null,
+      "loja": "shopee",
+      "categoria": "Smartphones",
+      "data": "2026-09-10T06:37:32.505975-03:00",
+      "slug": "aspirador-portatil-wap-car-potente-180w-com-reservatorio-420ml-bicos-extras-cabo-3-7me",
+      "page_url": "https://promoninjaofertas.github.io/produto/aspirador-portatil-wap-car-potente-180w-com-reservatorio-420ml-bicos-extras-cabo-3-7me.html",
+      "avaliacao": 4.9,
+      "avaliacoes": null,
+      "vendas": 384,
+      "nota_qualidade": 10,
+      "last_seen": "2026-12-05T01:51:20.386320+00:00",
+      "expires_at": "2026-12-05T22:51:20.386320-03:00",
+      "marca": "WAP",
+      "price_evidence": {
+        "checked_at": "2026-12-05T01:53:02.414679+00:00",
+        "identity": {
+          "brand": "WAP",
+          "model": "7metros",
+          "family": "eletrodomesticos",
+          "kind": "produto",
+          "variant": "12v|180w|420ml|kit:1",
+          "ambiguous": false,
+          "comparison_key": null
+        },
+        "previous_min": 79.9,
+        "observed_min": 79.9,
+        "since": "2026-11-05T05:11:31.215677+00:00",
+        "observations": 112,
+        "days": 31,
+        "history": [
+          {
+            "at": "2026-11-23T16:02:26.985918+00:00",
+            "price": 79.9
+          },
+          {
+            "at": "2026-11-23T22:07:53.433619+00:00",
+            "price": 79.9
+          },
+          {
+            "at": "2026-11-24T04:10:45.711937+00:00",
+            "price": 79.9
+          },
+          {
+            "at": "2026-11-24T10:25:46.486550+00:00",
+            "price": 79.9
+          },
+          {
+            "at": "2026-11-24T16:56:56.801158+00:00",
+            "price": 79.9
+          },
+          {
+            "at": "2026-11-24T23:08:39.215057+00:00",
+            "price": 79.9
+          },
+          {
+            "at": "2026-11-25T05:15:50.869924+00:00",
+            "price": 79.9
+          },
+          {
+            "at": "2026-11-25T12:10:47.289994+00:00",
+            "price": 79.9
+          },
+          {
+            "at": "2026-11-25T18:26:09.480873+00:00",
+            "price": 79.9
+          },
+          {
+            "at": "2026-11-26T00:36:55.475791+00:00",
+            "price": 79.9
+          },
+          {
+            "at": "2026-11-26T06:38:09.611250+00:00",
+            "price": 79.9
+          },
+          {
+            "at": "2026-11-26T13:07:26.901102+00:00",
+            "price": 79.9
+          },
+          {
+            "at": "2026-11-26T20:48:26.792163+00:00",
+            "price": 79.9
+          },
+          {
+            "at": "2026-11-27T03:55:54.435678+00:00",
+            "price": 79.9
+          },
+          {
+            "at": "2026-11-27T09:56:23.407062+00:00",
+            "price": 79.9
+          },
+          {
+            "at": "2026-11-27T16:21:44.684458+00:00",
+            "price": 79.9
+          },
+          {
+            "at": "2026-11-28T00:00:42.415135+00:00",
+            "price": 79.9
+          },
+          {
+            "at": "2026-11-28T06:22:06.333577+00:00",
+            "price": 79.9
+          },
+          {
+            "at": "2026-11-28T17:23:34.386070+00:00",
+            "price": 79.9
+          },
+          {
+            "at": "2026-11-29T02:46:00.361558+00:00",
+            "price": 79.9
+          },
+          {
+            "at": "2026-11-29T09:02:20.387766+00:00",
+            "price": 79.9
+          },
+          {
+            "at": "2026-11-29T15:47:29.220470+00:00",
+            "price": 79.9
+          },
+          {
+            "at": "2026-11-30T01:30:21.713044+00:00",
+            "price": 79.9
+          },
+          {
+            "at": "2026-11-30T03:13:56.288729+00:00",
+            "price": 97.0
+          },
+          {
+            "at": "2026-11-30T09:30:57.849847+00:00",
+            "price": 97.0
+          },
+          {
+            "at": "2026-11-30T16:42:33.744778+00:00",
+            "price": 97.0
+          },
+          {
+            "at": "2026-12-01T01:47:40.440600+00:00",
+            "price": 97.0
+          },
+          {
+            "at": "2026-12-01T04:10:43.983923+00:00",
+            "price": 109.0
+          },
+          {
+            "at": "2026-12-01T12:06:51.188685+00:00",
+            "price": 109.0
+          },
+          {
+            "at": "2026-12-01T21:38:21.259313+00:00",
+            "price": 97.0
+          },
+          {
+            "at": "2026-12-02T03:44:07.721376+00:00",
+            "price": 97.0
+          },
+          {
+            "at": "2026-12-02T14:05:49.917615+00:00",
+            "price": 97.0
+          },
+          {
+            "at": "2026-12-02T20:10:51.593081+00:00",
+            "price": 97.0
+          },
+          {
+            "at": "2026-12-03T02:41:48.674274+00:00",
+            "price": 97.0
+          },
+          {
+            "at": "2026-12-03T08:57:12.428114+00:00",
+            "price": 97.0
+          },
+          {
+            "at": "2026-12-03T17:41:26.376431+00:00",
+            "price": 97.0
+          },
+          {
+            "at": "2026-12-04T03:56:41.150527+00:00",
+            "price": 83.44
+          },
+          {
+            "at": "2026-12-04T11:15:30.796606+00:00",
+            "price": 83.44
+          },
+          {
+            "at": "2026-12-04T17:54:49.604010+00:00",
+            "price": 83.44
+          },
+          {
+            "at": "2026-12-05T01:32:11.185977+00:00",
+            "price": 83.44
+          }
+        ],
+        "advantage": false,
+        "reason": "Preço em acompanhamento; ainda sem vantagem histórica confirmada."
+      },
+      "grupo": "Casa",
+      "cupom_no_telegram": false,
+      "cupom_telegram_url": null
+    },
+    {
       "source_id": "42350102136",
       "titulo": "Aspirador de Pó e Água Electrolux 1400W Rodas 360° Preto e Azul",
       "de": null,
@@ -4496,32 +4496,6 @@
       "cupom_telegram_url": null
     },
     {
-      "source_id": "1005010343458197",
-      "titulo": "Addiesdive japan2115 novo relógio masculino vidro de safira bwg9 ultra-brilhante luminoso 200m à prova dwaterproof água relógios de quartzo de luxo",
-      "de": 1639.9,
-      "por": 419.46,
-      "desconto": 74,
-      "imagem": "https://ae-pic-a1.aliexpress-media.com/kf/S515f695769ef44f1b8ea7d4627a4839aH.jpg",
-      "link": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLeKHsRf9R2jgKD32Axm5na4bRJdkhGVyv3GcDgMjmYrrZWinWctR9gnPwA4Eg4zw1657cljQ1dE2RiRIJHdOARwDiKUN1Mqd03t2hnFZFCrbOkBJeHg6KlYlC1FS3k0poCZam8uQRRxOK04ZNHGkOOaG77pudgokSEbz74Us252lPzIYKt7BDEAtCTc86XjkBfx9k66i0CIbfPuAL19qUoohcixYgQDnS4uZyio6ZInrVkcb2fac0eQopy0iMXjbl6iC6IwO11X117kuzd7NipjOfCz9x3Mm7cuumCGBj8ivV5h7xBYGFvAVayJthaaGRMhenZ2xMt5ZliXQkaevN7oz2UlnMJ8hv5piLCkriSTjDZDIhAg3HALijA7c7qaTCHq1zcjfi948rorbYn1lYsg1sDISeoVMOlY9AamyEZTAJDZ2mNaRewXzHqpgLvNqaJmB65bl6ct8rBj335Eke6xGqWuS5ey5BkoKAvGUvpQTpNf4MQubqwdti3QE3LlJcm9rq8VUykTaziVP0L8WdwCHOBhAOfAV4YsmufFbTNY7t0A8XsOQcusN3B8wrGgXeNJXx49Gam0QUv235g5SaLLtCKM6wN5uQolo3dC5C8ZnpLKuEmZ62itwZqpapRHhSXV0HmsemfDSpTJ1SnJNWAFNzCadN9ICjUmbRaSJx66E0xcUxgSJRmBgtZ5G6OWn4wFWAjaPUqRbZ2t3dqTXHs6VOgG8svalCTOIrS1QPViAFIht7d4omR7yMWri4RuXkk4pZOKn",
-      "cupom": null,
-      "loja": "aliexpress",
-      "categoria": "Relógios",
-      "data": "2026-09-07T18:15:05.029478-03:00",
-      "slug": "addiesdive-japan2115-novo-relogio-masculino-vidro-de-safira-bwg9-ultra-brilhante-lumin",
-      "page_url": "https://promoninjaofertas.github.io/produto/addiesdive-japan2115-novo-relogio-masculino-vidro-de-safira-bwg9-ultra-brilhante-lumin.html",
-      "avaliacao": 4.904999999999999,
-      "avaliacoes": null,
-      "vendas": 484,
-      "nota_qualidade": 7,
-      "last_seen": "2026-12-04T18:42:08.814695+00:00",
-      "expires_at": "2026-12-05T15:42:08.814695-03:00",
-      "marca": null,
-      "price_evidence": {},
-      "grupo": "Moda",
-      "cupom_no_telegram": false,
-      "cupom_telegram_url": null
-    },
-    {
       "source_id": "1005008639836335",
       "titulo": "Towild dl1200s/dl1700 luz de bicicleta com linha de corte feixe1900lm recarregável luz dianteira banco potência mtb ciclismo faróis",
       "de": 808.46,
@@ -4593,6 +4567,32 @@
       "nota_qualidade": 9,
       "last_seen": "2026-12-05T01:39:02.416157+00:00",
       "expires_at": "2026-12-05T22:39:02.416157-03:00",
+      "marca": null,
+      "price_evidence": {},
+      "grupo": "Tech",
+      "cupom_no_telegram": false,
+      "cupom_telegram_url": null
+    },
+    {
+      "source_id": "1005007531061132",
+      "titulo": "Hagibis AR Óculos Adaptador USB C para Óculos e Conversor de Carregamento USB-C Hub Charge and Play para Switch Rokid/Xreal/RayNeo Air",
+      "de": 200.98,
+      "por": 120.59,
+      "desconto": 39,
+      "imagem": "https://ae-pic-a1.aliexpress-media.com/kf/S4dc738d6efad46d9b7136854669ce5d7Y.jpg",
+      "link": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLeKHsRf9R2jgKD32Axm5na4bRJdkhGVyv3GcDgMjmYrrZWinWctR9gnPwA4k8cd8nOMFbIPZLIcjQFuikIGsxqQzWY1FkNw6FYk1pN4NoxnbiTWmGX1OleIqYmSCsjt0dvO7NoeO2MTp89GOazkcQ1YDHUkHKx3Fxv3YFxSH3rrYaducQFa2YDBOd6Va4ESRsQlzLUyaM9zlcTI4XUcYoZpDon60ENYLeRX3fxGPq5w7BqhKIW4JpKZyt0MUqdTqyCM7NoLaK1u4Kvt34Uumdclr7ePabNLBAfcEuFvTGR9HUTwwtyGUjmfRBALXNYJyxRfOAMJpGJy3nJu7cvTRiZBxGyvVvxAL6PIzJRAWlI1pFNi4bqQ3yKG6aOGdzLteqwe0enJ8Axfxs7cJNmwrU97k3Q69o4vExSElsW5oWrBGMGpghq8blfgpxMcYoFCC84n8OwWpUzmtLP1ToT4i0a6WudzwaFQSYktSxShFhnQKnfqtbxywydKx6gvPOsJUF2pp0IhXpC4QfqAS49tyfFeUYURTH0d1PSZbM3TfqXBs9zV3ytoew3cWdZug3jOARck2nPl0c92B8dSI27RGqnBIWejnn0xPgsbGMIK2RXhphEFJTqDSGkiAJa3e2QQ0Drmbn4Dz7vTCTToqiRZgIhNzbPJs1w7X4dUfVWsy9yIhCbScImbf8imcHXRiX50VtVHhnrEvJXbmAuZyWvbfQizVNmHxpNxd05eDlRJn2GISZEESXMKMtktzWXJZXRWXg3KTwg2O",
+      "cupom": null,
+      "loja": "aliexpress",
+      "categoria": "Moda",
+      "data": "2026-09-01T06:34:22.872685-03:00",
+      "slug": "hagibis-ar-oculos-adaptador-usb-c-para-oculos-e-conversor-de-carregamento-usb-c",
+      "page_url": "https://promoninjaofertas.github.io/produto/hagibis-ar-oculos-adaptador-usb-c-para-oculos-e-conversor-de-carregamento-usb-c.html",
+      "avaliacao": 4.654999999999999,
+      "avaliacoes": null,
+      "vendas": 830,
+      "nota_qualidade": 7,
+      "last_seen": "2026-12-05T01:51:20.386320+00:00",
+      "expires_at": "2026-12-05T22:51:20.386320-03:00",
       "marca": null,
       "price_evidence": {},
       "grupo": "Tech",
