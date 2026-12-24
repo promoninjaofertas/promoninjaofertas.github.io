@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#070809">
+<meta name="theme-color" content="#0a0c0f">
 <meta name="description" content="Encontre os produtos publicados no Instagram do Promo Ninja e confira a oferta na Amazon ou no Mercado Livre.">
 <meta name="robots" content="noindex,follow">
 <meta name="referrer" content="strict-origin-when-cross-origin">
@@ -21,7 +21,9 @@
 <meta name="twitter:site" content="@PromoNinja_ofi">
 <meta name="twitter:title" content="Ofertas do Instagram | Promo Ninja">
 <meta name="twitter:description" content="Encontre os produtos publicados no Instagram do Promo Ninja e confira a oferta na Amazon ou no Mercado Livre.">
-<link rel="stylesheet" href="/assets/pn.css?v=20261010">
+<link rel="preload" href="/assets/fonts/sora.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/manrope.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/pn.css?v=20261224">
 <link rel="icon" type="image/x-icon" sizes="32x32 192x192" href="/favicon.ico">
 <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
 <link rel="icon" type="image/png" sizes="192x192" href="/favicon-192.png">
@@ -54,27 +56,26 @@
     <nav class="header-nav" aria-label="Navegação principal">
       <a href="/">Ofertas</a>
       <a href="/categorias/cupons.html">Cupons</a>
-      <a href="/instagram/">Ofertas do Instagram</a>
-      <a href="/categorias/tech.html">Categorias</a>
-      <a href="/ofertas/amazon/">Lojas</a>
-      <a href="/quem-somos/">Quem Somos</a>
+      <a href="/categorias/destaques.html">Maiores descontos</a>
+      <a href="/instagram/">Vistos no Instagram</a>
+      <a href="/quem-somos/">Quem somos</a>
     </nav>
 
     <div class="header-search">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg>
       <label class="sr-only" for="busca">Buscar ofertas</label>
-      <input class="search-input" id="busca" type="search" autocomplete="off" placeholder="O que você está caçando hoje?">
+      <input class="search-input" id="busca" type="search" autocomplete="off" placeholder="Buscar ofertas">
     </div>
 
     <div class="header-actions">
-      <button class="icon-button search-toggle" id="searchToggle" type="button" aria-label="Abrir busca">
+      <button class="icon-button search-toggle" id="searchToggle" type="button" aria-label="Abrir busca" aria-haspopup="dialog" aria-expanded="false">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg>
       </button>
       <a class="header-telegram" href="https://t.me/promoninjaofertas" target="_blank" rel="noopener">
         <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21.5 4.3 2.9 11.5c-1 .4-1 1.8.1 2.1l4.7 1.5 1.8 5.6c.3.8 1.3 1 1.9.4l2.6-2.4 4.8 3.5c.7.5 1.7.1 1.9-.7L23.9 5.6c.2-1-.8-1.8-1.7-1.4Z"/></svg>
         Telegram
       </a>
-      <button class="icon-button menu-toggle" id="menuToggle" type="button" aria-label="Abrir menu" aria-controls="mobileMenu">
+      <button class="icon-button menu-toggle" id="menuToggle" type="button" aria-label="Abrir menu" aria-haspopup="dialog" aria-expanded="false" aria-controls="mobileMenu">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
       </button>
     </div>
@@ -91,8 +92,6 @@
       </button>
     </div>
     <nav class="mobile-menu-nav" aria-label="Navegação mobile">
-      <a href="/instagram/">Ofertas do Instagram</a>
-      <a href="/#vitrines">Nossas vitrines</a>
       <a href="/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m13 2-9 12h7l-1 8 9-12h-7l1-8Z"/></svg>Todas as ofertas</a>
       <a href="/categorias/cupons.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M20.6 13.4 13.4 20.6a2 2 0 0 1-2.8 0L3 13V3h10z"/><circle cx="7.5" cy="7.5" r="1.3"/></svg>Cupons ativos</a>
       <a href="/categorias/destaques.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M3 17l6-6 4 4 8-8"/><path d="M21 7v5h-5"/></svg>Maiores descontos</a>
@@ -100,6 +99,8 @@
       <a href="/categorias/casa.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="m3 11 9-8 9 8v9a1 1 0 0 1-1 1h-5v-7H9v7H4a1 1 0 0 1-1-1v-9Z"/></svg>Casa</a>
       <a href="/categorias/gamer.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M7 8h10a4 4 0 0 1 3.8 5.2l-1.3 4A2.5 2.5 0 0 1 15 18l-1-2h-4l-1 2a2.5 2.5 0 0 1-4.5-.8l-1.3-4A4 4 0 0 1 7 8Z"/><path d="M7 12h4m-2-2v4"/></svg>Gamer</a>
       <a href="/categorias/moda.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="m8 3 4 2 4-2 5 4-3 4-2-2v12H8V9l-2 2-3-4 5-4Z"/></svg>Moda e beleza</a>
+      <a href="/instagram/">Vistos no Instagram</a>
+      <a href="/#vitrines">Nossas vitrines</a>
       <a href="/quem-somos/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5m0-8h.01"/></svg>Quem somos</a>
       <a href="/guias/como-selecionamos.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5a2 2 0 0 1 2-2h12v18H6a2 2 0 0 1-2-2Z"/><path d="M8 7h7M8 11h7"/></svg>Como selecionamos</a>
     </nav>
@@ -140,7 +141,7 @@
         
         <div class="prices"><span class="instagram-price-label">Preço do post</span><strong class="current-price">R$ 265,54</strong></div>
         <p class="instagram-offer-note">Preço atual não confirmado. Consulte a loja.</p>
-        <a class="buy-button" href="https://www.amazon.com.br/dp/B0HNM4K199?tag=promoninja0b2-20" target="_blank" rel="nofollow sponsored noopener" data-store="Amazon" data-title="[APP] Box Display Pokémon ME06 Reinado Delta" data-item-id="pechinchou-158828">Consultar preço na loja ↗</a>
+        <a class="buy-button" href="https://www.amazon.com.br/dp/B0HNM4K199?tag=promoninja0b2-20" target="_blank" rel="nofollow sponsored noopener" aria-label="Consultar preço na loja: [APP] Box Display Pokémon ME06 Reinado Delta, Amazon" data-store="Amazon" data-title="[APP] Box Display Pokémon ME06 Reinado Delta" data-item-id="pechinchou-158828">Consultar preço na loja ↗</a>
       </div>
     </article>
 <article class="card instagram-offer" data-instagram-search="Hepta World Ventilador De Coluna, Resfriamento, Silencioso, Design Slim Para Casa Escritório (preto, 220v, 1011) Amazon">
@@ -151,7 +152,7 @@
         
         <div class="prices"><span class="instagram-price-label">Preço do post</span><strong class="current-price">R$ 67,19</strong></div>
         <p class="instagram-offer-note">Preço atual não confirmado. Consulte a loja.</p>
-        <a class="buy-button" href="https://www.amazon.com.br/dp/B0GH2C25XL?tag=promoninja0b2-20" target="_blank" rel="nofollow sponsored noopener" data-store="Amazon" data-title="Hepta World Ventilador De Coluna, Resfriamento, Silencioso, Design Slim Para Casa Escritório (preto, 220v, 1011)" data-item-id="pechinchou-140513">Consultar preço na loja ↗</a>
+        <a class="buy-button" href="https://www.amazon.com.br/dp/B0GH2C25XL?tag=promoninja0b2-20" target="_blank" rel="nofollow sponsored noopener" aria-label="Consultar preço na loja: Hepta World Ventilador De Coluna, Resfriamento, Silencioso, Design Slim Para Casa Escritório (preto, 220v, 1011), Amazon" data-store="Amazon" data-title="Hepta World Ventilador De Coluna, Resfriamento, Silencioso, Design Slim Para Casa Escritório (preto, 220v, 1011)" data-item-id="pechinchou-140513">Consultar preço na loja ↗</a>
       </div>
     </article>
 <article class="card instagram-offer" data-instagram-search="Tênis Coca Cola Plaza Town Original - Varias Cores Preto 35 Mercado Livre">
@@ -162,7 +163,7 @@
         
         <div class="prices"><span class="instagram-price-label">Preço do post</span><strong class="current-price">R$ 76,00</strong></div>
         <p class="instagram-offer-note">Preço atual não confirmado. Consulte a loja.</p>
-        <a class="buy-button" href="https://meli.la/2AScA8A" target="_blank" rel="nofollow sponsored noopener" data-store="Mercado Livre" data-title="Tênis Coca Cola Plaza Town Original - Varias Cores Preto 35" data-item-id="pechinchou-162717">Consultar preço na loja ↗</a>
+        <a class="buy-button" href="https://meli.la/2AScA8A" target="_blank" rel="nofollow sponsored noopener" aria-label="Consultar preço na loja: Tênis Coca Cola Plaza Town Original - Varias Cores Preto 35, Mercado Livre" data-store="Mercado Livre" data-title="Tênis Coca Cola Plaza Town Original - Varias Cores Preto 35" data-item-id="pechinchou-162717">Consultar preço na loja ↗</a>
       </div>
     </article>
 <article class="card instagram-offer" data-instagram-search="Penteadeira Camarim Inova Nina Glamour Com Espelho Led E 2 Gavetas Branca Mercado Livre">
@@ -173,7 +174,7 @@
         
         <div class="prices"><span class="instagram-price-label">Preço do post</span><strong class="current-price">R$ 417,00</strong></div>
         <p class="instagram-offer-note">Preço atual não confirmado. Consulte a loja.</p>
-        <a class="buy-button" href="https://meli.la/1UY9txR" target="_blank" rel="nofollow sponsored noopener" data-store="Mercado Livre" data-title="Penteadeira Camarim Inova Nina Glamour Com Espelho Led E 2 Gavetas Branca" data-item-id="pechinchou-162220">Consultar preço na loja ↗</a>
+        <a class="buy-button" href="https://meli.la/1UY9txR" target="_blank" rel="nofollow sponsored noopener" aria-label="Consultar preço na loja: Penteadeira Camarim Inova Nina Glamour Com Espelho Led E 2 Gavetas Branca, Mercado Livre" data-store="Mercado Livre" data-title="Penteadeira Camarim Inova Nina Glamour Com Espelho Led E 2 Gavetas Branca" data-item-id="pechinchou-162220">Consultar preço na loja ↗</a>
       </div>
     </article>
 <article class="card instagram-offer" data-instagram-search="Garrafa Térmica Hiddra 1200ml Bebidas Quentes E Frias Mercado Livre">
@@ -184,7 +185,7 @@
         
         <div class="prices"><span class="instagram-price-label">Preço do post</span><strong class="current-price">R$ 46,79</strong></div>
         <p class="instagram-offer-note">Preço atual não confirmado. Consulte a loja.</p>
-        <a class="buy-button" href="https://meli.la/1Jyxh9m" target="_blank" rel="nofollow sponsored noopener" data-store="Mercado Livre" data-title="Garrafa Térmica Hiddra 1200ml Bebidas Quentes E Frias" data-item-id="pechinchou-162318">Consultar preço na loja ↗</a>
+        <a class="buy-button" href="https://meli.la/1Jyxh9m" target="_blank" rel="nofollow sponsored noopener" aria-label="Consultar preço na loja: Garrafa Térmica Hiddra 1200ml Bebidas Quentes E Frias, Mercado Livre" data-store="Mercado Livre" data-title="Garrafa Térmica Hiddra 1200ml Bebidas Quentes E Frias" data-item-id="pechinchou-162318">Consultar preço na loja ↗</a>
       </div>
     </article>
 <article class="card instagram-offer" data-instagram-search="Anel Feminino Coração Prata 925 Pequeno Aro Cravejado Luxo Mercado Livre">
@@ -195,7 +196,7 @@
         
         <div class="prices"><span class="instagram-price-label">Preço do post</span><strong class="current-price">R$ 51,94</strong></div>
         <p class="instagram-offer-note">Preço atual não confirmado. Consulte a loja.</p>
-        <a class="buy-button" href="https://meli.la/1EMuQFR" target="_blank" rel="nofollow sponsored noopener" data-store="Mercado Livre" data-title="Anel Feminino Coração Prata 925 Pequeno Aro Cravejado Luxo" data-item-id="3306620">Consultar preço na loja ↗</a>
+        <a class="buy-button" href="https://meli.la/1EMuQFR" target="_blank" rel="nofollow sponsored noopener" aria-label="Consultar preço na loja: Anel Feminino Coração Prata 925 Pequeno Aro Cravejado Luxo, Mercado Livre" data-store="Mercado Livre" data-title="Anel Feminino Coração Prata 925 Pequeno Aro Cravejado Luxo" data-item-id="3306620">Consultar preço na loja ↗</a>
       </div>
     </article>
 <article class="card instagram-offer" data-instagram-search="Caixa de Som Bluetooth Portátil Go3 50W Mercado Livre">
@@ -206,7 +207,7 @@
         
         <div class="prices"><span class="instagram-price-label">Preço do post</span><strong class="current-price">R$ 24,45</strong></div>
         <p class="instagram-offer-note">Preço atual não confirmado. Consulte a loja.</p>
-        <a class="buy-button" href="https://meli.la/2zgFoGv" target="_blank" rel="nofollow sponsored noopener" data-store="Mercado Livre" data-title="Caixa de Som Bluetooth Portátil Go3 50W" data-item-id="3296146">Consultar preço na loja ↗</a>
+        <a class="buy-button" href="https://meli.la/2zgFoGv" target="_blank" rel="nofollow sponsored noopener" aria-label="Consultar preço na loja: Caixa de Som Bluetooth Portátil Go3 50W, Mercado Livre" data-store="Mercado Livre" data-title="Caixa de Som Bluetooth Portátil Go3 50W" data-item-id="3296146">Consultar preço na loja ↗</a>
       </div>
     </article>
 <article class="card instagram-offer" data-instagram-search="Kit Tapetes Passadeira 3 Peças Linea Luxo Tear Para Cozinha Mercado Livre">
@@ -217,7 +218,7 @@
         
         <div class="prices"><span class="instagram-price-label">Preço do post</span><strong class="current-price">R$ 114,00</strong></div>
         <p class="instagram-offer-note">Preço atual não confirmado. Consulte a loja.</p>
-        <a class="buy-button" href="https://meli.la/1Nwg8Cj" target="_blank" rel="nofollow sponsored noopener" data-store="Mercado Livre" data-title="Kit Tapetes Passadeira 3 Peças Linea Luxo Tear Para Cozinha" data-item-id="3296026">Consultar preço na loja ↗</a>
+        <a class="buy-button" href="https://meli.la/1Nwg8Cj" target="_blank" rel="nofollow sponsored noopener" aria-label="Consultar preço na loja: Kit Tapetes Passadeira 3 Peças Linea Luxo Tear Para Cozinha, Mercado Livre" data-store="Mercado Livre" data-title="Kit Tapetes Passadeira 3 Peças Linea Luxo Tear Para Cozinha" data-item-id="3296026">Consultar preço na loja ↗</a>
       </div>
     </article>
 <article class="card instagram-offer" data-instagram-search="Relógio Smartwatch Aurafit Am05 Tela Amoled Aço Inoxidável Mercado Livre">
@@ -228,7 +229,7 @@
         
         <div class="prices"><span class="instagram-price-label">Preço do post</span><strong class="current-price">R$ 151,37</strong></div>
         <p class="instagram-offer-note">Preço atual não confirmado. Consulte a loja.</p>
-        <a class="buy-button" href="https://meli.la/2wTrYz2" target="_blank" rel="nofollow sponsored noopener" data-store="Mercado Livre" data-title="Relógio Smartwatch Aurafit Am05 Tela Amoled Aço Inoxidável" data-item-id="3295980">Consultar preço na loja ↗</a>
+        <a class="buy-button" href="https://meli.la/2wTrYz2" target="_blank" rel="nofollow sponsored noopener" aria-label="Consultar preço na loja: Relógio Smartwatch Aurafit Am05 Tela Amoled Aço Inoxidável, Mercado Livre" data-store="Mercado Livre" data-title="Relógio Smartwatch Aurafit Am05 Tela Amoled Aço Inoxidável" data-item-id="3295980">Consultar preço na loja ↗</a>
       </div>
     </article>
 <article class="card instagram-offer" data-instagram-search="Kit 2 Luminaria Solar 1000w Potente Com Sensor Mercado Livre">
@@ -239,7 +240,7 @@
         
         <div class="prices"><span class="instagram-price-label">Preço do post</span><strong class="current-price">R$ 121,03</strong></div>
         <p class="instagram-offer-note">Preço atual não confirmado. Consulte a loja.</p>
-        <a class="buy-button" href="https://meli.la/2uoZDnF" target="_blank" rel="nofollow sponsored noopener" data-store="Mercado Livre" data-title="Kit 2 Luminaria Solar 1000w Potente Com Sensor" data-item-id="3295977">Consultar preço na loja ↗</a>
+        <a class="buy-button" href="https://meli.la/2uoZDnF" target="_blank" rel="nofollow sponsored noopener" aria-label="Consultar preço na loja: Kit 2 Luminaria Solar 1000w Potente Com Sensor, Mercado Livre" data-store="Mercado Livre" data-title="Kit 2 Luminaria Solar 1000w Potente Com Sensor" data-item-id="3295977">Consultar preço na loja ↗</a>
       </div>
     </article>
 <article class="card instagram-offer" data-instagram-search="Central Multimídia Universal Mp5 1 Din 7 Espelha Dvd com Câmera de Ré Mercado Livre">
@@ -250,7 +251,7 @@
         
         <div class="prices"><span class="instagram-price-label">Preço do post</span><strong class="current-price">R$ 169,00</strong></div>
         <p class="instagram-offer-note">Preço atual não confirmado. Consulte a loja.</p>
-        <a class="buy-button" href="https://meli.la/1E6tA3N" target="_blank" rel="nofollow sponsored noopener" data-store="Mercado Livre" data-title="Central Multimídia Universal Mp5 1 Din 7 Espelha Dvd com Câmera de Ré" data-item-id="3295101">Consultar preço na loja ↗</a>
+        <a class="buy-button" href="https://meli.la/1E6tA3N" target="_blank" rel="nofollow sponsored noopener" aria-label="Consultar preço na loja: Central Multimídia Universal Mp5 1 Din 7 Espelha Dvd com Câmera de Ré, Mercado Livre" data-store="Mercado Livre" data-title="Central Multimídia Universal Mp5 1 Din 7 Espelha Dvd com Câmera de Ré" data-item-id="3295101">Consultar preço na loja ↗</a>
       </div>
     </article>
 <article class="card instagram-offer" data-instagram-search="Air Fryer Philco 9,5L Visor Glass Redstone 1800W PAF95A 220V Amazon">
@@ -261,7 +262,7 @@
         
         <div class="prices"><span class="instagram-price-label">Preço do post</span><strong class="current-price">R$ 290,00</strong></div>
         <p class="instagram-offer-note">Preço atual não confirmado. Consulte a loja.</p>
-        <a class="buy-button" href="https://www.amazon.com.br/dp/B0GHZ4VBHD?tag=promoninja0b2-20" target="_blank" rel="nofollow sponsored noopener" data-store="Amazon" data-title="Air Fryer Philco 9,5L Visor Glass Redstone 1800W PAF95A 220V" data-item-id="pechinchou-145478">Consultar preço na loja ↗</a>
+        <a class="buy-button" href="https://www.amazon.com.br/dp/B0GHZ4VBHD?tag=promoninja0b2-20" target="_blank" rel="nofollow sponsored noopener" aria-label="Consultar preço na loja: Air Fryer Philco 9,5L Visor Glass Redstone 1800W PAF95A 220V, Amazon" data-store="Amazon" data-title="Air Fryer Philco 9,5L Visor Glass Redstone 1800W PAF95A 220V" data-item-id="pechinchou-145478">Consultar preço na loja ↗</a>
       </div>
     </article>
 <article class="card instagram-offer" data-instagram-search="PHILIPS, Smart TV QLED 50&quot; 4K UHD, 50PQG7811, Titan OS, HDR10+, Dolby Atmos e DTS-X, VRR, 120 Hz, Comando de Voz, Bluetooth Amazon">
@@ -272,7 +273,7 @@
         
         <div class="prices"><span class="instagram-price-label">Preço do post</span><strong class="current-price">R$ 1.999,00</strong></div>
         <p class="instagram-offer-note">Preço atual não confirmado. Consulte a loja.</p>
-        <a class="buy-button" href="https://www.amazon.com.br/dp/B0H7FW3823?tag=promoninja0b2-20" target="_blank" rel="nofollow sponsored noopener" data-store="Amazon" data-title="PHILIPS, Smart TV QLED 50&quot; 4K UHD, 50PQG7811, Titan OS, HDR10+, Dolby Atmos e DTS-X, VRR, 120 Hz, Comando de Voz, Bluetooth" data-item-id="pechinchou-161485">Consultar preço na loja ↗</a>
+        <a class="buy-button" href="https://www.amazon.com.br/dp/B0H7FW3823?tag=promoninja0b2-20" target="_blank" rel="nofollow sponsored noopener" aria-label="Consultar preço na loja: PHILIPS, Smart TV QLED 50&quot; 4K UHD, 50PQG7811, Titan OS, HDR10+, Dolby Atmos e DTS-X, VRR, 120 Hz, Comando de Voz, Bluetooth, Amazon" data-store="Amazon" data-title="PHILIPS, Smart TV QLED 50&quot; 4K UHD, 50PQG7811, Titan OS, HDR10+, Dolby Atmos e DTS-X, VRR, 120 Hz, Comando de Voz, Bluetooth" data-item-id="pechinchou-161485">Consultar preço na loja ↗</a>
       </div>
     </article>
 <article class="card instagram-offer" data-instagram-search="Microfone Lapela Redondo Ima Sem Fio Preto Duplo Anti Ruido Mercado Livre">
@@ -283,7 +284,7 @@
         
         <div class="prices"><span class="instagram-price-label">Preço do post</span><strong class="current-price">R$ 61,00</strong></div>
         <p class="instagram-offer-note">Preço atual não confirmado. Consulte a loja.</p>
-        <a class="buy-button" href="https://meli.la/284tkyu" target="_blank" rel="nofollow sponsored noopener" data-store="Mercado Livre" data-title="Microfone Lapela Redondo Ima Sem Fio Preto Duplo Anti Ruido" data-item-id="3289851">Consultar preço na loja ↗</a>
+        <a class="buy-button" href="https://meli.la/284tkyu" target="_blank" rel="nofollow sponsored noopener" aria-label="Consultar preço na loja: Microfone Lapela Redondo Ima Sem Fio Preto Duplo Anti Ruido, Mercado Livre" data-store="Mercado Livre" data-title="Microfone Lapela Redondo Ima Sem Fio Preto Duplo Anti Ruido" data-item-id="3289851">Consultar preço na loja ↗</a>
       </div>
     </article>
 <article class="card instagram-offer" data-instagram-search="Tênis Training Feminino Academia Caminhada Promocional Mercado Livre">
@@ -294,7 +295,7 @@
         
         <div class="prices"><span class="instagram-price-label">Preço do post</span><strong class="current-price">R$ 108,00</strong></div>
         <p class="instagram-offer-note">Preço atual não confirmado. Consulte a loja.</p>
-        <a class="buy-button" href="https://meli.la/2MYy8xJ" target="_blank" rel="nofollow sponsored noopener" data-store="Mercado Livre" data-title="Tênis Training Feminino Academia Caminhada Promocional" data-item-id="3289085">Consultar preço na loja ↗</a>
+        <a class="buy-button" href="https://meli.la/2MYy8xJ" target="_blank" rel="nofollow sponsored noopener" aria-label="Consultar preço na loja: Tênis Training Feminino Academia Caminhada Promocional, Mercado Livre" data-store="Mercado Livre" data-title="Tênis Training Feminino Academia Caminhada Promocional" data-item-id="3289085">Consultar preço na loja ↗</a>
       </div>
     </article>
 <article class="card instagram-offer" data-instagram-search="Smartwatch Samsung Galaxy Watch 8 40mm Prateado com Bluetooth e Wi-Fi Mercado Livre">
@@ -305,7 +306,7 @@
         
         <div class="prices"><span class="instagram-price-label">Preço do post</span><strong class="current-price">R$ 881,10</strong></div>
         <p class="instagram-offer-note">Preço atual não confirmado. Consulte a loja.</p>
-        <a class="buy-button" href="https://meli.la/27f433m" target="_blank" rel="nofollow sponsored noopener" data-store="Mercado Livre" data-title="Smartwatch Samsung Galaxy Watch 8 40mm Prateado com Bluetooth e Wi-Fi" data-item-id="3287390">Consultar preço na loja ↗</a>
+        <a class="buy-button" href="https://meli.la/27f433m" target="_blank" rel="nofollow sponsored noopener" aria-label="Consultar preço na loja: Smartwatch Samsung Galaxy Watch 8 40mm Prateado com Bluetooth e Wi-Fi, Mercado Livre" data-store="Mercado Livre" data-title="Smartwatch Samsung Galaxy Watch 8 40mm Prateado com Bluetooth e Wi-Fi" data-item-id="3287390">Consultar preço na loja ↗</a>
       </div>
     </article>
 <article class="card instagram-offer" data-instagram-search="BOSCH Esmerilhadeira Angular 4.1/2POL 710W GWS 700 Amazon">
@@ -316,7 +317,7 @@
         
         <div class="prices"><span class="instagram-price-label">Preço do post</span><strong class="current-price">R$ 143,81</strong></div>
         <p class="instagram-offer-note">Preço atual não confirmado. Consulte a loja.</p>
-        <a class="buy-button" href="https://www.amazon.com.br/dp/B09QRCRYJF?tag=promoninja0b2-20" target="_blank" rel="nofollow sponsored noopener" data-store="Amazon" data-title="BOSCH Esmerilhadeira Angular 4.1/2POL 710W GWS 700" data-item-id="pechinchou-159195">Consultar preço na loja ↗</a>
+        <a class="buy-button" href="https://www.amazon.com.br/dp/B09QRCRYJF?tag=promoninja0b2-20" target="_blank" rel="nofollow sponsored noopener" aria-label="Consultar preço na loja: BOSCH Esmerilhadeira Angular 4.1/2POL 710W GWS 700, Amazon" data-store="Amazon" data-title="BOSCH Esmerilhadeira Angular 4.1/2POL 710W GWS 700" data-item-id="pechinchou-159195">Consultar preço na loja ↗</a>
       </div>
     </article>
 <article class="card instagram-offer" data-instagram-search="MONDIAL Ventilador de Mesa 127V, 30cm, 6 pás, Super Power - VSP-30-W Amazon">
@@ -327,7 +328,7 @@
         
         <div class="prices"><span class="instagram-price-label">Preço do post</span><strong class="current-price">R$ 73,93</strong></div>
         <p class="instagram-offer-note">Preço atual não confirmado. Consulte a loja.</p>
-        <a class="buy-button" href="https://www.amazon.com.br/dp/B09B16MNQQ?tag=promoninja0b2-20" target="_blank" rel="nofollow sponsored noopener" data-store="Amazon" data-title="MONDIAL Ventilador de Mesa 127V, 30cm, 6 pás, Super Power - VSP-30-W" data-item-id="pechinchou-81161">Consultar preço na loja ↗</a>
+        <a class="buy-button" href="https://www.amazon.com.br/dp/B09B16MNQQ?tag=promoninja0b2-20" target="_blank" rel="nofollow sponsored noopener" aria-label="Consultar preço na loja: MONDIAL Ventilador de Mesa 127V, 30cm, 6 pás, Super Power - VSP-30-W, Amazon" data-store="Amazon" data-title="MONDIAL Ventilador de Mesa 127V, 30cm, 6 pás, Super Power - VSP-30-W" data-item-id="pechinchou-81161">Consultar preço na loja ↗</a>
       </div>
     </article>
 <article class="card instagram-offer" data-instagram-search="Projetor Portátil 4k Hd Android 11.0 Smart Wifi 5g Bluetooth Mercado Livre">
@@ -338,7 +339,7 @@
         
         <div class="prices"><span class="instagram-price-label">Preço do post</span><strong class="current-price">R$ 148,96</strong></div>
         <p class="instagram-offer-note">Preço atual não confirmado. Consulte a loja.</p>
-        <a class="buy-button" href="https://meli.la/1HZdWHv" target="_blank" rel="nofollow sponsored noopener" data-store="Mercado Livre" data-title="Projetor Portátil 4k Hd Android 11.0 Smart Wifi 5g Bluetooth" data-item-id="pechinchou-131203">Consultar preço na loja ↗</a>
+        <a class="buy-button" href="https://meli.la/1HZdWHv" target="_blank" rel="nofollow sponsored noopener" aria-label="Consultar preço na loja: Projetor Portátil 4k Hd Android 11.0 Smart Wifi 5g Bluetooth, Mercado Livre" data-store="Mercado Livre" data-title="Projetor Portátil 4k Hd Android 11.0 Smart Wifi 5g Bluetooth" data-item-id="pechinchou-131203">Consultar preço na loja ↗</a>
       </div>
     </article>
 <article class="card instagram-offer" data-instagram-search="Caixa De Som Boombox 4 Jbl Preto Mercado Livre">
@@ -349,7 +350,7 @@
         
         <div class="prices"><span class="instagram-price-label">Preço do post</span><strong class="current-price">R$ 1.943,20</strong></div>
         <p class="instagram-offer-note">Preço atual não confirmado. Consulte a loja.</p>
-        <a class="buy-button" href="https://meli.la/2mCqsFe" target="_blank" rel="nofollow sponsored noopener" data-store="Mercado Livre" data-title="Caixa De Som Boombox 4 Jbl Preto" data-item-id="pechinchou-134749">Consultar preço na loja ↗</a>
+        <a class="buy-button" href="https://meli.la/2mCqsFe" target="_blank" rel="nofollow sponsored noopener" aria-label="Consultar preço na loja: Caixa De Som Boombox 4 Jbl Preto, Mercado Livre" data-store="Mercado Livre" data-title="Caixa De Som Boombox 4 Jbl Preto" data-item-id="pechinchou-134749">Consultar preço na loja ↗</a>
       </div>
     </article>
 <article class="card instagram-offer" data-instagram-search="Ar-condicionado Split 9000 Btus Eos Master Comfort On/off High Wall Só Frio Easm9000fi/easm9000fe 220v Amazon">
@@ -360,7 +361,7 @@
         
         <div class="prices"><span class="instagram-price-label">Preço do post</span><strong class="current-price">R$ 1.286,05</strong></div>
         <p class="instagram-offer-note">Preço atual não confirmado. Consulte a loja.</p>
-        <a class="buy-button" href="https://www.amazon.com.br/dp/B0CWS35ZWZ?tag=promoninja0b2-20" target="_blank" rel="nofollow sponsored noopener" data-store="Amazon" data-title="Ar-condicionado Split 9000 Btus Eos Master Comfort On/off High Wall Só Frio Easm9000fi/easm9000fe 220v" data-item-id="pechinchou-84330">Consultar preço na loja ↗</a>
+        <a class="buy-button" href="https://www.amazon.com.br/dp/B0CWS35ZWZ?tag=promoninja0b2-20" target="_blank" rel="nofollow sponsored noopener" aria-label="Consultar preço na loja: Ar-condicionado Split 9000 Btus Eos Master Comfort On/off High Wall Só Frio Easm9000fi/easm9000fe 220v, Amazon" data-store="Amazon" data-title="Ar-condicionado Split 9000 Btus Eos Master Comfort On/off High Wall Só Frio Easm9000fi/easm9000fe 220v" data-item-id="pechinchou-84330">Consultar preço na loja ↗</a>
       </div>
     </article>
 <article class="card instagram-offer" data-instagram-search="Fone de ouvido sem fio TWS Philips TAT1209BK/00 na cor preto, com bluetooth, microfone, tecnologia IPX4 e 18 horas de reprodução. Amazon">
@@ -371,7 +372,7 @@
         
         <div class="prices"><span class="instagram-price-label">Preço do post</span><strong class="current-price">R$ 102,00</strong></div>
         <p class="instagram-offer-note">Preço atual não confirmado. Consulte a loja.</p>
-        <a class="buy-button" href="https://www.amazon.com.br/dp/B0CS3RHBZQ?tag=promoninja0b2-20" target="_blank" rel="nofollow sponsored noopener" data-store="Amazon" data-title="Fone de ouvido sem fio TWS Philips TAT1209BK/00 na cor preto, com bluetooth, microfone, tecnologia IPX4 e 18 horas de reprodução." data-item-id="pechinchou-100817">Consultar preço na loja ↗</a>
+        <a class="buy-button" href="https://www.amazon.com.br/dp/B0CS3RHBZQ?tag=promoninja0b2-20" target="_blank" rel="nofollow sponsored noopener" aria-label="Consultar preço na loja: Fone de ouvido sem fio TWS Philips TAT1209BK/00 na cor preto, com bluetooth, microfone, tecnologia IPX4 e 18 horas de reprodução., Amazon" data-store="Amazon" data-title="Fone de ouvido sem fio TWS Philips TAT1209BK/00 na cor preto, com bluetooth, microfone, tecnologia IPX4 e 18 horas de reprodução." data-item-id="pechinchou-100817">Consultar preço na loja ↗</a>
       </div>
     </article>
 <article class="card instagram-offer" data-instagram-search="Panela de Pressão Eletrônica Agratto PED-02, Inox, 220V Amazon">
@@ -382,7 +383,7 @@
         
         <div class="prices"><span class="instagram-price-label">Preço do post</span><strong class="current-price">R$ 175,90</strong></div>
         <p class="instagram-offer-note">Preço atual não confirmado. Consulte a loja.</p>
-        <a class="buy-button" href="https://www.amazon.com.br/dp/B075THDWV3?tag=promoninja0b2-20" target="_blank" rel="nofollow sponsored noopener" data-store="Amazon" data-title="Panela de Pressão Eletrônica Agratto PED-02, Inox, 220V" data-item-id="pechinchou-46809">Consultar preço na loja ↗</a>
+        <a class="buy-button" href="https://www.amazon.com.br/dp/B075THDWV3?tag=promoninja0b2-20" target="_blank" rel="nofollow sponsored noopener" aria-label="Consultar preço na loja: Panela de Pressão Eletrônica Agratto PED-02, Inox, 220V, Amazon" data-store="Amazon" data-title="Panela de Pressão Eletrônica Agratto PED-02, Inox, 220V" data-item-id="pechinchou-46809">Consultar preço na loja ↗</a>
       </div>
     </article>
 <article class="card instagram-offer" data-instagram-search="Nintendo Switch Oled + Mario Wonder + 3 Meses Online Mercado Livre">
@@ -393,7 +394,7 @@
         
         <div class="prices"><span class="instagram-price-label">Preço do post</span><strong class="current-price">R$ 1.580,91</strong></div>
         <p class="instagram-offer-note">Preço atual não confirmado. Consulte a loja.</p>
-        <a class="buy-button" href="https://meli.la/2d94TP7" target="_blank" rel="nofollow sponsored noopener" data-store="Mercado Livre" data-title="Nintendo Switch Oled + Mario Wonder + 3 Meses Online" data-item-id="pechinchou-155479">Consultar preço na loja ↗</a>
+        <a class="buy-button" href="https://meli.la/2d94TP7" target="_blank" rel="nofollow sponsored noopener" aria-label="Consultar preço na loja: Nintendo Switch Oled + Mario Wonder + 3 Meses Online, Mercado Livre" data-store="Mercado Livre" data-title="Nintendo Switch Oled + Mario Wonder + 3 Meses Online" data-item-id="pechinchou-155479">Consultar preço na loja ↗</a>
       </div>
     </article>
 <article class="card instagram-offer" data-instagram-search="[APP] Ventilador de Teto Ventisol Felt BR 3P com R Inverter Bivolt Amazon">
@@ -404,7 +405,7 @@
         
         <div class="prices"><span class="instagram-price-label">Preço do post</span><strong class="current-price">R$ 179,00</strong></div>
         <p class="instagram-offer-note">Preço atual não confirmado. Consulte a loja.</p>
-        <a class="buy-button" href="https://www.amazon.com.br/dp/B0H59JD6PX?tag=promoninja0b2-20" target="_blank" rel="nofollow sponsored noopener" data-store="Amazon" data-title="[APP] Ventilador de Teto Ventisol Felt BR 3P com R Inverter Bivolt" data-item-id="pechinchou-158701">Consultar preço na loja ↗</a>
+        <a class="buy-button" href="https://www.amazon.com.br/dp/B0H59JD6PX?tag=promoninja0b2-20" target="_blank" rel="nofollow sponsored noopener" aria-label="Consultar preço na loja: [APP] Ventilador de Teto Ventisol Felt BR 3P com R Inverter Bivolt, Amazon" data-store="Amazon" data-title="[APP] Ventilador de Teto Ventisol Felt BR 3P com R Inverter Bivolt" data-item-id="pechinchou-158701">Consultar preço na loja ↗</a>
       </div>
     </article>
 <article class="card instagram-offer" data-instagram-search="Monitor Gamer 27&quot; Acer Nitro KG3 com Tela Full HD 120Hz IPS Resposta de 1ms VRB Tecnologia Adaptive Sync Game Mode Proteção Visual AcerVisionCare Design ZeroFrame Entradas HDMI e VGA KG273 G0bi Mercado Livre">
@@ -415,7 +416,7 @@
         
         <div class="prices"><span class="instagram-price-label">Preço do post</span><strong class="current-price">R$ 457,75</strong></div>
         <p class="instagram-offer-note">Preço atual não confirmado. Consulte a loja.</p>
-        <a class="buy-button" href="https://meli.la/2cYZwiA" target="_blank" rel="nofollow sponsored noopener" data-store="Mercado Livre" data-title="Monitor Gamer 27&quot; Acer Nitro KG3 com Tela Full HD 120Hz IPS Resposta de 1ms VRB Tecnologia Adaptive Sync Game Mode Proteção Visual AcerVisionCare Design ZeroFrame Entradas HDMI e VGA KG273 G0bi" data-item-id="pechinchou-154963">Consultar preço na loja ↗</a>
+        <a class="buy-button" href="https://meli.la/2cYZwiA" target="_blank" rel="nofollow sponsored noopener" aria-label="Consultar preço na loja: Monitor Gamer 27&quot; Acer Nitro KG3 com Tela Full HD 120Hz IPS Resposta de 1ms VRB Tecnologia Adaptive Sync Game Mode Proteção Visual AcerVisionCare Design ZeroFrame Entradas HDMI e VGA KG273 G0bi, Mercado Livre" data-store="Mercado Livre" data-title="Monitor Gamer 27&quot; Acer Nitro KG3 com Tela Full HD 120Hz IPS Resposta de 1ms VRB Tecnologia Adaptive Sync Game Mode Proteção Visual AcerVisionCare Design ZeroFrame Entradas HDMI e VGA KG273 G0bi" data-item-id="pechinchou-154963">Consultar preço na loja ↗</a>
       </div>
     </article>
 <article class="card instagram-offer" data-instagram-search="[APP] Aparador de Pelos Super Groom 10, Mondial, Preto/Azul, 6W, Bivolt - BG-03 Amazon">
@@ -426,7 +427,7 @@
         
         <div class="prices"><span class="instagram-price-label">Preço do post</span><strong class="current-price">R$ 88,20</strong></div>
         <p class="instagram-offer-note">Preço atual não confirmado. Consulte a loja.</p>
-        <a class="buy-button" href="https://www.amazon.com.br/dp/B07DP2S4PC?tag=promoninja0b2-20" target="_blank" rel="nofollow sponsored noopener" data-store="Amazon" data-title="[APP] Aparador de Pelos Super Groom 10, Mondial, Preto/Azul, 6W, Bivolt - BG-03" data-item-id="pechinchou-134160">Consultar preço na loja ↗</a>
+        <a class="buy-button" href="https://www.amazon.com.br/dp/B07DP2S4PC?tag=promoninja0b2-20" target="_blank" rel="nofollow sponsored noopener" aria-label="Consultar preço na loja: [APP] Aparador de Pelos Super Groom 10, Mondial, Preto/Azul, 6W, Bivolt - BG-03, Amazon" data-store="Amazon" data-title="[APP] Aparador de Pelos Super Groom 10, Mondial, Preto/Azul, 6W, Bivolt - BG-03" data-item-id="pechinchou-134160">Consultar preço na loja ↗</a>
       </div>
     </article></div>
       <p id="instagramEmpty" class="empty" hidden>Nenhum produto com esse nome. Tente outra palavra ou veja nossas vitrines abaixo.</p>
@@ -499,7 +500,7 @@
       <div class="footer-col">
         <h3>Explore</h3>
         <ul>
-          <li><a href="/instagram/">Ofertas do Instagram</a></li>
+          <li><a href="/instagram/">Vistos no Instagram</a></li>
           <li><a href="https://www.amazon.com.br/shop/promoninja0b2" target="_blank" rel="nofollow sponsored noopener">Vitrine Amazon</a></li>
           <li><a href="https://www.mercadolivre.com.br/social/3dcriatorio/lists" target="_blank" rel="nofollow sponsored noopener">Vitrine Mercado Livre</a></li>
           <li><a href="/categorias/tech.html">Tecnologia</a></li>
@@ -543,6 +544,6 @@
 </a>
 
 <script>document.getElementById('footerYear').textContent=new Date().getFullYear();</script>
-<script defer src="/assets/pn.js?v=20261124-2"></script>
+<script defer src="/assets/pn.js?v=20261224"></script>
 </body>
 </html>

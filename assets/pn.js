@@ -1,8 +1,8 @@
 /* ==========================================================================
    PROMO NINJA — App do catálogo
    --------------------------------------------------------------------------
-   Vanilla JS, sem dependências. Vive no repositório (a automação da VPS não
-   sobrescreve /assets), então pode ser editado sem mexer no gerador.
+   Vanilla JS, sem dependências. A fonte é web/assets/pn.js na VPS: o gerador
+   copia para o site, então editar só o repositório do GitHub não dura.
 
    Arquitetura
    - O gerador imprime os cards no HTML (SSR) para SEO e primeiro paint.
@@ -12,9 +12,11 @@
      Preço, desconto, cupom, atualização e ordenação são filtros de cliente,
      sem criar URL nova — evita gerar páginas infinitas para o crawler.
 
-   IMPORTANTE: a marcação de `renderCard()` precisa ficar idêntica à de
-   `_static_offer_card()` em config/build-seo-pages.py (VPS), senão o card
-   muda de aparência quando o JS assume o grid.
+   IMPORTANTE: estas funções têm espelho em Python na VPS; mude os dois juntos.
+   renderCard, renderStoreStrip, renderCuratedSections, queryMatches
+     -> config/build-seo-pages.py
+   renderCoupon, couponCard -> services/site_coupons.py
+   resizedImageUrl, imageTag -> services/site_images.py
    ========================================================================== */
 (() => {
   'use strict';
@@ -49,6 +51,32 @@
       char =>
         ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[char])
     );
+
+  /** Minúsculas e sem acento: "relogio" encontra "Relógio". */
+  const normalize = value =>
+    String(value ?? '')
+      .normalize('NFD')
+      .replace(/[\u0300-\u036f]/g, '')
+      .toLowerCase();
+
+  /** "a b|c -d": (a E b) OU c, e nunca d. Cada termo casa com o início de uma
+      palavra; a exclusão é a palavra inteira. Espelho de _query_matches(). */
+  function queryMatches(query, text) {
+    const words = normalize(text).match(/[a-z0-9]+/g) || [];
+    const tokens = normalize(query).split(/\s+/).filter(Boolean);
+    if (tokens.some(token => token[0] === '-' && words.includes(token.slice(1)))) return false;
+    return tokens
+      .filter(token => token[0] !== '-')
+      .join(' ')
+      .split('|')
+      .filter(option => option.trim())
+      .some(option =>
+        option
+          .trim()
+          .split(/\s+/)
+          .every(term => words.some(word => word.startsWith(term)))
+      );
+  }
 
   /** Só aceita https. Qualquer outra coisa vira o fallback — nunca "undefined". */
   const safeUrl = (value, fallback = '#') =>
@@ -319,7 +347,7 @@
 
   /* -------------------------------------------- Diálogos (menu/busca/sheet)
      Foco preso, Esc fecha, scroll travado e foco devolvido ao gatilho.       */
-  function createDialog(element, { onOpen } = {}) {
+  function createDialog(element, { onOpen, trigger } = {}) {
     if (!element) return null;
     let lastFocused = null;
 
@@ -334,11 +362,12 @@
       element.classList.add('is-open');
       element.removeAttribute('aria-hidden');
       document.body.classList.add('no-scroll');
+      trigger?.setAttribute('aria-expanded', 'true');
       if (onOpen) onOpen();
       // Reflow síncrono em vez de rAF: rAF é estrangulado em aba de fundo e o
       // foco acabaria caindo em um elemento ainda invisível.
       void element.offsetHeight;
-      const first = focusables()[0] || $('.mobile-menu-panel,.sheet-panel', element) || element;
+      const first = (element.id === 'searchOverlay' && $('input', element)) || focusables()[0] || $('.mobile-menu-panel,.sheet-panel', element) || element;
       first.focus({ preventScroll: true });
     }
 
@@ -346,6 +375,7 @@
       element.classList.remove('is-open');
       element.setAttribute('aria-hidden', 'true');
       document.body.classList.remove('no-scroll');
+      trigger?.setAttribute('aria-expanded', 'false');
       lastFocused?.focus();
     }
 
@@ -374,12 +404,23 @@
     return { open, close, element };
   }
 
-  const mobileMenu = createDialog($('#mobileMenu'));
-  const searchOverlay = createDialog($('#searchOverlay'));
+  const mobileMenu = createDialog($('#mobileMenu'), { trigger: $('#menuToggle') });
+  const searchOverlay = createDialog($('#searchOverlay'), { trigger: $('#searchToggle') });
   const filterSheet = createDialog($('#filterSheet'));
 
   $('#menuToggle')?.addEventListener('click', () => mobileMenu?.open());
   $('#searchToggle')?.addEventListener('click', () => searchOverlay?.open());
+
+  // Se a tela crescer com o menu aberto, o botão que o fecha some: fecha junto.
+  window.matchMedia?.('(min-width: 1180px)').addEventListener('change', event => {
+    if (event.matches && mobileMenu?.element.classList.contains('is-open')) mobileMenu.close();
+  });
+
+  // Marca a página atual no menu.
+  const currentPath = location.pathname.replace(/index\.html$/, '');
+  $$('.header-nav a,.mobile-menu-nav a').forEach(link => {
+    if (link.pathname === currentPath && !link.hash) link.setAttribute('aria-current', 'page');
+  });
 
   /* ------------------------------------------------- CTA fixo (produto) */
   const mobileCta = $('.mobile-cta');
@@ -497,65 +538,6 @@
     if (event.key === COUPON_UNLOCK_STORAGE) applyCouponUnlocks();
   });
 
-  /* ======================================================================
-     CATÁLOGO
-     ====================================================================== */
-  const grid = $('#grid');
-  const resultCount = $('#resultCount');
-
-  if (!grid) {
-    // Páginas sem catálogo (quem somos, guias, 404): a busca leva para a home.
-    $$('.search-input').forEach(input => {
-      input.addEventListener('keydown', event => {
-        if (event.key !== 'Enter') return;
-        event.preventDefault();
-        const term = input.value.trim();
-        if (term) location.href = `/?q=${encodeURIComponent(term)}`;
-      });
-    });
-    return;
-  }
-
-  const body = document.body;
-  const lockedStore = body.dataset.store || '';
-  const lockedCategory = body.dataset.category || '';
-  const lockedQuery = body.dataset.query || '';
-  const isHome = !lockedStore && !lockedCategory && !lockedQuery;
-  // /categorias/cupons.html e /cupons/<loja>/: só cupons, sem produtos.
-  const isCouponPage = lockedCategory === 'Cupons';
-
-  // Busca vinda do Google (SearchAction do schema) ou de outra página do site.
-  const initialQuery = new URLSearchParams(location.search).get('q') || '';
-
-  const PRICE_RANGES = {
-    '0-50': { label: 'Até R$ 50', min: 0, max: 50 },
-    '50-150': { label: 'R$ 50 a R$ 150', min: 50, max: 150 },
-    '150-300': { label: 'R$ 150 a R$ 300', min: 150, max: 300 },
-    '300-700': { label: 'R$ 300 a R$ 700', min: 300, max: 700 },
-    '700+': { label: 'Acima de R$ 700', min: 700, max: Infinity }
-  };
-
-  const state = {
-    category: 'Todas',
-    query: lockedQuery || initialQuery,
-    price: '',
-    discount: 0,
-    couponOnly: lockedCategory === 'Cupons',
-    recentOnly: false,
-    order: 'recentes',
-    visible: PAGE_SIZE
-  };
-
-  if (initialQuery && !lockedQuery) {
-    $$('.search-input').forEach(input => {
-      input.value = initialQuery;
-    });
-  }
-
-  let allOffers = [];
-  let loaded = false;
-  let catalogStale = false;
-
   /* -------------------------------------------------------- Classificação */
   function categoryGroup(offer) {
     if (offer.grupo) return offer.grupo;
@@ -582,67 +564,6 @@
   /** Desconto só é confiável quando existe um "de" maior que o "por". */
   const hasRealOldPrice = offer =>
     Number(offer.de) > Number(offer.por) && Number(offer.por) > 0;
-
-  const isHighlighted = offer =>
-    String(offer.loja).toLowerCase() === 'shopee'
-      ? Boolean(offer.price_evidence && offer.price_evidence.advantage)
-      : Number(offer.desconto || 0) >= 35;
-
-  /* ------------------------------------------------------------ Filtragem */
-  function matchesPageScope(offer) {
-    if (lockedStore && storeName(offer.loja) !== lockedStore) return false;
-    if (lockedQuery) {
-      const haystack = `${offer.titulo || ''} ${offer.categoria || ''}`.toLowerCase();
-      if (!lockedQuery.toLowerCase().split(/\s+/).every(token => haystack.includes(token)))
-        return false;
-    }
-    if (lockedCategory === 'Cupons') return Boolean(offer.cupom);
-    if (lockedCategory === 'Destaques') return isHighlighted(offer);
-    if (lockedCategory && lockedCategory !== 'Todas' && offer.group !== lockedCategory)
-      return false;
-    return true;
-  }
-
-  function matchesFilters(offer) {
-    if (state.category !== 'Todas' && offer.group !== state.category) return false;
-    if (state.couponOnly && !offer.cupom) return false;
-    if (state.recentOnly && ageHours(offer.data) > 12) return false;
-    if (state.discount && Number(offer.desconto || 0) < state.discount) return false;
-    if (state.price) {
-      const range = PRICE_RANGES[state.price];
-      const price = Number(offer.por || 0);
-      if (range && (price < range.min || price > range.max)) return false;
-    }
-    if (state.query) {
-      const haystack =
-        `${offer.titulo || ''} ${offer.marca || ''} ${offer.categoria || ''} ${offer.storeLabel}`.toLowerCase();
-      if (!state.query.toLowerCase().split(/\s+/).every(token => haystack.includes(token)))
-        return false;
-    }
-    return true;
-  }
-
-  function sortOffers(offers) {
-    const sorted = [...offers];
-    switch (state.order) {
-      case 'desconto':
-        return sorted.sort((a, b) => Number(b.desconto || 0) - Number(a.desconto || 0));
-      case 'menor-preco':
-        return sorted.sort((a, b) => Number(a.por || 0) - Number(b.por || 0));
-      case 'maior-preco':
-        return sorted.sort((a, b) => Number(b.por || 0) - Number(a.por || 0));
-      case 'economia':
-        return sorted.sort(
-          (a, b) =>
-            (hasRealOldPrice(b) ? b.de - b.por : 0) - (hasRealOldPrice(a) ? a.de - a.por : 0)
-        );
-      default:
-        return sorted.sort((a, b) => (toDate(b.data) || 0) - (toDate(a.data) || 0));
-    }
-  }
-
-  const scopedOffers = () => allOffers.filter(matchesPageScope);
-  const filteredOffers = () => sortOffers(scopedOffers().filter(matchesFilters));
 
   /* ------------------------------------------------------------ Marcação */
   function renderCoupon(offer) {
@@ -671,12 +592,13 @@
     const title = escapeHtml(offer.titulo || 'Oferta selecionada');
     const image = imageTag(safeUrl(offer.imagem, ''), { size: CARD_IMAGE_SIZE, width: 300, height: 300 });
     const discount = Number(offer.desconto || 0);
-    const posted = relativeTime(offer.data);
+    // `data` é a primeira vez que a oferta apareceu; `last_seen`, a última conferência.
+    const posted = relativeTime(offer.last_seen || offer.data);
 
     return `<article class="card" data-store="${escapeHtml(offer.loja)}">
       <div class="card-top">
         <span class="store">${escapeHtml(offer.storeLabel)}</span>
-        ${posted ? `<span class="posted">${escapeHtml(posted)}</span>` : ''}
+        ${posted ? `<span class="posted" title="Última conferência do preço"><span class="sr-only">Preço conferido </span>${escapeHtml(posted)}</span>` : ''}
       </div>
       <a class="product-image${image ? '' : ' no-image'}" href="${page}" tabindex="-1" aria-hidden="true">
         ${discount > 0 ? `<span class="discount">-${discount}%</span>` : ''}
@@ -691,11 +613,226 @@
         </div>
         <span class="verified">${ICON.shield}Confira as condições na loja</span>
         <a class="buy-button" href="${link}" target="_blank" rel="nofollow sponsored noopener"
+           aria-label="Ver oferta: ${title}, ${escapeHtml(offer.storeLabel)}"
            data-store="${escapeHtml(offer.storeLabel)}" data-title="${title}"
            data-item-id="${escapeHtml(offer.slug || offer.source_id || '')}">Ver oferta ${ICON.external}</a>
       </div>
     </article>`;
   }
+
+  /* ------------------------------------------------------ Catálogo ativo */
+  let catalogStale = false;
+  function loadCatalog() {
+    return fetch(`/catalog.json?t=${Math.floor(Date.now() / 60000)}`)
+      .then(response => {
+        if (!response.ok) throw new Error('catalog');
+        return response.json();
+      })
+      .then(data => {
+        const updatedAt = Date.parse(data.atualizado || data.updated_at || '');
+        catalogStale = Number.isFinite(updatedAt) && Date.now() - updatedAt > 60 * 60 * 1000;
+        return (data.ofertas || [])
+          .filter(offer => offer && offer.titulo && Number(offer.por) > 0)
+          .filter(offer =>
+            offer.expires_at
+              ? Date.parse(offer.expires_at) > Date.now()
+              : ageHours(offer.last_seen || offer.data) < MAX_AGE_HOURS
+          )
+          .map(offer => ({
+            ...offer,
+            storeLabel: storeName(offer.loja),
+            group: categoryGroup(offer)
+          }));
+      });
+  }
+
+  /* --------------------------------------------- Promoção encerrada (404)
+     Links antigos de /produto/<slug>.html continuam circulando no Telegram e
+     no Google. O slug diz qual era o produto; mostramos o que há de parecido. */
+  const COMMON_WORDS = new Set(
+    ('com sem para por dos das uma kit original novo nova preto preta branco branca azul rosa verde ' +
+      'vermelho cinza prata dourado masculino feminino unissex infantil portatil profissional ' +
+      'cores cor peca pecas unidades litros metros bivolt 110v 127v 220v').split(' ')
+  );
+  const meaningfulWords = text =>
+    (normalize(text).match(/[a-z0-9]+/g) || []).filter(
+      word => word.length > 2 && !/^\d+$/.test(word) && !COMMON_WORDS.has(word)
+    );
+
+  function similarOffers(slug, offers) {
+    const wanted = [...new Set(meaningfulWords(slug))];
+    // Palavra rara no catálogo ("aspirador") pesa mais que palavra comum.
+    const titles = offers.map(offer => new Set(meaningfulWords(offer.titulo)));
+    const weight = new Map(
+      wanted.map(word => {
+        const total = titles.filter(title => title.has(word)).length;
+        return [word, total ? 1 / Math.sqrt(total) : 0];
+      })
+    );
+    // As primeiras palavras do título dizem o que o produto é.
+    const position = word => (wanted.indexOf(word) < 3 ? 2 : 1);
+    return offers
+      .map((offer, index) => ({
+        offer,
+        score: wanted.reduce(
+          (sum, word) => sum + (titles[index].has(word) ? weight.get(word) * position(word) : 0),
+          0
+        ),
+        // Precisa ter em comum o tipo de produto, não só uma marca ou recurso.
+        same: wanted.slice(0, 3).some(word => titles[index].has(word))
+      }))
+      .filter(item => item.same && item.score >= 0.6)
+      .sort((a, b) => b.score - a.score)
+      .slice(0, 8)
+      .map(item => item.offer);
+  }
+
+  function showExpiredOffer() {
+    const section = $('#expiredOffers');
+    const match = location.pathname.match(/^\/produto\/([a-z0-9-]+)(?:\.html)?$/i);
+    if (!section || !match) return;
+    const slug = match[1].toLowerCase();
+    const name = slug.split('-').slice(0, 7).join(' ');
+    document.title = 'Promoção encerrada | Promo Ninja';
+    $('#notFoundTitle').textContent = 'Essa promoção já acabou.';
+    $('#notFoundText').textContent =
+      `A oferta de “${name}” saiu do ar. Os preços mudam rápido, mas há outras promoções ativas agora.`;
+    loadCatalog()
+      .then(offers => {
+        if (catalogStale || !offers.length) return;
+        const similar = similarOffers(slug, offers);
+        const shown = similar.length
+          ? similar
+          : [...offers].sort((a, b) => Number(b.nota_qualidade || 0) - Number(a.nota_qualidade || 0)).slice(0, 8);
+        $('#expiredTitle').textContent = similar.length ? 'Parecidas e ativas agora' : 'Ofertas ativas agora';
+        $('.grid', section).innerHTML = shown.map(renderCard).join('');
+        section.hidden = false;
+        track('view_expired_offer', { item_id: slug, similar_count: similar.length });
+      })
+      .catch(() => {});
+  }
+
+  /* ======================================================================
+     CATÁLOGO
+     ====================================================================== */
+  const grid = $('#grid');
+  const resultCount = $('#resultCount');
+
+  if (!grid) {
+    showExpiredOffer();
+    // Páginas sem catálogo (quem somos, guias, 404): a busca leva para a home.
+    $$('.search-input').forEach(input => {
+      input.addEventListener('keydown', event => {
+        if (event.key !== 'Enter') return;
+        event.preventDefault();
+        const term = input.value.trim();
+        if (term) location.href = `/?q=${encodeURIComponent(term)}`;
+      });
+    });
+    return;
+  }
+
+  resultCount?.setAttribute('role', 'status');
+  const body = document.body;
+  const lockedStore = body.dataset.store || '';
+  const lockedCategory = body.dataset.category || '';
+  const lockedQuery = body.dataset.query || '';
+  const isHome = !lockedStore && !lockedCategory && !lockedQuery;
+  // /categorias/cupons.html e /cupons/<loja>/: só cupons, sem produtos.
+  const isCouponPage = lockedCategory === 'Cupons';
+
+  // Busca vinda do Google (SearchAction do schema) ou de outra página do site.
+  const initialQuery = new URLSearchParams(location.search).get('q') || '';
+
+  const PRICE_RANGES = {
+    '0-50': { label: 'Até R$ 50', min: 0, max: 50 },
+    '50-150': { label: 'R$ 50 a R$ 150', min: 50, max: 150 },
+    '150-300': { label: 'R$ 150 a R$ 300', min: 150, max: 300 },
+    '300-700': { label: 'R$ 300 a R$ 700', min: 300, max: 700 },
+    '700+': { label: 'Acima de R$ 700', min: 700, max: Infinity }
+  };
+
+  const state = {
+    category: 'Todas',
+    query: initialQuery,
+    price: '',
+    discount: 0,
+    couponOnly: lockedCategory === 'Cupons',
+    recentOnly: false,
+    order: 'recentes',
+    visible: PAGE_SIZE
+  };
+
+  if (initialQuery) {
+    $$('.search-input').forEach(input => {
+      input.value = initialQuery;
+    });
+  }
+
+  let allOffers = [];
+  let loaded = false;
+
+  const isHighlighted = offer =>
+    String(offer.loja).toLowerCase() === 'shopee'
+      ? Boolean(offer.price_evidence && offer.price_evidence.advantage)
+      : Number(offer.desconto || 0) >= 35;
+
+  /* ------------------------------------------------------------ Filtragem */
+  function matchesPageScope(offer) {
+    if (lockedStore && storeName(offer.loja) !== lockedStore) return false;
+    if (lockedQuery && !queryMatches(lockedQuery, offer.titulo || '')) return false;
+    if (lockedCategory === 'Cupons') return Boolean(offer.cupom) && offer.cupom_no_telegram === true;
+    if (lockedCategory === 'Destaques') return isHighlighted(offer);
+    if (lockedCategory && lockedCategory !== 'Todas' && offer.group !== lockedCategory)
+      return false;
+    return true;
+  }
+
+  function matchesFilters(offer) {
+    if (state.category !== 'Todas' && offer.group !== state.category) return false;
+    if (state.couponOnly && !(offer.cupom && offer.cupom_no_telegram === true)) return false;
+    if (state.recentOnly && ageHours(offer.data) > 12) return false;
+    if (state.discount && Number(offer.desconto || 0) < state.discount) return false;
+    if (state.price) {
+      const range = PRICE_RANGES[state.price];
+      const price = Number(offer.por || 0);
+      if (range && (price < range.min || price > range.max)) return false;
+    }
+    if (state.query) {
+      const haystack = normalize(
+        `${offer.titulo || ''} ${offer.marca || ''} ${offer.categoria || ''} ${offer.storeLabel}`
+      );
+      if (!normalize(state.query).split(/\s+/).every(token => haystack.includes(token))) return false;
+    }
+    return true;
+  }
+
+  function sortOffers(offers) {
+    const sorted = [...offers];
+    switch (state.order) {
+      case 'desconto':
+        return sorted.sort((a, b) => Number(b.desconto || 0) - Number(a.desconto || 0));
+      case 'menor-preco':
+        return sorted.sort((a, b) => Number(a.por || 0) - Number(b.por || 0));
+      case 'maior-preco':
+        return sorted.sort((a, b) => Number(b.por || 0) - Number(a.por || 0));
+      case 'economia':
+        return sorted.sort(
+          (a, b) =>
+            (hasRealOldPrice(b) ? b.de - b.por : 0) - (hasRealOldPrice(a) ? a.de - a.por : 0)
+        );
+      default:
+        // Mesma regra de _filtered_offers() no gerador: a ordem do HTML não muda.
+        return sorted.sort((a, b) => {
+          const [first, second] = [String(a.data || ''), String(b.data || '')];
+          if (first !== second) return first < second ? 1 : -1;
+          return Math.trunc(b.desconto || 0) - Math.trunc(a.desconto || 0);
+        });
+    }
+  }
+
+  const scopedOffers = () => allOffers.filter(matchesPageScope);
+  const filteredOffers = () => sortOffers(scopedOffers().filter(matchesFilters));
 
   function renderSkeletons(count = 8) {
     return Array.from(
@@ -713,10 +850,6 @@
   /* -------------------------------------------------------- Filtros ativos */
   function activeFilterChips() {
     const chips = [];
-    if (lockedStore)
-      chips.push({ label: lockedStore, href: '/', type: 'loja' });
-    if (lockedCategory && lockedCategory !== 'Todas')
-      chips.push({ label: lockedCategory, href: '/', type: 'categoria' });
     if (state.category !== 'Todas')
       chips.push({ label: state.category, key: 'category', reset: 'Todas' });
     if (state.price)
@@ -726,8 +859,8 @@
     if (state.couponOnly && lockedCategory !== 'Cupons')
       chips.push({ label: 'Com cupom', key: 'couponOnly', reset: false });
     if (state.recentOnly)
-      chips.push({ label: 'Últimas 12h', key: 'recentOnly', reset: false });
-    if (state.query && !lockedQuery)
+      chips.push({ label: 'Novas em 12h', key: 'recentOnly', reset: false });
+    if (state.query)
       chips.push({ label: `"${state.query}"`, key: 'query', reset: '' });
     return chips;
   }
@@ -745,10 +878,9 @@
     }
     container.innerHTML =
       chips
-        .map(chip =>
-          chip.href
-            ? `<a class="chip" href="${chip.href}">${escapeHtml(chip.label)}<span aria-hidden="true">${ICON.close}</span><span class="sr-only">Remover filtro de ${chip.type}</span></a>`
-            : `<span class="chip">${escapeHtml(chip.label)}<button type="button" data-clear="${chip.key}" aria-label="Remover filtro ${escapeHtml(chip.label)}">${ICON.close}</button></span>`
+        .map(
+          chip =>
+            `<span class="chip">${escapeHtml(chip.label)}<button type="button" data-clear="${chip.key}" aria-label="Remover filtro ${escapeHtml(chip.label)}">${ICON.close}</button></span>`
         )
         .join('') +
       (chips.some(chip => chip.key)
@@ -757,16 +889,16 @@
   }
 
   /* ------------------------------------------------------- Seções da home */
-  function renderSection(id, offers, minimum) {
+  function renderSection(id, items, minimum, markup = renderCard) {
     const section = document.getElementById(id);
     if (!section) return;
     const container = $('.grid', section);
-    if (!container || offers.length < minimum) {
+    if (!container || items.length < minimum) {
       section.hidden = true;
       return;
     }
     section.hidden = false;
-    container.innerHTML = offers.map(renderCard).join('');
+    container.innerHTML = items.map(markup).join('');
   }
 
   function renderCuratedSections() {
@@ -793,13 +925,12 @@
       .slice(0, 4);
     renderSection('sectionHunt', hunt, 4);
 
-    const coupons = pool.filter(offer => offer.cupom).slice(0, 4);
-    renderSection('sectionCoupons', coupons, 3);
+    renderSection('sectionCoupons', uniqueCoupons(pool).slice(0, 4), 2, couponCard);
 
     const discounts = [...pool]
-      .filter(hasRealOldPrice)
+      .filter(offer => hasRealOldPrice(offer) && !hunt.includes(offer))
       .sort((a, b) => Number(b.desconto || 0) - Number(a.desconto || 0))
-      .slice(0, 8);
+      .slice(0, 4);
     renderSection('sectionDiscounts', discounts, 4);
   }
 
@@ -828,7 +959,7 @@
     const grouped = new Map();
     offers.forEach(offer => {
       const code = String(offer.cupom || '').trim();
-      if (!code) return;
+      if (!code || offer.cupom_no_telegram !== true) return;
       const store = String(offer.loja || '').trim().toLowerCase();
       const key = `${store}|${code.toUpperCase()}`;
       const token = couponToken(code);
@@ -868,7 +999,7 @@
     const actionLabel = unlocked ? `${ICON.copy}Copiar cupom` : `${TELEGRAM_ICON}Ver cupom completo`;
     return (
       `<a class="coupon-card" data-store="${escapeHtml(coupon.store)}" data-coupon-token="${token}" ${actionAttributes} href="${escapeHtml(coupon.telegramUrl)}" target="_blank" rel="noopener" ` +
-      `aria-label="Ver no Telegram o cupom da ${label} que começa com ${prefix}">` +
+      `aria-label="Ver no Telegram o cupom ${label} que começa com ${prefix}">` +
       `<span class="coupon-card-top">${brand}<span class="coupon-card-time">${checked ? `verificado ${escapeHtml(checked)}` : 'Cupom ativo'}</span></span>` +
       '<span class="coupon-card-ticket">' +
       '<span class="coupon-card-label">Cupom</span>' +
@@ -929,11 +1060,16 @@
     }
 
     if (!offers.length) {
+      const filtered = clientFilterCount() > 0;
       grid.innerHTML = `<div class="state">
         <img src="/favicon-192.png" alt="" width="76" height="76">
-        <h3>O Ninja procurou por todo lado</h3>
-        <p>Nenhuma oferta combina com esses filtros agora. Tente afrouxar um deles — o catálogo é renovado várias vezes por dia.</p>
-        <button type="button" class="btn btn-secondary" data-clear-all>Limpar filtros</button>
+        <h3>${filtered ? 'Nada com esses filtros agora' : 'Nenhuma oferta ativa nesta lista agora'}</h3>
+        <p>${filtered ? 'Tire um filtro ou troque a busca.' : 'Assim que uma promoção aparecer, ela entra aqui.'} O catálogo é renovado várias vezes por dia.</p>
+        ${
+          filtered
+            ? '<button type="button" class="btn btn-secondary" data-clear-all>Limpar filtros</button>'
+            : '<a class="btn btn-secondary" href="/">Ver todas as ofertas</a>'
+        }
       </div>`;
     } else {
       grid.innerHTML = shown.map(renderCard).join('');
@@ -1008,7 +1144,7 @@
   function clearFilters() {
     Object.assign(state, {
       category: 'Todas',
-      query: lockedQuery,
+      query: '',
       price: '',
       discount: 0,
       couponOnly: lockedCategory === 'Cupons',
@@ -1069,7 +1205,7 @@
     };
 
     list.innerHTML =
-      card('todas', 'Todas', allHref, total, !current) +
+      card('todas', 'Todas', allHref, total, isHome || (isCouponPage && !current)) +
       stores
         .map(([slug, count]) =>
           card(slug, STORE_NAMES[slug], storeHref(slug), count, current === STORE_NAMES[slug])
@@ -1191,34 +1327,17 @@
     if (resultCount) resultCount.textContent = 'Indisponível';
     grid.innerHTML = `<div class="state">
       <img src="/favicon-192.png" alt="" width="76" height="76">
-      <h3>Parece que até o Ninja perdeu o sinal</h3>
-      <p>Não foi possível carregar as ofertas agora. Verifique sua conexão e tente novamente em instantes.</p>
+      <h3>As ofertas não carregaram</h3>
+      <p>Verifique sua conexão e tente de novo.</p>
       <button type="button" class="btn btn-secondary" onclick="location.reload()">Tentar novamente</button>
     </div>`;
   }
 
   showLoading();
 
-  fetch(`/catalog.json?t=${Math.floor(Date.now() / 60000)}`)
-    .then(response => {
-      if (!response.ok) throw new Error('catalog');
-      return response.json();
-    })
-    .then(data => {
-      const updatedAt = Date.parse(data.atualizado || data.updated_at || '');
-      catalogStale = Number.isFinite(updatedAt) && Date.now() - updatedAt > 60 * 60 * 1000;
-      allOffers = (data.ofertas || [])
-        .filter(offer => offer && offer.titulo && Number(offer.por) > 0)
-        .filter(offer =>
-          offer.expires_at
-            ? Date.parse(offer.expires_at) > Date.now()
-            : ageHours(offer.last_seen || offer.data) < MAX_AGE_HOURS
-        )
-        .map(offer => ({
-          ...offer,
-          storeLabel: storeName(offer.loja),
-          group: categoryGroup(offer)
-        }));
+  loadCatalog()
+    .then(offers => {
+      allOffers = offers;
       loaded = true;
       renderStoreStrip();
       render();
